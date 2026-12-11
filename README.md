@@ -1,0 +1,41 @@
+# PortCraft
+
+PortCraft analiza mods Forge de Minecraft 1.6.4 y 1.7.10 y crea adaptaciones Fabric para Minecraft Java 26.3. Incluye interfaz web local, CLI, runtime Java integrado, perfiles de 20 mods clásicos y scripts de compilación para Windows y macOS Monterey (12) o posterior.
+
+## Requisitos
+
+- Windows 10/11 x64 o macOS 12 Monterey o posterior (Intel o Apple Silicon).
+- Java 25 y Fabric Loader 0.20.1 para ejecutar Minecraft 26.3. Fabric API 0.169.0+26.3.
+- Python 3.10+ para ejecutar desde fuente o generar la colección con recursos originales.
+
+## Descargas locales
+
+Los paquetes locales incluyen un lanzador compilado nativo y el runtime CPython de cada sistema. Extrae todo el ZIP y abre `PortCraft.exe` (Windows x64) o `PortCraft.app` (Mac Intel/ARM). La interfaz abre en el navegador con un puerto local libre. No se requiere instalar Python. Consulta `LEEME-local.txt` para los requisitos y límites de validación.
+
+## Código fuente
+
+```sh
+python3 app.py --host 127.0.0.1 --port 3000
+```
+
+Abre la URL indicada. El motor CLI está en `portcraft.py`; para ver comandos ejecuta `python3 portcraft.py --help`. El paquete contiene `ports/` con 20 JAR convertidos sin redistribuir las texturas reservadas de terceros, y sus informes.
+
+Para descargar las ediciones oficiales, validar sus SHA-256 y construir localmente la colección con texturas originales:
+
+```sh
+python3 instalar_clasicos.py
+```
+
+En Windows se puede usar `py -3 instalar_clasicos.py`. Se genera `PortCraft-20-texturas-originales.zip`. También admite `--origen CARPETA` para un conjunto local.
+
+## Compilación local
+
+Los lanzadores se compilan con Zig siguiendo `build/native/README.md`. Los paquetes incluyen CPython nativo; el código de la aplicación sigue disponible como Python. `build/package.py` permite empaquetar con PyInstaller desde cada sistema operativo como alternativa.
+
+## Límites
+
+Los ports son adaptaciones parciales, no una conversión universal de bytecode. El informe enumera los contenidos migrados y pendientes. Las siete criaturas adaptadas usan modelos base de Minecraft con skins originales cuando se generan los JAR personales. Los ports de distribución conservan el fallback visual por licencia. Minecraft, Fabric y los mods clásicos mantienen sus respectivas licencias y marcas.
+
+## Verificación de la colección
+
+Los 20 ports se cargaron juntos en Minecraft 26.3 y pasaron las 8 pruebas GameTest publicadas con el entorno de integración del proyecto. El manifiesto ofrece hashes SHA-256 de los JAR para verificar la descarga.

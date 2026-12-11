@@ -1,0 +1,47 @@
+{
+  "source": "1.6.4",
+  "id": "portcraft_demo164",
+  "name": "PortCraft Demo",
+  "aliases": {
+    "plankWood": "#minecraft:planks",
+    "280": "minecraft:stick",
+    "Items.brick": "minecraft:brick",
+    "Blocks.sand": "minecraft:sand",
+    "Items.clay_ball": "minecraft:clay_ball",
+    "Item.brick": "minecraft:brick",
+    "Block.sand": "minecraft:sand",
+    "Item.clay": "minecraft:clay_ball",
+    "Item.redstone": "minecraft:redstone",
+    "Block.glass": "minecraft:glass",
+    "Items.redstone": "minecraft:redstone",
+    "Blocks.glass": "minecraft:glass",
+    "Block.stone": "minecraft:stone",
+    "Blocks.stone": "minecraft:stone"
+  },
+  "recipes": [
+    {
+      "id": "palos_dobles",
+      "type": "shaped",
+      "pattern": [
+        "P",
+        "P",
+        "P"
+      ],
+      "key": {
+        "P": "plankWood"
+      },
+      "result": "280",
+      "count": 8
+    },
+    {
+      "id": "esmeralda_de_prueba",
+      "type": "shapeless",
+      "ingredients": [
+        "minecraft:stick",
+        "minecraft:coal"
+      ],
+      "result": "minecraft:emerald"
+    }
+  ],
+  "import_java": true
+}

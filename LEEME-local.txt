@@ -1,0 +1,23 @@
+PortCraft - edición local
+
+Extrae todo el ZIP antes de abrir PortCraft.exe (Windows) o PortCraft.app (Mac).
+Python viene incluido. La app abre la interfaz en tu navegador usando un puerto
+local libre; no necesita un servidor de Internet ni una cuenta GitHub.
+Mac Intel y Apple Silicon: macOS 12 Monterey o posterior.
+Windows: Windows 10/11 x64.
+
+Los lanzadores nativos fueron compilados desde launcher.c con Zig. El motor Python
+se ejecuta con CPython incluido y el runtime Java de los ports está ya compilado.
+No se ejecutaron estos binarios en Windows/macOS en esta entrega: se verificaron
+formato, arquitectura, dependencias empaquetadas y versión mínima de macOS.
+No tienen firma comercial ni notarización Apple.
+
+La conversión de los 20 mods reconocidos conserva sus texturas si subes el JAR
+original. La colección precargada usa sustitutos visuales de distribución; para
+obtener los originales usa instalar_clasicos.py desde el código fuente o convierte
+los originales en la interfaz. Las siete criaturas siguen usando modelos base.
+
+Minecraft requiere Java 25, Fabric Loader 0.20.1 y Fabric API 0.169.0+26.3.
+El recuperador opcional Vineflower requiere configurar Java y su JAR por separado.
+Logs de escritorio: portcraft-desktop.log en la carpeta temporal del sistema.
+Cierra el proceso Python de PortCraft para detener el servidor local si es necesario.

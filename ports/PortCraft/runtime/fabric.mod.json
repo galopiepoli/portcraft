@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "portcraft_runtime",
+  "version": "1.3.0",
+  "name": "PortCraft Runtime",
+  "environment": "*",
+  "entrypoints": {"main": ["portcraft.runtime.PortCraftRuntime"], "client": ["portcraft.runtime.PortCraftClient"]},
+  "depends": {"minecraft": "26.3", "java": ">=25", "fabricloader": ">=0.20.1", "fabric-api": ">=0.169.0+26.3"}
+}

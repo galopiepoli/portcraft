@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101411">
+  <title>PortCraft · Migración de mods</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+  <script src="/batch.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="wrap bar">
+    <a class="brand" href="/"><span class="glyph" aria-hidden="true">▦</span> PortCraft</a>
+    <a class="download" href="/PortCraft.zip">Descargar app <span aria-hidden="true">↓</span></a>
+  </div></header>
+  <main class="wrap">
+    <section class="intro">
+      <p class="kicker">MIGRACIÓN DE MODS · JAVA EDITION</p>
+      <h1>Da otra vida a<br>tus <em>mods clásicos.</em></h1>
+      <p>Convierte objetos, bloques básicos, recetas y recursos de mods Forge para Minecraft 26.3 con Fabric.</p>
+      <div class="route"><span>Forge 1.6.4 / 1.7.10</span><span aria-hidden="true">→</span><span>Fabric 26.3</span></div>
+    </section>
+
+    <section class="panel batch" aria-labelledby="batch-title">
+      <h2 id="batch-title">Conversión automática por lotes</h2>
+      <p>Sube uno o varios JAR o ZIP. Descarga cada mod como JAR instalable o guarda el ZIP con todos los resultados e informes.</p>
+      <div class="batch-inputs">
+        <label>Archivos del lote <input type="file" id="batch-files" accept=".jar,.zip" multiple></label>
+        <label>Si falta la versión
+          <select id="batch-source">
+            <option value="">Pedir un plan</option>
+            <option value="1.7.10">Usar Forge 1.7.10</option>
+            <option value="1.6.4">Usar Forge 1.6.4</option>
+          </select>
+        </label>
+        <button type="button" class="primary" id="batch-run" disabled>Convertir lote</button>
+      </div>
+      <p id="batch-status" role="status" aria-live="polite"></p>
+      <ul id="batch-failures" hidden></ul>
+      <div id="batch-results" hidden>
+        <h3>Archivos generados</h3>
+        <ul id="batch-downloads"></ul>
+        <p>Coloca los JAR en <code>mods/</code> de la carpeta de juego del perfil <strong>Minecraft Java 26.3 con Fabric</strong>.</p>
+        <p>Requisitos del perfil: Java 25, <a href="https://fabricmc.net/use/installer/">Fabric Loader 0.20.1</a> y <a href="https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.0%2B26.3/fabric-api-0.169.0%2B26.3.jar">Fabric API 0.169.0+26.3</a> en la misma carpeta <code>mods/</code>.</p>
+      </div>
+    </section>
+
+    <section class="workspace" aria-label="Conversor">
+      <div class="panel">
+        <h2>Mod de origen</h2>
+        <p>Sube un JAR de Forge o un ZIP con la raíz de los recursos.</p>
+        <label class="upload" id="drop">
+          <span class="upload-icon" aria-hidden="true">↑</span>
+          <strong id="filename">Seleccionar archivo</strong>
+          <small>También puedes arrastrarlo aquí · Hasta 24 MiB</small>
+          <input type="file" id="file" accept=".jar,.zip">
+        </label>
+        <div class="actions">
+          <button type="button" id="scan" disabled>Analizar archivo</button>
+          <button type="button" class="quiet" id="demo">Cargar ejemplo</button>
+        </div>
+        <div id="analysis" hidden>
+          <h3>Inventario</h3>
+          <dl id="counts"></dl>
+          <pre id="findings"></pre>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Plan de conversión</h2>
+        <p>Importa registros sencillos de Forge o declara el contenido en JSON. Usa alias para asociar IDs antiguos y modernos.</p>
+        <label for="plan">Plan JSON</label>
+        <textarea id="plan" spellcheck="false" rows="14"></textarea>
+        <div class="actions">
+          <button type="button" class="primary" id="build" disabled>Generar JAR <span aria-hidden="true">↓</span></button>
+          <a href="/ejemplo.json" download>Descargar plantilla</a>
+        </div>
+      </div>
+    </section>
+    <p id="status" role="status" aria-live="polite"></p>
+    <details class="help">
+      <summary>Alcance e instalación</summary>
+      <p>En el launcher, selecciona el perfil de Minecraft Java 26.3 con Fabric Loader 0.20.1 y Java 25. Abre la carpeta de juego de ese perfil y coloca el JAR generado junto a Fabric API 0.169.0+26.3 en <code>mods/</code>. Si descargaste el ZIP del lote, extrae los JAR de su carpeta <code>mods/</code>.</p>
+      <p>El JAR incluye los registros, los modelos y el botín de los bloques básicos. El informe detalla los recursos trasladados y las omisiones. Las máquinas, entidades, redes y dimensiones requieren adaptar el código Java.</p>
+      <p>JAR de demostración procedente de <a href="/ejemplos/1.7.10.jar">Forge 1.7.10</a> o <a href="/ejemplos/1.6.4.jar">Forge 1.6.4</a>. Ambos permiten fabricar una lente y un bloque de piedra solar.</p>
+    </details>
+  </main>
+  <footer class="wrap">PortCraft <span>·</span> Minecraft 26.3 <span>·</span> Fabric Loader</footer>
+</body>
+</html>

@@ -1,0 +1,753 @@
+[
+  {
+    "type": "shaped",
+    "id": "importada_1",
+    "result": "portcraft_meteors:meteorite_helmet",
+    "count": 1,
+    "pattern": [
+      "mmm",
+      "m m"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_2",
+    "result": "portcraft_meteors:meteorite_chestplate",
+    "count": 1,
+    "pattern": [
+      "m m",
+      "mmm",
+      "mmm"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_3",
+    "result": "portcraft_meteors:meteorite_leggings",
+    "count": 1,
+    "pattern": [
+      "mmm",
+      "m m",
+      "m m"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_4",
+    "result": "portcraft_meteors:meteorite_boots",
+    "count": 1,
+    "pattern": [
+      "m m",
+      "m m"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_5",
+    "result": "portcraft_meteors:meteorite_axe",
+    "count": 1,
+    "pattern": [
+      "mm",
+      "ms",
+      " s"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "s": "minecraft:iron_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_6",
+    "result": "portcraft_meteors:meteorite_axe",
+    "count": 1,
+    "pattern": [
+      "mm",
+      "sm",
+      "s "
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "s": "minecraft:iron_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_7",
+    "result": "portcraft_meteors:meteorite_shovel",
+    "count": 1,
+    "pattern": [
+      "m",
+      "s",
+      "s"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "s": "minecraft:iron_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_8",
+    "result": "portcraft_meteors:meteorite_sword",
+    "count": 1,
+    "pattern": [
+      "m",
+      "m",
+      "s"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "s": "minecraft:iron_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_9",
+    "result": "portcraft_meteors:meteorite_pickaxe",
+    "count": 1,
+    "pattern": [
+      "mmm",
+      " s ",
+      " s "
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "s": "minecraft:iron_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_10",
+    "result": "portcraft_meteors:meteorite_hoe",
+    "count": 1,
+    "pattern": [
+      "mm",
+      " s",
+      " s"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "s": "minecraft:iron_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_11",
+    "result": "portcraft_meteors:meteorite_hoe",
+    "count": 1,
+    "pattern": [
+      "mm",
+      "s ",
+      "s "
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "s": "minecraft:iron_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_12",
+    "result": "portcraft_meteors:shield_tester",
+    "count": 4,
+    "pattern": [
+      "m",
+      "s"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteor_chip",
+      "s": "#c:rods/wooden"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_13",
+    "result": "portcraft_meteors:meteor_shield",
+    "count": 1,
+    "pattern": [
+      "mmm",
+      "crc",
+      "ccc"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "c": "#c:cobblestones",
+      "r": "minecraft:redstone"
+    }
+  },
+  {
+    "type": "shapeless",
+    "id": "importada_14",
+    "result": "minecraft:ice",
+    "count": 4,
+    "ingredients": [
+      "minecraft:water_bucket",
+      "portcraft_meteors:frezarite_crystal"
+    ]
+  },
+  {
+    "type": "shaped",
+    "id": "importada_15",
+    "result": "portcraft_meteors:frezarite_helmet",
+    "count": 1,
+    "pattern": [
+      "ccc",
+      "c c"
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_16",
+    "result": "portcraft_meteors:frezarite_chestplate",
+    "count": 1,
+    "pattern": [
+      "c c",
+      "ccc",
+      "ccc"
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_17",
+    "result": "portcraft_meteors:frezarite_leggings",
+    "count": 1,
+    "pattern": [
+      "ccc",
+      "c c",
+      "c c"
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_18",
+    "result": "portcraft_meteors:frezarite_boots",
+    "count": 1,
+    "pattern": [
+      "c c",
+      "c c"
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_19",
+    "result": "portcraft_meteors:kreknorite_helmet",
+    "count": 1,
+    "pattern": [
+      "ccc",
+      "c c"
+    ],
+    "key": {
+      "c": "portcraft_meteors:kreknorite_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_20",
+    "result": "portcraft_meteors:kreknorite_chestplate",
+    "count": 1,
+    "pattern": [
+      "c c",
+      "ccc",
+      "ccc"
+    ],
+    "key": {
+      "c": "portcraft_meteors:kreknorite_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_21",
+    "result": "portcraft_meteors:kreknorite_leggings",
+    "count": 1,
+    "pattern": [
+      "ccc",
+      "c c",
+      "c c"
+    ],
+    "key": {
+      "c": "portcraft_meteors:kreknorite_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_22",
+    "result": "portcraft_meteors:kreknorite_boots",
+    "count": 1,
+    "pattern": [
+      "c c",
+      "c c"
+    ],
+    "key": {
+      "c": "portcraft_meteors:kreknorite_ingot"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_23",
+    "result": "portcraft_meteors:kreknorite_sword",
+    "count": 1,
+    "pattern": [
+      "c",
+      "c",
+      "s"
+    ],
+    "key": {
+      "c": "portcraft_meteors:kreknorite_ingot",
+      "s": "#c:rods/wooden"
+    }
+  },
+  {
+    "type": "shapeless",
+    "id": "importada_24",
+    "result": "portcraft_meteors:vanilla_ice_cream",
+    "count": 4,
+    "ingredients": [
+      "minecraft:bowl",
+      "minecraft:sugar",
+      "minecraft:milk_bucket",
+      "portcraft_meteors:frezarite_crystal"
+    ]
+  },
+  {
+    "type": "shapeless",
+    "id": "importada_25",
+    "result": "portcraft_meteors:chocolate_ice_cream",
+    "count": 4,
+    "ingredients": [
+      "minecraft:bowl",
+      "minecraft:sugar",
+      "minecraft:milk_bucket",
+      "portcraft_meteors:frezarite_crystal",
+      "#c:dyes/brown"
+    ]
+  },
+  {
+    "type": "shaped",
+    "id": "importada_26",
+    "result": "portcraft_meteors:frezarite_pickaxe",
+    "count": 1,
+    "pattern": [
+      "ccc",
+      " s ",
+      " s "
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron",
+      "s": "#c:rods/wooden"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_27",
+    "result": "portcraft_meteors:frezarite_shovel",
+    "count": 1,
+    "pattern": [
+      "c",
+      "s",
+      "s"
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron",
+      "s": "#c:rods/wooden"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_28",
+    "result": "portcraft_meteors:frezarite_axe",
+    "count": 1,
+    "pattern": [
+      " cc",
+      " sc",
+      " s "
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron",
+      "s": "#c:rods/wooden"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_29",
+    "result": "portcraft_meteors:frezarite_axe",
+    "count": 1,
+    "pattern": [
+      "cc ",
+      "cs ",
+      " s "
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron",
+      "s": "#c:rods/wooden"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_30",
+    "result": "portcraft_meteors:frezarite_hoe",
+    "count": 1,
+    "pattern": [
+      "cc ",
+      " s ",
+      " s "
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron",
+      "s": "#c:rods/wooden"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_31",
+    "result": "portcraft_meteors:frezarite_hoe",
+    "count": 1,
+    "pattern": [
+      " cc",
+      " s ",
+      " s "
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron",
+      "s": "#c:rods/wooden"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_32",
+    "result": "portcraft_meteors:frezarite_sword",
+    "count": 1,
+    "pattern": [
+      "c",
+      "c",
+      "s"
+    ],
+    "key": {
+      "c": "portcraft_meteors:frozen_iron",
+      "s": "#c:rods/wooden"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_33",
+    "result": "portcraft_meteors:meteor_timer",
+    "count": 1,
+    "pattern": [
+      "mfk",
+      "brb"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "f": "portcraft_meteors:frozen_iron",
+      "k": "portcraft_meteors:kreknorite_ingot",
+      "b": "portcraft_meteors:meteorite_block",
+      "r": "minecraft:redstone"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_34",
+    "result": "portcraft_meteors:red_meteor_gem_block",
+    "count": 1,
+    "pattern": [
+      "rrr",
+      "rrr",
+      "rrr"
+    ],
+    "key": {
+      "r": "portcraft_meteors:red_meteor_gem"
+    }
+  },
+  {
+    "type": "shapeless",
+    "id": "importada_35",
+    "result": "portcraft_meteors:red_meteor_gem",
+    "count": 9,
+    "ingredients": [
+      "portcraft_meteors:red_meteor_gem_block"
+    ]
+  },
+  {
+    "type": "shaped",
+    "id": "importada_36",
+    "result": "portcraft_meteors:meteorite_block",
+    "count": 1,
+    "pattern": [
+      "iii",
+      "iii",
+      "iii"
+    ],
+    "key": {
+      "i": "portcraft_meteors:meteorite_ingot"
+    }
+  },
+  {
+    "type": "shapeless",
+    "id": "importada_37",
+    "result": "portcraft_meteors:meteorite_ingot",
+    "count": 9,
+    "ingredients": [
+      "portcraft_meteors:meteorite_block"
+    ]
+  },
+  {
+    "type": "shaped",
+    "id": "importada_38",
+    "result": "portcraft_meteors:frozen_iron_block",
+    "count": 1,
+    "pattern": [
+      "iii",
+      "iii",
+      "iii"
+    ],
+    "key": {
+      "i": "portcraft_meteors:frozen_iron"
+    }
+  },
+  {
+    "type": "shapeless",
+    "id": "importada_39",
+    "result": "portcraft_meteors:frozen_iron",
+    "count": 9,
+    "ingredients": [
+      "portcraft_meteors:frozen_iron_block"
+    ]
+  },
+  {
+    "type": "shaped",
+    "id": "importada_40",
+    "result": "portcraft_meteors:kreknorite_block",
+    "count": 1,
+    "pattern": [
+      "iii",
+      "iii",
+      "iii"
+    ],
+    "key": {
+      "i": "portcraft_meteors:kreknorite_ingot"
+    }
+  },
+  {
+    "type": "shapeless",
+    "id": "importada_41",
+    "result": "portcraft_meteors:kreknorite_ingot",
+    "count": 9,
+    "ingredients": [
+      "portcraft_meteors:kreknorite_block"
+    ]
+  },
+  {
+    "type": "shaped",
+    "id": "importada_42",
+    "result": "portcraft_meteors:proximity_detector",
+    "count": 1,
+    "pattern": [
+      " m ",
+      "mrm",
+      " m "
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "r": "minecraft:redstone"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_43",
+    "result": "portcraft_meteors:time_detector",
+    "count": 1,
+    "pattern": [
+      " f ",
+      "frf",
+      " f "
+    ],
+    "key": {
+      "f": "portcraft_meteors:frozen_iron",
+      "r": "portcraft_meteors:red_meteor_gem"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_44",
+    "result": "portcraft_meteors:crash_detector",
+    "count": 1,
+    "pattern": [
+      " k ",
+      "krk",
+      " k "
+    ],
+    "key": {
+      "k": "portcraft_meteors:kreknorite_ingot",
+      "r": "portcraft_meteors:red_meteor_gem"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_45",
+    "result": "portcraft_meteors:summoner",
+    "count": 1,
+    "pattern": [
+      "rmr",
+      "mrm",
+      "rmr"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "r": "portcraft_meteors:red_meteor_gem"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_46",
+    "result": "portcraft_meteors:summoner_meteorite",
+    "count": 1,
+    "pattern": [
+      "mbm",
+      "bsb",
+      "mbm"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "s": "portcraft_meteors:summoner",
+      "b": "portcraft_meteors:meteorite_block"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_47",
+    "result": "portcraft_meteors:summoner_frezarite",
+    "count": 1,
+    "pattern": [
+      "mbm",
+      "bsb",
+      "mbm"
+    ],
+    "key": {
+      "m": "portcraft_meteors:frozen_iron",
+      "s": "portcraft_meteors:summoner",
+      "b": "portcraft_meteors:frozen_iron_block"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_48",
+    "result": "portcraft_meteors:summoner_kreknorite",
+    "count": 1,
+    "pattern": [
+      "mbm",
+      "bsb",
+      "mbm"
+    ],
+    "key": {
+      "m": "portcraft_meteors:kreknorite_ingot",
+      "s": "portcraft_meteors:summoner",
+      "b": "portcraft_meteors:kreknorite_block"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_49",
+    "result": "portcraft_meteors:summoner_unknown",
+    "count": 1,
+    "pattern": [
+      "rmr",
+      "ksk",
+      "rfr"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_block",
+      "s": "portcraft_meteors:summoner",
+      "k": "portcraft_meteors:kreknorite_block",
+      "f": "portcraft_meteors:frozen_iron_block",
+      "r": "portcraft_meteors:red_meteor_gem"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_50",
+    "result": "portcraft_meteors:summoner_kitty",
+    "count": 1,
+    "pattern": [
+      "mfm",
+      "fsf",
+      "mfm"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "s": "portcraft_meteors:summoner",
+      "f": "minecraft:cod"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_51",
+    "result": "portcraft_meteors:summoner_kitty",
+    "count": 1,
+    "pattern": [
+      "mfm",
+      "fsf",
+      "mfm"
+    ],
+    "key": {
+      "m": "portcraft_meteors:meteorite_ingot",
+      "s": "portcraft_meteors:summoner",
+      "f": "minecraft:cooked_cod"
+    }
+  },
+  {
+    "type": "shaped",
+    "id": "importada_52",
+    "result": "portcraft_meteors:freezer",
+    "count": 1,
+    "pattern": [
+      "ifi",
+      "fbf",
+      "ifi"
+    ],
+    "key": {
+      "i": "minecraft:iron_ingot",
+      "f": "portcraft_meteors:frezarite_crystal",
+      "b": "minecraft:bucket"
+    }
+  },
+  {
+    "type": "smelting",
+    "id": "importada_53",
+    "ingredient": "portcraft_meteors:meteor_chip",
+    "result": "portcraft_meteors:meteorite_ingot",
+    "count": 1,
+    "experience": 0.7
+  },
+  {
+    "type": "smelting",
+    "id": "importada_54",
+    "ingredient": "portcraft_meteors:kreknorite_chip",
+    "result": "portcraft_meteors:kreknorite_ingot",
+    "count": 1,
+    "experience": 0.75
+  }
+]

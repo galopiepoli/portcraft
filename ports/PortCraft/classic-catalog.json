@@ -1,0 +1,1929 @@
+[
+  {
+    "version": "1.6.4",
+    "slug": "bibliocraft",
+    "title": "BiblioCraft",
+    "file": "BiblioCraft[v1.5.5].zip",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/bibliocraft/files/2229127",
+    "signature": "80db427dfa27c933f59bdd5a79b6797af23f398b7a84db7a5b624ac6ad8e66d8",
+    "sha256": "1357a02ed71fd6787542b1c8880cecfb1f6af0d49a8641204853cc0ac117976b",
+    "id": "bibliocraft",
+    "function": "Estantería de libros, estante común y estante de pociones con almacenamiento persistente.",
+    "limits": "Etiquetas, renderizado del contenido, filtros por objeto y muebles restantes.",
+    "focus": "Contenedores y ZIP antiguo.",
+    "items": [],
+    "blocks": [
+      {
+        "id": "bookcase",
+        "name": "Bibliocraft Bookcase",
+        "texture": "minecraft:block/bookshelf",
+        "classic_behavior": "storage",
+        "classic_slots": 9,
+        "sound": "wood",
+        "mineable": "axe"
+      },
+      {
+        "id": "generic_shelf",
+        "name": "Shelf",
+        "texture": "minecraft:block/bookshelf",
+        "classic_behavior": "storage",
+        "classic_slots": 9,
+        "sound": "wood",
+        "mineable": "axe"
+      },
+      {
+        "id": "potion_shelf",
+        "name": "Potion Shelf",
+        "texture": "minecraft:block/bookshelf",
+        "classic_behavior": "storage",
+        "classic_slots": 9,
+        "sound": "wood",
+        "mineable": "axe"
+      }
+    ],
+    "recipes": [
+      {
+        "id": "bookcase",
+        "type": "shaped",
+        "result": "classic_port:bookcase",
+        "pattern": [
+          "PPP",
+          "B B",
+          "PPP"
+        ],
+        "key": {
+          "P": "#minecraft:planks",
+          "B": "minecraft:book"
+        },
+        "count": 1
+      },
+      {
+        "id": "generic_shelf",
+        "type": "shaped",
+        "result": "classic_port:generic_shelf",
+        "pattern": [
+          "PPP",
+          "S S",
+          "PPP"
+        ],
+        "key": {
+          "P": "#minecraft:planks",
+          "S": "minecraft:stick"
+        },
+        "count": 1
+      },
+      {
+        "id": "potion_shelf",
+        "type": "shaped",
+        "result": "classic_port:potion_shelf",
+        "pattern": [
+          "PPP",
+          "G G",
+          "PPP"
+        ],
+        "key": {
+          "P": "#minecraft:planks",
+          "G": "minecraft:glass_bottle"
+        },
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2229/127/BiblioCraft%5Bv1.5.5%5D.zip"
+  },
+  {
+    "version": "1.6.4",
+    "slug": "natura",
+    "title": "Natura",
+    "file": "Natura_mc1.6.X_2.1.14.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/natura/files/772550",
+    "signature": "44f2f48ad97e414facb2126e6965d759407abfbfb2f4d85b2d6c0ab93e5a5172",
+    "sha256": "b4c7f6ce89e36bbef9d0f0505e51204f01ecb9192556bad1ebe9e563524ac922",
+    "id": "natura",
+    "function": "Cuatro nubes y cuatro criaturas del Nether registradas: Imp, Nitro Creeper y Heatscar Spiders adultos y jóvenes.",
+    "limits": "Árboles, cultivos, flechas, animaciones de Imp y reglas exactas de generación originales.",
+    "focus": "JAR multimod, comportamiento de caída y materiales.",
+    "items": [
+      {
+        "id": "imp_leather",
+        "name": "Imp Leather",
+        "texture": "minecraft:item/leather"
+      }
+    ],
+    "blocks": [
+      {
+        "id": "cloud",
+        "name": "Cloud",
+        "texture": "minecraft:block/white_wool",
+        "classic_behavior": "cloud",
+        "sound": "wool"
+      },
+      {
+        "id": "dark_cloud",
+        "name": "Dark Cloud",
+        "texture": "minecraft:block/gray_wool",
+        "classic_behavior": "cloud",
+        "sound": "wool"
+      },
+      {
+        "id": "ash_cloud",
+        "name": "Ash Cloud",
+        "texture": "minecraft:block/gray_wool",
+        "classic_behavior": "cloud",
+        "sound": "wool"
+      },
+      {
+        "id": "sulfur_cloud",
+        "name": "Sulfur Cloud",
+        "texture": "minecraft:block/yellow_wool",
+        "classic_behavior": "cloud",
+        "sound": "wool"
+      }
+    ],
+    "recipes": [
+      {
+        "id": "cloud",
+        "type": "shapeless",
+        "result": "classic_port:cloud",
+        "ingredients": [
+          "minecraft:white_wool",
+          "minecraft:feather"
+        ],
+        "count": 2
+      },
+      {
+        "id": "dark_cloud",
+        "type": "shapeless",
+        "result": "classic_port:dark_cloud",
+        "ingredients": [
+          "classic_port:cloud",
+          "minecraft:gray_dye"
+        ],
+        "count": 1
+      },
+      {
+        "id": "ash_cloud",
+        "type": "shapeless",
+        "result": "classic_port:ash_cloud",
+        "ingredients": [
+          "classic_port:cloud",
+          "minecraft:charcoal"
+        ],
+        "count": 1
+      },
+      {
+        "id": "sulfur_cloud",
+        "type": "shapeless",
+        "result": "classic_port:sulfur_cloud",
+        "ingredients": [
+          "classic_port:cloud",
+          "minecraft:glowstone_dust"
+        ],
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/772/550/Natura_mc1.6.X_2.1.14.jar"
+  },
+  {
+    "version": "1.6.4",
+    "slug": "carpenters-blocks",
+    "title": "Carpenter's Blocks",
+    "file": "Carpenter's Blocks v3.2.8.6 - MC 1.6.4.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/carpenters-blocks/files/2231586",
+    "signature": "abd9f75e6352cc115d4e45e10161685d7b6215bd3684e4fd7c747305e516bba4",
+    "sha256": "40b1118719907a241b0661b152d05a5af52ae36ec5b6bebe142db506ad499b78",
+    "id": "carpentersblocks",
+    "function": "Bloque de carpintero que acepta cuatro revestimientos persistentes.",
+    "limits": "Pendientes, puertas, herramientas originales y revestimientos arbitrarios.",
+    "focus": "Normalización de registros y estados de bloque.",
+    "items": [],
+    "blocks": [
+      {
+        "id": "carpenter_block",
+        "name": "Carpenter’s Block",
+        "texture": "minecraft:block/oak_planks",
+        "classic_behavior": "camouflage",
+        "sound": "wood",
+        "mineable": "axe"
+      }
+    ],
+    "recipes": [
+      {
+        "id": "carpenter_block",
+        "type": "shaped",
+        "result": "classic_port:carpenter_block",
+        "pattern": [
+          "SSS",
+          "SPS",
+          "SSS"
+        ],
+        "key": {
+          "S": "minecraft:stick",
+          "P": "#minecraft:planks"
+        },
+        "count": 5
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2231/586/Carpenter%27s%20Blocks%20v3.2.8.6%20-%20MC%201.6.4.jar"
+  },
+  {
+    "version": "1.6.4",
+    "slug": "random-things",
+    "title": "Random Things",
+    "file": "Random_Things_v._1.9__MC_1.6.4_.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/random-things/files/787782",
+    "signature": "e08d2b0d022d436aa2bb5414312d14c93ad83a2b274b86ade28bf577af687f35",
+    "sha256": "cc3b350aed5a41b48da68ebcea27cb156c4eed6347bf060bbdbb00b5109faa49",
+    "id": "randomthings",
+    "function": "Cuatro lámparas de colores conmutables por redstone.",
+    "limits": "Detectores, teleportación y resto de los colores y utilidades.",
+    "focus": "Bloques con estado lit y variantes antiguas.",
+    "items": [],
+    "blocks": [
+      {
+        "id": "white_lamp",
+        "name": "White Redstone Lamp",
+        "texture": "minecraft:block/white_terracotta",
+        "classic_behavior": "colored_lamp"
+      },
+      {
+        "id": "red_lamp",
+        "name": "Red Redstone Lamp",
+        "texture": "minecraft:block/red_terracotta",
+        "classic_behavior": "colored_lamp"
+      },
+      {
+        "id": "blue_lamp",
+        "name": "Blue Redstone Lamp",
+        "texture": "minecraft:block/blue_terracotta",
+        "classic_behavior": "colored_lamp"
+      },
+      {
+        "id": "green_lamp",
+        "name": "Green Redstone Lamp",
+        "texture": "minecraft:block/green_terracotta",
+        "classic_behavior": "colored_lamp"
+      }
+    ],
+    "recipes": [
+      {
+        "id": "white_lamp",
+        "type": "shapeless",
+        "result": "classic_port:white_lamp",
+        "ingredients": [
+          "minecraft:redstone_lamp",
+          "minecraft:white_dye"
+        ]
+      },
+      {
+        "id": "red_lamp",
+        "type": "shapeless",
+        "result": "classic_port:red_lamp",
+        "ingredients": [
+          "minecraft:redstone_lamp",
+          "minecraft:red_dye"
+        ]
+      },
+      {
+        "id": "blue_lamp",
+        "type": "shapeless",
+        "result": "classic_port:blue_lamp",
+        "ingredients": [
+          "minecraft:redstone_lamp",
+          "minecraft:blue_dye"
+        ]
+      },
+      {
+        "id": "green_lamp",
+        "type": "shapeless",
+        "result": "classic_port:green_lamp",
+        "ingredients": [
+          "minecraft:redstone_lamp",
+          "minecraft:green_dye"
+        ]
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/787/782/Random_Things_v._1.9__MC_1.6.4_.jar"
+  },
+  {
+    "version": "1.6.4",
+    "slug": "tinkers-mechworks",
+    "title": "Tinkers' Mechworks",
+    "file": "TMechworks_mc1.6.4_0.1.6.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-mechworks/files/784610",
+    "signature": "296a4d13ba875ff8061d6bc467feeb6636a723a998c19ec3b9fed06ae6a9ef1a",
+    "sha256": "e8e599a8c657f192ff50f579393ce071bfd798f8921cb3cee87ab41391f20013",
+    "id": "tmechworks",
+    "function": "Puente levadizo accionado por redstone, que extiende hasta cuatro paneles hacia el este.",
+    "limits": "Inventario de bloques, direcciones configurables, cables y otros mecanismos.",
+    "focus": "Tick programado y señal de redstone.",
+    "items": [],
+    "blocks": [
+      {
+        "id": "drawbridge",
+        "name": "Drawbridge",
+        "texture": "minecraft:block/iron_block",
+        "classic_behavior": "drawbridge",
+        "sound": "metal",
+        "mineable": "pickaxe"
+      },
+      {
+        "id": "bridge_segment",
+        "name": "Drawbridge Segment",
+        "texture": "minecraft:block/oak_planks",
+        "sound": "wood",
+        "mineable": "axe"
+      }
+    ],
+    "recipes": [
+      {
+        "id": "drawbridge",
+        "type": "shaped",
+        "result": "classic_port:drawbridge",
+        "pattern": [
+          "III",
+          "IPI",
+          "IRI"
+        ],
+        "key": {
+          "I": "minecraft:iron_ingot",
+          "P": "minecraft:piston",
+          "R": "minecraft:redstone"
+        },
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/784/610/TMechworks_mc1.6.4_0.1.6.jar"
+  },
+  {
+    "version": "1.6.4",
+    "slug": "treecapitator",
+    "title": "Treecapitator",
+    "file": "[1.6.4]TreeCapitator.Forge.1.6.4.r06.Universal.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/treecapitator/files/2218762",
+    "signature": "b6ee45d1eaaff4a90f9c7e5e150a47d9e0ef2d658028d14f5c5cb0f74f433712",
+    "sha256": "67629c8d401c872267f1b6b2da10719089ffa599412bc104aa7d8cbd531892fb",
+    "id": "treecapitator",
+    "function": "Tala encadenada de hasta 48 troncos conectados del mismo tipo al cortar con hacha.",
+    "limits": "Compatibilidad con árboles de otros mods, búsqueda diagonal y configuración histórica.",
+    "focus": "Mod basado en eventos sin registros de objetos.",
+    "items": [],
+    "blocks": [],
+    "recipes": [],
+    "features": [
+      "treecapitator"
+    ],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2218/762/%5B1.6.4%5DTreeCapitator.Forge.1.6.4.r06.Universal.jar"
+  },
+  {
+    "version": "1.6.4",
+    "slug": "veinminer",
+    "title": "VeinMiner",
+    "file": "VeinMiner.0.12.3_MC1.6.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/veinminer/files/2203202",
+    "signature": "31d85b91894e9c016d8b13af59b908e77555b84b21084c3ed33555695ca43242",
+    "sha256": "a8098f681ae584ad09398d9fc2aff5d7348697ef5fffc039fb02353f6dad37ac",
+    "id": "veinminer",
+    "function": "Minería encadenada de hasta 32 menas del mismo tipo al picar agachado.",
+    "limits": "Teclas configurables, listas históricas y perfiles por herramienta.",
+    "focus": "Mod basado en eventos y etiquetas compartidas.",
+    "items": [],
+    "blocks": [],
+    "recipes": [],
+    "features": [
+      "veinminer"
+    ],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2203/202/VeinMiner.0.12.3_MC1.6.jar"
+  },
+  {
+    "version": "1.6.4",
+    "slug": "backpacks",
+    "title": "Backpacks!",
+    "file": "backpacks 1.6.4 - 3.0.1.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/backpacks/files/2217290",
+    "signature": "e09b07ab6b9e00feb9b2b6ce5e87c3d2d7a58b42860dca1a8e1f3f6d8a4c8b60",
+    "sha256": "ac9621f4f5beb152e035b37128b08777096b03252cf90992d7cc263b20b845b4",
+    "id": "backpack",
+    "function": "Mochila de cuero con inventario portátil persistente mediante el componente bundle.",
+    "limits": "Tamaños y pantalla de cuadrícula originales, tintes y mejoras.",
+    "focus": "Componentes de ítem y guardado de inventario.",
+    "items": [
+      {
+        "id": "backpack",
+        "name": "Backpack",
+        "texture": "minecraft:item/bundle",
+        "stack": 1,
+        "classic_behavior": "backpack"
+      }
+    ],
+    "blocks": [],
+    "recipes": [
+      {
+        "id": "backpack",
+        "type": "shaped",
+        "result": "classic_port:backpack",
+        "pattern": [
+          "LLL",
+          "L L",
+          "LLL"
+        ],
+        "key": {
+          "L": "minecraft:leather"
+        },
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2217/290/backpacks%201.6.4%20-%203.0.1.jar"
+  },
+  {
+    "version": "1.6.4",
+    "slug": "simpleores",
+    "title": "SimpleOres",
+    "file": "[1.6.4] SimpleOres 2 Core v1.3.2.zip",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/simpleores/files/2221773",
+    "signature": "b7aee7e6067645c8b49e0b48c43d50ea2b9c4b1e8eefd25b05118f77bcef2e6e",
+    "sha256": "40d6dec5aaef51427da579d023fcb8c95a2bfc1f361c63cd435fbf45217eaca2",
+    "id": "simpleores",
+    "function": "Cinco menas originales con generación y fundición, incluido ónice en el Nether.",
+    "limits": "Herramientas, armaduras y balance de generación del original.",
+    "focus": "Lang XML antiguo, gen. de minerales y fundición.",
+    "items": [
+      {
+        "id": "tin_ingot",
+        "name": "Tin Ingot",
+        "texture": "minecraft:item/iron_ingot"
+      },
+      {
+        "id": "mythril_ingot",
+        "name": "Mythril Ingot",
+        "texture": "minecraft:item/emerald"
+      },
+      {
+        "id": "adamantium_ingot",
+        "name": "Adamantium Ingot",
+        "texture": "minecraft:item/gold_ingot"
+      },
+      {
+        "id": "copper_ingot",
+        "name": "Copper Ingot",
+        "texture": "minecraft:item/copper_ingot"
+      },
+      {
+        "id": "onyx",
+        "name": "Onyx",
+        "texture": "minecraft:item/coal"
+      }
+    ],
+    "blocks": [
+      {
+        "id": "tin_ore",
+        "name": "Tin Ore",
+        "texture": "minecraft:block/iron_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 5
+      },
+      {
+        "id": "mythril_ore",
+        "name": "Mythril Ore",
+        "texture": "minecraft:block/emerald_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 5
+      },
+      {
+        "id": "adamantium_ore",
+        "name": "Adamantium Ore",
+        "texture": "minecraft:block/gold_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 5
+      },
+      {
+        "id": "copper_ore",
+        "name": "Copper Ore",
+        "texture": "minecraft:block/copper_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 4
+      },
+      {
+        "id": "onyx_ore",
+        "name": "Onyx Ore",
+        "texture": "minecraft:block/nether_gold_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 6
+      }
+    ],
+    "recipes": [
+      {
+        "id": "smelt_tin",
+        "type": "smelting",
+        "result": "classic_port:tin_ingot",
+        "ingredient": "classic_port:tin_ore",
+        "count": 1,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_mythril",
+        "type": "smelting",
+        "result": "classic_port:mythril_ingot",
+        "ingredient": "classic_port:mythril_ore",
+        "count": 1,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_adamantium",
+        "type": "smelting",
+        "result": "classic_port:adamantium_ingot",
+        "ingredient": "classic_port:adamantium_ore",
+        "count": 1,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_copper",
+        "type": "smelting",
+        "result": "classic_port:copper_ingot",
+        "ingredient": "classic_port:copper_ore",
+        "count": 1,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_onyx",
+        "type": "smelting",
+        "result": "classic_port:onyx",
+        "ingredient": "classic_port:onyx_ore",
+        "count": 1,
+        "experience": 0.35
+      }
+    ],
+    "features": [],
+    "ores": [
+      {
+        "id": "tin_ore",
+        "nether": false,
+        "count": 7,
+        "vein": 6,
+        "min_y": 0,
+        "max_y": 64
+      },
+      {
+        "id": "mythril_ore",
+        "nether": false,
+        "count": 3,
+        "vein": 4,
+        "min_y": -48,
+        "max_y": 24
+      },
+      {
+        "id": "adamantium_ore",
+        "nether": false,
+        "count": 2,
+        "vein": 4,
+        "min_y": -56,
+        "max_y": 4
+      },
+      {
+        "id": "copper_ore",
+        "nether": false,
+        "count": 6,
+        "vein": 7,
+        "min_y": 0,
+        "max_y": 72
+      },
+      {
+        "id": "onyx_ore",
+        "nether": true,
+        "count": 3,
+        "vein": 4,
+        "min_y": 12,
+        "max_y": 98
+      }
+    ],
+    "download": "https://mediafilez.forgecdn.net/files/2221/773/%5B1.6.4%5D%20SimpleOres%202%20Core%20v1.3.2.zip"
+  },
+  {
+    "version": "1.6.4",
+    "slug": "netherores",
+    "title": "NetherOres",
+    "file": "NetherOres-2.2.2-55.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/netherores/files/778725",
+    "signature": "9e0ec2669554fc03dd69b5afa019114b7e02d5d61352e82226d33325dff8b809",
+    "sha256": "2b13cb7d82e35d90b21f5103913a1a9ced6e01dcf6c2056126d8ceaf4c01e29f",
+    "id": "netherores",
+    "function": "Ocho menas del Nether, el bloque infestado y Hellfish como criatura registrada y resistente al fuego.",
+    "limits": "Reacción de piglins, explosiones de las menas, compatibilidad con otros mods y resto de minerales históricos.",
+    "focus": "Recursos en rutas no estándar y generación por dimensión.",
+    "items": [],
+    "blocks": [
+      {
+        "id": "nether_iron_ore",
+        "name": "Nether Iron Ore",
+        "texture": "minecraft:block/nether_gold_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 4
+      },
+      {
+        "id": "nether_copper_ore",
+        "name": "Nether Copper Ore",
+        "texture": "minecraft:block/gilded_blackstone",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 4
+      },
+      {
+        "id": "nether_gold_ore",
+        "name": "Nether Gold Ore",
+        "texture": "minecraft:block/nether_gold_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 4
+      },
+      {
+        "id": "hellfish_ore",
+        "name": "Hellfish Block",
+        "texture": "minecraft:block/netherrack",
+        "classic_behavior": "infested_ore",
+        "hardness": 2
+      },
+      {
+        "id": "nether_coal_ore",
+        "name": "Nether Coal Ore",
+        "texture": "minecraft:block/nether_gold_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 4
+      },
+      {
+        "id": "nether_diamond_ore",
+        "name": "Nether Diamond Ore",
+        "texture": "minecraft:block/nether_gold_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 4
+      },
+      {
+        "id": "nether_emerald_ore",
+        "name": "Nether Emerald Ore",
+        "texture": "minecraft:block/nether_gold_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 4
+      },
+      {
+        "id": "nether_lapis_ore",
+        "name": "Nether Lapis Ore",
+        "texture": "minecraft:block/nether_gold_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 4
+      },
+      {
+        "id": "nether_redstone_ore",
+        "name": "Nether Redstone Ore",
+        "texture": "minecraft:block/nether_gold_ore",
+        "requires_tool": true,
+        "mineable": "pickaxe",
+        "hardness": 4
+      }
+    ],
+    "recipes": [
+      {
+        "id": "smelt_iron",
+        "type": "smelting",
+        "result": "minecraft:iron_ingot",
+        "ingredient": "classic_port:nether_iron_ore",
+        "count": 2,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_copper",
+        "type": "smelting",
+        "result": "minecraft:copper_ingot",
+        "ingredient": "classic_port:nether_copper_ore",
+        "count": 2,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_gold",
+        "type": "smelting",
+        "result": "minecraft:gold_ingot",
+        "ingredient": "classic_port:nether_gold_ore",
+        "count": 2,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_coal",
+        "type": "smelting",
+        "result": "minecraft:coal",
+        "ingredient": "classic_port:nether_coal_ore",
+        "count": 2,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_diamond",
+        "type": "smelting",
+        "result": "minecraft:diamond",
+        "ingredient": "classic_port:nether_diamond_ore",
+        "count": 2,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_emerald",
+        "type": "smelting",
+        "result": "minecraft:emerald",
+        "ingredient": "classic_port:nether_emerald_ore",
+        "count": 2,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_lapis",
+        "type": "smelting",
+        "result": "minecraft:lapis_lazuli",
+        "ingredient": "classic_port:nether_lapis_ore",
+        "count": 2,
+        "experience": 0.35
+      },
+      {
+        "id": "smelt_redstone",
+        "type": "smelting",
+        "result": "minecraft:redstone",
+        "ingredient": "classic_port:nether_redstone_ore",
+        "count": 2,
+        "experience": 0.35
+      }
+    ],
+    "features": [],
+    "ores": [
+      {
+        "id": "nether_iron_ore",
+        "nether": true,
+        "count": 4,
+        "vein": 6,
+        "min_y": 10,
+        "max_y": 114
+      },
+      {
+        "id": "nether_copper_ore",
+        "nether": true,
+        "count": 4,
+        "vein": 6,
+        "min_y": 10,
+        "max_y": 114
+      },
+      {
+        "id": "nether_gold_ore",
+        "nether": true,
+        "count": 4,
+        "vein": 6,
+        "min_y": 10,
+        "max_y": 114
+      },
+      {
+        "id": "nether_coal_ore",
+        "nether": true,
+        "count": 2,
+        "vein": 4,
+        "min_y": 10,
+        "max_y": 114
+      },
+      {
+        "id": "nether_diamond_ore",
+        "nether": true,
+        "count": 2,
+        "vein": 4,
+        "min_y": 10,
+        "max_y": 114
+      },
+      {
+        "id": "nether_emerald_ore",
+        "nether": true,
+        "count": 2,
+        "vein": 4,
+        "min_y": 10,
+        "max_y": 114
+      },
+      {
+        "id": "nether_lapis_ore",
+        "nether": true,
+        "count": 2,
+        "vein": 4,
+        "min_y": 10,
+        "max_y": 114
+      },
+      {
+        "id": "nether_redstone_ore",
+        "nether": true,
+        "count": 2,
+        "vein": 4,
+        "min_y": 10,
+        "max_y": 114
+      },
+      {
+        "id": "hellfish_ore",
+        "nether": true,
+        "count": 3,
+        "vein": 4,
+        "min_y": 10,
+        "max_y": 100
+      }
+    ],
+    "download": "https://mediafilez.forgecdn.net/files/778/725/NetherOres-2.2.2-55.jar"
+  },
+  {
+    "version": "1.7.10",
+    "slug": "falling-meteors-mod",
+    "title": "Falling Meteors Mod",
+    "file": "meteors-1.7.10-2.14.3.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/falling-meteors-mod/files/2242266",
+    "signature": "cf33fb187311ddc7bdb8ebcce7360804cb66f14d38fcef9d32f3037b09b6ea74",
+    "sha256": "0120ad0559722f0090b8a1554a226e20bfffc6801a9c7874052f5d40dd4e5654",
+    "id": "meteors",
+    "function": "Caídas e impactos, Alien Creeper y Comet Kitty con tipos propios, escudo, congelador y equipo.",
+    "limits": "Geometría y animaciones exactas, efectos especiales, interfaces y ajustes históricos.",
+    "focus": "Subclases, metadatos, recetas, recursos y comportamiento.",
+    "existing": true,
+    "download": "https://mediafilez.forgecdn.net/files/2242/266/meteors-1.7.10-2.14.3.jar"
+  },
+  {
+    "version": "1.7.10",
+    "slug": "iron-chests",
+    "title": "Iron Chests",
+    "file": "ironchest-1.7.10-6.0.62.742-universal.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/iron-chests/files/2230908",
+    "signature": "90921a72adc119dfdaeb38573371a3e1eca298166c170dd8a74feda94286332d",
+    "sha256": "a300fcf2c43ab26eb1eb380a13efdcc6c1c46f0a502da219a4b58337df52ef7b",
+    "id": "ironchest",
+    "function": "Siete cofres de 45 a 108 ranuras. En los cofres grandes, agáchate y abre con la mano vacía para acceder a la segunda página.",
+    "limits": "DirtChest, transparencia del cofre de cristal, animación de tapa y artículos portátiles de actualización.",
+    "focus": "Metadatos JSON no estrictos y contenedores de varias capacidades.",
+    "items": [],
+    "blocks": [
+      {
+        "id": "copper_chest",
+        "name": "Copper Chest",
+        "texture": "minecraft:block/copper_block",
+        "classic_behavior": "storage",
+        "classic_slots": 45,
+        "sound": "metal"
+      },
+      {
+        "id": "iron_chest",
+        "name": "Iron Chest",
+        "texture": "minecraft:block/iron_block",
+        "classic_behavior": "storage",
+        "classic_slots": 54,
+        "sound": "metal"
+      },
+      {
+        "id": "gold_chest",
+        "name": "Gold Chest",
+        "texture": "minecraft:block/gold_block",
+        "classic_behavior": "storage",
+        "classic_slots": 81,
+        "sound": "metal"
+      },
+      {
+        "id": "diamond_chest",
+        "name": "Diamond Chest",
+        "texture": "minecraft:block/diamond_block",
+        "classic_behavior": "storage",
+        "classic_slots": 108,
+        "sound": "metal"
+      },
+      {
+        "id": "obsidian_chest",
+        "name": "Obsidian Chest",
+        "texture": "minecraft:block/obsidian",
+        "classic_behavior": "storage",
+        "classic_slots": 108,
+        "sound": "metal"
+      },
+      {
+        "id": "silver_chest",
+        "name": "Silver Chest",
+        "texture": "minecraft:block/quartz_block_side",
+        "classic_behavior": "storage",
+        "classic_slots": 72,
+        "sound": "metal"
+      },
+      {
+        "id": "crystal_chest",
+        "name": "Crystal Chest",
+        "texture": "minecraft:block/glass",
+        "classic_behavior": "storage",
+        "classic_slots": 108,
+        "sound": "metal"
+      }
+    ],
+    "recipes": [
+      {
+        "id": "copper_chest",
+        "type": "shaped",
+        "result": "classic_port:copper_chest",
+        "pattern": [
+          "III",
+          "ICI",
+          "III"
+        ],
+        "key": {
+          "I": "minecraft:copper_ingot",
+          "C": "minecraft:chest"
+        },
+        "count": 1
+      },
+      {
+        "id": "iron_chest",
+        "type": "shaped",
+        "result": "classic_port:iron_chest",
+        "pattern": [
+          "III",
+          "ICI",
+          "III"
+        ],
+        "key": {
+          "I": "minecraft:iron_ingot",
+          "C": "minecraft:chest"
+        },
+        "count": 1
+      },
+      {
+        "id": "gold_chest",
+        "type": "shaped",
+        "result": "classic_port:gold_chest",
+        "pattern": [
+          "AAA",
+          "ACA",
+          "AAA"
+        ],
+        "key": {
+          "A": "minecraft:gold_ingot",
+          "C": "classic_port:iron_chest"
+        },
+        "count": 1
+      },
+      {
+        "id": "diamond_chest",
+        "type": "shaped",
+        "result": "classic_port:diamond_chest",
+        "pattern": [
+          "AAA",
+          "ACA",
+          "AAA"
+        ],
+        "key": {
+          "A": "minecraft:diamond",
+          "C": "classic_port:gold_chest"
+        },
+        "count": 1
+      },
+      {
+        "id": "obsidian_chest",
+        "type": "shaped",
+        "result": "classic_port:obsidian_chest",
+        "pattern": [
+          "AAA",
+          "ACA",
+          "AAA"
+        ],
+        "key": {
+          "A": "minecraft:obsidian",
+          "C": "classic_port:diamond_chest"
+        },
+        "count": 1
+      },
+      {
+        "id": "silver_chest",
+        "type": "shaped",
+        "result": "classic_port:silver_chest",
+        "pattern": [
+          "AAA",
+          "ACA",
+          "AAA"
+        ],
+        "key": {
+          "A": "minecraft:iron_ingot",
+          "C": "classic_port:copper_chest"
+        },
+        "count": 1
+      },
+      {
+        "id": "crystal_chest",
+        "type": "shaped",
+        "result": "classic_port:crystal_chest",
+        "pattern": [
+          "AAA",
+          "ACA",
+          "AAA"
+        ],
+        "key": {
+          "A": "minecraft:glass",
+          "C": "classic_port:diamond_chest"
+        },
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2230/908/ironchest-1.7.10-6.0.62.742-universal.jar"
+  },
+  {
+    "version": "1.7.10",
+    "slug": "obsidiplates",
+    "title": "ObsidiPlates",
+    "file": "ObsidiPlates-1.7.10-universal-3.0.0.18.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/obsidiplates/files/2210527",
+    "signature": "f4c7942d1ca6c4b71523f1ae88a64174f5ad5735c3b2dca69beb7fa4b268995f",
+    "sha256": "c248122e9af4ec1e5ef30b0dead05288dced3d3d0f9e3d7ae199bd2058f73def",
+    "id": "obsidiplates",
+    "function": "Placa de obsidiana que activa redstone únicamente al pisarla un jugador.",
+    "limits": "Placas con otros filtros, modo silencioso e inversiones configurables.",
+    "focus": "Constructor de placa y consulta diferenciada de entidades.",
+    "items": [],
+    "blocks": [
+      {
+        "id": "obsidian_plate",
+        "name": "Obsidian Pressure Plate",
+        "texture": "minecraft:block/obsidian",
+        "classic_behavior": "player_plate",
+        "mineable": "pickaxe"
+      }
+    ],
+    "recipes": [
+      {
+        "id": "obsidian_plate",
+        "type": "shaped",
+        "result": "classic_port:obsidian_plate",
+        "pattern": [
+          "OO"
+        ],
+        "key": {
+          "O": "minecraft:obsidian"
+        },
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2210/527/ObsidiPlates-1.7.10-universal-3.0.0.18.jar"
+  },
+  {
+    "version": "1.7.10",
+    "slug": "extra-utilities",
+    "title": "Extra Utilities",
+    "file": "extrautilities-1.2.12.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/extra-utilities/files/2264383",
+    "signature": "9bcef1b271f3d095a525a798b614dac4eabc2ce77c9cb03a16e32cfbad4dbf06",
+    "sha256": "a1941ee4d4b965c4d2ddc6ec0e0b1eb3f3ff8c8b492a18a25b5fcf27c67ba58b",
+    "id": "extrautils",
+    "function": "Ocho niveles de adoquín comprimido con descompresión y textura de Extra Utilities.",
+    "limits": "Compresión de otros materiales, máquinas, generadores, teletransporte y resto de utilidades.",
+    "focus": "Compresión reversible con ingredientes propios.",
+    "items": [],
+    "blocks": [
+      {
+        "id": "compressed_cobblestone_1",
+        "name": "Compressed Cobblestone ×9",
+        "texture": "minecraft:block/cobblestone",
+        "mineable": "pickaxe"
+      },
+      {
+        "id": "compressed_cobblestone_2",
+        "name": "Compressed Cobblestone ×81",
+        "texture": "minecraft:block/cobblestone",
+        "mineable": "pickaxe"
+      },
+      {
+        "id": "compressed_cobblestone_3",
+        "name": "Compressed Cobblestone ×729",
+        "texture": "minecraft:block/cobblestone",
+        "mineable": "pickaxe"
+      },
+      {
+        "id": "compressed_cobblestone_4",
+        "name": "Compressed Cobblestone ×6561",
+        "texture": "minecraft:block/cobblestone",
+        "mineable": "pickaxe"
+      },
+      {
+        "id": "compressed_cobblestone_5",
+        "name": "Compressed Cobblestone ×59049",
+        "texture": "minecraft:block/cobblestone",
+        "mineable": "pickaxe"
+      },
+      {
+        "id": "compressed_cobblestone_6",
+        "name": "Compressed Cobblestone ×531441",
+        "texture": "minecraft:block/cobblestone",
+        "mineable": "pickaxe"
+      },
+      {
+        "id": "compressed_cobblestone_7",
+        "name": "Compressed Cobblestone ×4782969",
+        "texture": "minecraft:block/cobblestone",
+        "mineable": "pickaxe"
+      },
+      {
+        "id": "compressed_cobblestone_8",
+        "name": "Compressed Cobblestone ×43046721",
+        "texture": "minecraft:block/cobblestone",
+        "mineable": "pickaxe"
+      }
+    ],
+    "recipes": [
+      {
+        "id": "compress_1",
+        "type": "shaped",
+        "result": "classic_port:compressed_cobblestone_1",
+        "pattern": [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        "key": {
+          "C": "minecraft:cobblestone"
+        },
+        "count": 1
+      },
+      {
+        "id": "decompress_1",
+        "type": "shapeless",
+        "result": "minecraft:cobblestone",
+        "ingredients": [
+          "classic_port:compressed_cobblestone_1"
+        ],
+        "count": 9
+      },
+      {
+        "id": "compress_2",
+        "type": "shaped",
+        "result": "classic_port:compressed_cobblestone_2",
+        "pattern": [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        "key": {
+          "C": "classic_port:compressed_cobblestone_1"
+        },
+        "count": 1
+      },
+      {
+        "id": "decompress_2",
+        "type": "shapeless",
+        "result": "classic_port:compressed_cobblestone_1",
+        "ingredients": [
+          "classic_port:compressed_cobblestone_2"
+        ],
+        "count": 9
+      },
+      {
+        "id": "compress_3",
+        "type": "shaped",
+        "result": "classic_port:compressed_cobblestone_3",
+        "pattern": [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        "key": {
+          "C": "classic_port:compressed_cobblestone_2"
+        },
+        "count": 1
+      },
+      {
+        "id": "decompress_3",
+        "type": "shapeless",
+        "result": "classic_port:compressed_cobblestone_2",
+        "ingredients": [
+          "classic_port:compressed_cobblestone_3"
+        ],
+        "count": 9
+      },
+      {
+        "id": "compress_4",
+        "type": "shaped",
+        "result": "classic_port:compressed_cobblestone_4",
+        "pattern": [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        "key": {
+          "C": "classic_port:compressed_cobblestone_3"
+        },
+        "count": 1
+      },
+      {
+        "id": "decompress_4",
+        "type": "shapeless",
+        "result": "classic_port:compressed_cobblestone_3",
+        "ingredients": [
+          "classic_port:compressed_cobblestone_4"
+        ],
+        "count": 9
+      },
+      {
+        "id": "compress_5",
+        "type": "shaped",
+        "result": "classic_port:compressed_cobblestone_5",
+        "pattern": [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        "key": {
+          "C": "classic_port:compressed_cobblestone_4"
+        },
+        "count": 1
+      },
+      {
+        "id": "decompress_5",
+        "type": "shapeless",
+        "result": "classic_port:compressed_cobblestone_4",
+        "ingredients": [
+          "classic_port:compressed_cobblestone_5"
+        ],
+        "count": 9
+      },
+      {
+        "id": "compress_6",
+        "type": "shaped",
+        "result": "classic_port:compressed_cobblestone_6",
+        "pattern": [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        "key": {
+          "C": "classic_port:compressed_cobblestone_5"
+        },
+        "count": 1
+      },
+      {
+        "id": "decompress_6",
+        "type": "shapeless",
+        "result": "classic_port:compressed_cobblestone_5",
+        "ingredients": [
+          "classic_port:compressed_cobblestone_6"
+        ],
+        "count": 9
+      },
+      {
+        "id": "compress_7",
+        "type": "shaped",
+        "result": "classic_port:compressed_cobblestone_7",
+        "pattern": [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        "key": {
+          "C": "classic_port:compressed_cobblestone_6"
+        },
+        "count": 1
+      },
+      {
+        "id": "decompress_7",
+        "type": "shapeless",
+        "result": "classic_port:compressed_cobblestone_6",
+        "ingredients": [
+          "classic_port:compressed_cobblestone_7"
+        ],
+        "count": 9
+      },
+      {
+        "id": "compress_8",
+        "type": "shaped",
+        "result": "classic_port:compressed_cobblestone_8",
+        "pattern": [
+          "CCC",
+          "CCC",
+          "CCC"
+        ],
+        "key": {
+          "C": "classic_port:compressed_cobblestone_7"
+        },
+        "count": 1
+      },
+      {
+        "id": "decompress_8",
+        "type": "shapeless",
+        "result": "classic_port:compressed_cobblestone_7",
+        "ingredients": [
+          "classic_port:compressed_cobblestone_8"
+        ],
+        "count": 9
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2264/383/extrautilities-1.2.12.jar"
+  },
+  {
+    "version": "1.7.10",
+    "slug": "pams-harvestcraft",
+    "title": "Pam's HarvestCraft",
+    "file": "Pam's HarvestCraft 1.7.10Lb.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft/files/2270206",
+    "signature": "98c124c21bf4aa9a904f75c9377157cf21e53eef9728111fe84e9f7813aee643",
+    "sha256": "b0dc253702948d19d9c2d5191ae78ae022b65fac73210ca7313d7ef3b1cd7a57",
+    "id": "harvestcraft",
+    "function": "Harina, masa, tostadas, sándwich, zumos, compota y tarta con iconos originales.",
+    "limits": "Cultivos, utensilios y catálogo de alimentos completo.",
+    "focus": "Claves de traducción duplicadas y cadenas de fabricación.",
+    "items": [
+      {
+        "id": "flour",
+        "name": "Flour",
+        "texture": "minecraft:item/sugar"
+      },
+      {
+        "id": "dough",
+        "name": "Dough",
+        "texture": "minecraft:item/clay_ball"
+      },
+      {
+        "id": "toast",
+        "name": "Toast",
+        "texture": "minecraft:item/bread",
+        "nutrition": 5
+      },
+      {
+        "id": "toast_sandwich",
+        "name": "Toast Sandwich",
+        "texture": "minecraft:item/bread",
+        "nutrition": 8
+      },
+      {
+        "id": "apple_juice",
+        "name": "Apple Juice",
+        "texture": "minecraft:item/honey_bottle",
+        "nutrition": 4
+      },
+      {
+        "id": "apple_sauce",
+        "name": "Apple Sauce",
+        "texture": "minecraft:item/mushroom_stew",
+        "nutrition": 5
+      },
+      {
+        "id": "carrot_juice",
+        "name": "Carrot Juice",
+        "texture": "minecraft:item/honey_bottle",
+        "nutrition": 5
+      },
+      {
+        "id": "apple_pie",
+        "name": "Apple Pie",
+        "texture": "minecraft:item/pumpkin_pie",
+        "nutrition": 9
+      }
+    ],
+    "blocks": [],
+    "recipes": [
+      {
+        "id": "flour",
+        "type": "shapeless",
+        "result": "classic_port:flour",
+        "ingredients": [
+          "minecraft:wheat"
+        ],
+        "count": 1
+      },
+      {
+        "id": "dough",
+        "type": "shapeless",
+        "result": "classic_port:dough",
+        "ingredients": [
+          "classic_port:flour",
+          "minecraft:water_bucket"
+        ],
+        "count": 1
+      },
+      {
+        "id": "toast",
+        "type": "smelting",
+        "result": "classic_port:toast",
+        "ingredient": "minecraft:bread",
+        "count": 1,
+        "experience": 0.35
+      },
+      {
+        "id": "toast_sandwich",
+        "type": "shapeless",
+        "result": "classic_port:toast_sandwich",
+        "ingredients": [
+          "classic_port:toast",
+          "minecraft:bread",
+          "classic_port:toast"
+        ],
+        "count": 1
+      },
+      {
+        "id": "apple_juice",
+        "type": "shapeless",
+        "result": "classic_port:apple_juice",
+        "ingredients": [
+          "minecraft:apple",
+          "minecraft:glass_bottle"
+        ],
+        "count": 1
+      },
+      {
+        "id": "apple_sauce",
+        "type": "shapeless",
+        "result": "classic_port:apple_sauce",
+        "ingredients": [
+          "minecraft:apple",
+          "minecraft:sugar",
+          "minecraft:bowl"
+        ],
+        "count": 1
+      },
+      {
+        "id": "carrot_juice",
+        "type": "shapeless",
+        "result": "classic_port:carrot_juice",
+        "ingredients": [
+          "minecraft:carrot",
+          "minecraft:glass_bottle"
+        ],
+        "count": 1
+      },
+      {
+        "id": "apple_pie",
+        "type": "shapeless",
+        "result": "classic_port:apple_pie",
+        "ingredients": [
+          "minecraft:apple",
+          "classic_port:dough",
+          "minecraft:sugar"
+        ],
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2270/206/Pam%27s%20HarvestCraft%201.7.10Lb.jar"
+  },
+  {
+    "version": "1.7.10",
+    "slug": "usefulfood",
+    "title": "UsefulFood",
+    "file": "UsefulFood-1.7.10-1.4.5.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/usefulfood/files/2259526",
+    "signature": "ebd69cf8036d586e7878ba6544aefa8ec011c5c4751714e3cf2825c2d2506ddd",
+    "sha256": "170130436d9c65149f9b8d5d0d6b45c38b417ae3239db2794f410a5f1f568918",
+    "id": "usefulfood",
+    "function": "Once alimentos y bebidas comestibles con sus iconos originales, incluidos sándwiches y zumos.",
+    "limits": "Resto del catálogo histórico, pasteles colocables y estados de los recipientes.",
+    "focus": "Registros dentro de constructores de alimentos.",
+    "items": [
+      {
+        "id": "bread_slice",
+        "name": "Bread Slice",
+        "texture": "minecraft:item/bread",
+        "nutrition": 2
+      },
+      {
+        "id": "chicken_sandwich",
+        "name": "Chicken Sandwich",
+        "texture": "minecraft:item/cooked_chicken",
+        "nutrition": 8
+      },
+      {
+        "id": "egg_sandwich",
+        "name": "Egg Sandwich",
+        "texture": "minecraft:item/bread",
+        "nutrition": 6
+      },
+      {
+        "id": "apple_juice",
+        "name": "Apple Juice",
+        "texture": "minecraft:item/honey_bottle",
+        "nutrition": 4
+      },
+      {
+        "id": "cheese",
+        "name": "Cheese",
+        "texture": "minecraft:item/golden_carrot",
+        "nutrition": 3
+      },
+      {
+        "id": "cheese_sandwich",
+        "name": "Cheese Sandwich",
+        "texture": "minecraft:item/bread",
+        "nutrition": 7
+      },
+      {
+        "id": "fish_sandwich",
+        "name": "Fish Sandwich",
+        "texture": "minecraft:item/cooked_cod",
+        "nutrition": 8
+      },
+      {
+        "id": "steak_sandwich",
+        "name": "Steak Sandwich",
+        "texture": "minecraft:item/cooked_beef",
+        "nutrition": 9
+      },
+      {
+        "id": "melon_juice",
+        "name": "Melon Juice",
+        "texture": "minecraft:item/honey_bottle",
+        "nutrition": 4
+      },
+      {
+        "id": "cactus_juice",
+        "name": "Cactus Juice",
+        "texture": "minecraft:item/honey_bottle",
+        "nutrition": 4
+      },
+      {
+        "id": "carrot_juice",
+        "name": "Carrot Juice",
+        "texture": "minecraft:item/honey_bottle",
+        "nutrition": 5
+      }
+    ],
+    "blocks": [],
+    "recipes": [
+      {
+        "id": "bread_slice",
+        "type": "shapeless",
+        "result": "classic_port:bread_slice",
+        "ingredients": [
+          "minecraft:bread"
+        ],
+        "count": 4
+      },
+      {
+        "id": "chicken_sandwich",
+        "type": "shapeless",
+        "result": "classic_port:chicken_sandwich",
+        "ingredients": [
+          "classic_port:bread_slice",
+          "minecraft:cooked_chicken",
+          "classic_port:bread_slice"
+        ],
+        "count": 1
+      },
+      {
+        "id": "egg_sandwich",
+        "type": "shapeless",
+        "result": "classic_port:egg_sandwich",
+        "ingredients": [
+          "classic_port:bread_slice",
+          "minecraft:egg",
+          "classic_port:bread_slice"
+        ],
+        "count": 1
+      },
+      {
+        "id": "apple_juice",
+        "type": "shapeless",
+        "result": "classic_port:apple_juice",
+        "ingredients": [
+          "minecraft:apple",
+          "minecraft:glass_bottle"
+        ],
+        "count": 1
+      },
+      {
+        "id": "cheese",
+        "type": "shapeless",
+        "result": "classic_port:cheese",
+        "ingredients": [
+          "minecraft:milk_bucket"
+        ],
+        "count": 1
+      },
+      {
+        "id": "cheese_sandwich",
+        "type": "shapeless",
+        "result": "classic_port:cheese_sandwich",
+        "ingredients": [
+          "classic_port:bread_slice",
+          "classic_port:cheese",
+          "classic_port:bread_slice"
+        ],
+        "count": 1
+      },
+      {
+        "id": "fish_sandwich",
+        "type": "shapeless",
+        "result": "classic_port:fish_sandwich",
+        "ingredients": [
+          "classic_port:bread_slice",
+          "minecraft:cooked_cod",
+          "classic_port:bread_slice"
+        ],
+        "count": 1
+      },
+      {
+        "id": "steak_sandwich",
+        "type": "shapeless",
+        "result": "classic_port:steak_sandwich",
+        "ingredients": [
+          "classic_port:bread_slice",
+          "minecraft:cooked_beef",
+          "classic_port:bread_slice"
+        ],
+        "count": 1
+      },
+      {
+        "id": "melon_juice",
+        "type": "shapeless",
+        "result": "classic_port:melon_juice",
+        "ingredients": [
+          "minecraft:melon_slice",
+          "minecraft:glass_bottle"
+        ],
+        "count": 1
+      },
+      {
+        "id": "cactus_juice",
+        "type": "shapeless",
+        "result": "classic_port:cactus_juice",
+        "ingredients": [
+          "minecraft:cactus",
+          "minecraft:glass_bottle"
+        ],
+        "count": 1
+      },
+      {
+        "id": "carrot_juice",
+        "type": "shapeless",
+        "result": "classic_port:carrot_juice",
+        "ingredients": [
+          "minecraft:carrot",
+          "minecraft:glass_bottle"
+        ],
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2259/526/UsefulFood-1.7.10-1.4.5.jar"
+  },
+  {
+    "version": "1.7.10",
+    "slug": "iron-backpacks",
+    "title": "Iron Backpacks",
+    "file": "IronBackpacks-1.7.10-1.2.20.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/iron-backpacks/files/2339301",
+    "signature": "f00ed6ac2245dab355fa0fa57b6409ba0c29d1b7549c6e7470ccbb27456d80b5",
+    "sha256": "26e84f517c7ed856df3aa711d2d749ee8757d60ee6f5da1dc0741456b0b9b457",
+    "id": "ironbackpacks",
+    "function": "Cuatro niveles de mochilas con sus iconos e inventarios portátiles persistentes.",
+    "limits": "Pantalla, capacidades históricas por nivel y filtros y mejoras originales.",
+    "focus": "Dos variantes de transporte de inventario.",
+    "items": [
+      {
+        "id": "basic_backpack",
+        "name": "Basic Backpack",
+        "texture": "minecraft:item/brown_bundle",
+        "stack": 1,
+        "classic_behavior": "backpack"
+      },
+      {
+        "id": "iron_backpack",
+        "name": "Iron Backpack",
+        "texture": "minecraft:item/light_gray_bundle",
+        "stack": 1,
+        "classic_behavior": "backpack"
+      },
+      {
+        "id": "gold_backpack",
+        "name": "Gold Backpack",
+        "texture": "minecraft:item/yellow_bundle",
+        "stack": 1,
+        "classic_behavior": "backpack"
+      },
+      {
+        "id": "diamond_backpack",
+        "name": "Diamond Backpack",
+        "texture": "minecraft:item/cyan_bundle",
+        "stack": 1,
+        "classic_behavior": "backpack"
+      }
+    ],
+    "blocks": [],
+    "recipes": [
+      {
+        "id": "basic_backpack",
+        "type": "shaped",
+        "result": "classic_port:basic_backpack",
+        "pattern": [
+          "LSL",
+          "LCL",
+          "LLL"
+        ],
+        "key": {
+          "L": "minecraft:leather",
+          "S": "minecraft:string",
+          "C": "minecraft:chest"
+        },
+        "count": 1
+      },
+      {
+        "id": "iron_backpack",
+        "type": "shaped",
+        "result": "classic_port:iron_backpack",
+        "pattern": [
+          "III",
+          "IBI",
+          "III"
+        ],
+        "key": {
+          "I": "minecraft:iron_ingot",
+          "B": "classic_port:basic_backpack"
+        },
+        "count": 1
+      },
+      {
+        "id": "gold_backpack",
+        "type": "shaped",
+        "result": "classic_port:gold_backpack",
+        "pattern": [
+          "III",
+          "IBI",
+          "III"
+        ],
+        "key": {
+          "I": "minecraft:gold_ingot",
+          "B": "classic_port:iron_backpack"
+        },
+        "count": 1
+      },
+      {
+        "id": "diamond_backpack",
+        "type": "shaped",
+        "result": "classic_port:diamond_backpack",
+        "pattern": [
+          "III",
+          "IBI",
+          "III"
+        ],
+        "key": {
+          "I": "minecraft:diamond",
+          "B": "classic_port:gold_backpack"
+        },
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2339/301/IronBackpacks-1.7.10-1.2.20.jar"
+  },
+  {
+    "version": "1.7.10",
+    "slug": "stackie",
+    "title": "Stackie",
+    "file": "Stackie-1.7.10-1.6.0.36-universal.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/stackie/files/2248339",
+    "signature": "de53d93ace002e83468c8a1b5568b3895ea79ddedcb72dd134e0d5809deb5df2",
+    "sha256": "b4e1792ebfb98d25e16681b68cb9ccfcc7a3c99c6b8eef83b2f97de73a8c4384",
+    "id": "stackie",
+    "function": "Agrupa objetos caídos compatibles en un radio de tres bloques, conservando el máximo de pila del juego.",
+    "limits": "Agrupación de orbes y pilas en suelo por encima del límite estándar.",
+    "focus": "Eventos de nivel sin inventario ni recetas propias.",
+    "items": [],
+    "blocks": [],
+    "recipes": [],
+    "features": [
+      "stackie"
+    ],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2248/339/Stackie-1.7.10-1.6.0.36-universal.jar"
+  },
+  {
+    "version": "1.7.10",
+    "slug": "rope-bridge",
+    "title": "Rope Bridge",
+    "file": "RopeBridge-v1.3-mc1.7.10.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/rope-bridge/files/2282214",
+    "signature": "c6ea392b55861fe64f70e394d497b2a5c52a01d375835e2af65bae1dcf785c74",
+    "sha256": "740040f00da476478b3b61365d6b3d0bb078cc3ef426fa198e228d6db6bfc98d",
+    "id": "ropebridge",
+    "function": "Herramienta original y tablones visualmente diferenciados, con pasarela recta entre dos bordes.",
+    "limits": "Gancho animado, diagonales, cuerdas, escaleras y otros tipos de madera.",
+    "focus": "Interacción con ítems, inventario y edición limitada del mundo.",
+    "items": [
+      {
+        "id": "bridge_builder",
+        "name": "Bridge Builder",
+        "texture": "minecraft:item/crossbow_standby",
+        "stack": 1,
+        "classic_behavior": "rope_bridge"
+      }
+    ],
+    "blocks": [
+      {
+        "id": "bridge_board",
+        "name": "Bridge Board",
+        "texture": "minecraft:block/oak_planks",
+        "classic_behavior": "rope_board",
+        "sound": "wood"
+      }
+    ],
+    "recipes": [
+      {
+        "id": "bridge_builder",
+        "type": "shaped",
+        "result": "classic_port:bridge_builder",
+        "pattern": [
+          " IS",
+          "PIS",
+          " PI"
+        ],
+        "key": {
+          "P": "#minecraft:planks",
+          "I": "minecraft:iron_ingot",
+          "S": "minecraft:string"
+        },
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2282/214/RopeBridge-v1.3-mc1.7.10.jar"
+  },
+  {
+    "version": "1.7.10",
+    "slug": "hopper-ducts",
+    "title": "Hopper Ducts",
+    "file": "hopperductmod-1.7.10-1.3.2.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/hopper-ducts/files/2211247",
+    "signature": "952f516adad6ae76f220611c7872679e6acee5b166035c9c240df61ab441b5e0",
+    "sha256": "d4eb6a9ea8a90ea86f2f6c43b8b8dd7542da920792d38ea6f209df26e2e7692f",
+    "id": "hopperducts",
+    "function": "Conducto y tolva con rejilla, ambos con inventario y transferencia descendente.",
+    "limits": "Orientaciones laterales y ascendentes y filtrado de la rejilla original.",
+    "focus": "Tick de bloque, redstone y transferencia a contenedores vanilla.",
+    "items": [],
+    "blocks": [
+      {
+        "id": "hopper_duct",
+        "name": "Hopper Duct",
+        "texture": "minecraft:block/iron_block",
+        "classic_behavior": "duct",
+        "classic_slots": 9,
+        "sound": "metal"
+      },
+      {
+        "id": "grated_hopper",
+        "name": "Grated Hopper",
+        "texture": "minecraft:block/iron_block",
+        "classic_behavior": "duct",
+        "classic_slots": 9,
+        "sound": "metal"
+      }
+    ],
+    "recipes": [
+      {
+        "id": "hopper_duct",
+        "type": "shaped",
+        "result": "classic_port:hopper_duct",
+        "count": 4,
+        "pattern": [
+          "IWI",
+          " I "
+        ],
+        "key": {
+          "I": "minecraft:iron_ingot",
+          "W": "#minecraft:planks"
+        }
+      },
+      {
+        "id": "grated_hopper",
+        "type": "shapeless",
+        "result": "classic_port:grated_hopper",
+        "ingredients": [
+          "minecraft:hopper",
+          "minecraft:iron_bars"
+        ],
+        "count": 1
+      }
+    ],
+    "features": [],
+    "ores": [],
+    "download": "https://mediafilez.forgecdn.net/files/2211/247/hopperductmod-1.7.10-1.3.2.jar"
+  }
+]

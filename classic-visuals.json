@@ -1,0 +1,410 @@
+{
+  "models": {
+    "bibliocraft": {
+      "bookcase": {
+        "path": "assets/bibliocraft/textures/models/bookcase_empty1.png",
+        "uv": [
+          0,
+          0,
+          7.5,
+          7.5
+        ],
+        "front": "assets/bibliocraft/textures/models/bookcase_books.png",
+        "front_uv": [
+          0,
+          0,
+          3.75,
+          7
+        ]
+      },
+      "generic_shelf": {
+        "path": "assets/bibliocraft/textures/models/genericshelf1.png",
+        "uv": [
+          0,
+          0,
+          7,
+          7
+        ]
+      },
+      "potion_shelf": {
+        "path": "assets/bibliocraft/textures/models/potionshelf1.png",
+        "uv": [
+          0,
+          0,
+          7,
+          7
+        ]
+      }
+    },
+    "natura": {
+      "cloud": {
+        "path": "assets/natura/textures/blocks/cloud_white.png"
+      },
+      "dark_cloud": {
+        "path": "assets/natura/textures/blocks/cloud_dark.png"
+      },
+      "ash_cloud": {
+        "path": "assets/natura/textures/blocks/cloud_gray.png"
+      },
+      "sulfur_cloud": {
+        "path": "assets/natura/textures/blocks/cloud_sulfur.png"
+      },
+      "imp_leather": {
+        "path": "assets/natura/textures/items/leather_imp.png"
+      }
+    },
+    "carpentersblocks": {
+      "carpenter_block": {
+        "path": "assets/carpentersblocks/textures/blocks/general/full_frame.png"
+      }
+    },
+    "randomthings": {
+      "white_lamp": {
+        "path": "assets/randomthings/textures/blocks/CredstoneLight.png",
+        "lit": "assets/randomthings/textures/blocks/CredstoneLight_lit.png",
+        "tint": "#ffffff"
+      },
+      "red_lamp": {
+        "path": "assets/randomthings/textures/blocks/CredstoneLight.png",
+        "lit": "assets/randomthings/textures/blocks/CredstoneLight_lit.png",
+        "tint": "#ab3030"
+      },
+      "blue_lamp": {
+        "path": "assets/randomthings/textures/blocks/CredstoneLight.png",
+        "lit": "assets/randomthings/textures/blocks/CredstoneLight_lit.png",
+        "tint": "#4445ad"
+      },
+      "green_lamp": {
+        "path": "assets/randomthings/textures/blocks/CredstoneLight.png",
+        "lit": "assets/randomthings/textures/blocks/CredstoneLight_lit.png",
+        "tint": "#496d20"
+      }
+    },
+    "tmechworks": {
+      "drawbridge": {
+        "path": "assets/tmechworks/textures/blocks/machines/drawbridge_side.png",
+        "front": "assets/tmechworks/textures/blocks/machines/drawbridge_side_face.png",
+        "top": "assets/tmechworks/textures/blocks/machines/drawbridge_top.png",
+        "bottom": "assets/tmechworks/textures/blocks/machines/drawbridge_bottom.png"
+      },
+      "bridge_segment": {
+        "path": "assets/tmechworks/textures/blocks/machines/drawbridge_bottom_extended.png"
+      }
+    },
+    "backpack": {
+      "backpack": {
+        "path": "assets/backpacks16840/textures/items/backpack.brown.png"
+      }
+    },
+    "simpleores": {
+      "tin_ore": {
+        "path": "assets/simpleores/textures/blocks/tinOre.png"
+      },
+      "tin_ingot": {
+        "path": "assets/simpleores/textures/items/tinIngot.png"
+      },
+      "mythril_ore": {
+        "path": "assets/simpleores/textures/blocks/mythrilOre.png"
+      },
+      "mythril_ingot": {
+        "path": "assets/simpleores/textures/items/mythrilIngot.png"
+      },
+      "adamantium_ore": {
+        "path": "assets/simpleores/textures/blocks/adamantiumOre.png"
+      },
+      "adamantium_ingot": {
+        "path": "assets/simpleores/textures/items/adamantiumIngot.png"
+      },
+      "copper_ore": {
+        "path": "assets/simpleores/textures/blocks/copperOre.png"
+      },
+      "copper_ingot": {
+        "path": "assets/simpleores/textures/items/copperIngot.png"
+      },
+      "onyx_ore": {
+        "path": "assets/simpleores/textures/blocks/onyxOre.png"
+      },
+      "onyx_ingot": {
+        "path": "assets/simpleores/textures/items/onyxIngot.png"
+      },
+      "onyx": {
+        "path": "assets/simpleores/textures/items/onyxGem.png"
+      }
+    },
+    "netherores": {
+      "nether_iron_ore": {
+        "path": "assets/netherores/textures/blocks/Iron.png"
+      },
+      "nether_copper_ore": {
+        "path": "assets/netherores/textures/blocks/Copper.png"
+      },
+      "nether_gold_ore": {
+        "path": "assets/netherores/textures/blocks/Gold.png"
+      },
+      "nether_coal_ore": {
+        "path": "assets/netherores/textures/blocks/Coal.png"
+      },
+      "nether_diamond_ore": {
+        "path": "assets/netherores/textures/blocks/Diamond.png"
+      },
+      "nether_emerald_ore": {
+        "path": "assets/netherores/textures/blocks/Emerald.png"
+      },
+      "nether_lapis_ore": {
+        "path": "assets/netherores/textures/blocks/Lapis.png"
+      },
+      "nether_redstone_ore": {
+        "path": "assets/netherores/textures/blocks/Redstone.png"
+      },
+      "hellfish_ore": {
+        "path": "assets/netherores/textures/blocks/tile.netherores.hellfish.png"
+      }
+    },
+    "ironchest": {
+      "copper_chest": {
+        "path": "assets/ironchest/textures/blocks/copper_side.png",
+        "front": "assets/ironchest/textures/blocks/copper_front.png",
+        "top": "assets/ironchest/textures/blocks/copper_top.png"
+      },
+      "iron_chest": {
+        "path": "assets/ironchest/textures/blocks/iron_side.png",
+        "front": "assets/ironchest/textures/blocks/iron_front.png",
+        "top": "assets/ironchest/textures/blocks/iron_top.png"
+      },
+      "gold_chest": {
+        "path": "assets/ironchest/textures/blocks/gold_side.png",
+        "front": "assets/ironchest/textures/blocks/gold_front.png",
+        "top": "assets/ironchest/textures/blocks/gold_top.png"
+      },
+      "diamond_chest": {
+        "path": "assets/ironchest/textures/blocks/diamond_side.png",
+        "front": "assets/ironchest/textures/blocks/diamond_front.png",
+        "top": "assets/ironchest/textures/blocks/diamond_top.png"
+      },
+      "obsidian_chest": {
+        "path": "assets/ironchest/textures/blocks/obsidian_side.png",
+        "front": "assets/ironchest/textures/blocks/obsidian_front.png",
+        "top": "assets/ironchest/textures/blocks/obsidian_top.png"
+      },
+      "silver_chest": {
+        "path": "assets/ironchest/textures/blocks/silver_side.png",
+        "front": "assets/ironchest/textures/blocks/silver_front.png",
+        "top": "assets/ironchest/textures/blocks/silver_top.png"
+      },
+      "crystal_chest": {
+        "path": "assets/ironchest/textures/blocks/crystal_side.png",
+        "front": "assets/ironchest/textures/blocks/crystal_front.png",
+        "top": "assets/ironchest/textures/blocks/crystal_top.png"
+      }
+    },
+    "extrautils": {
+      "compressed_cobblestone_1": {
+        "path": "assets/extrautils/textures/blocks/cobble2.png"
+      },
+      "compressed_cobblestone_2": {
+        "path": "assets/extrautils/textures/blocks/cobble2.png"
+      },
+      "compressed_cobblestone_3": {
+        "path": "assets/extrautils/textures/blocks/cobble2.png"
+      },
+      "compressed_cobblestone_4": {
+        "path": "assets/extrautils/textures/blocks/cobble2.png"
+      },
+      "compressed_cobblestone_5": {
+        "path": "assets/extrautils/textures/blocks/cobble2.png"
+      },
+      "compressed_cobblestone_6": {
+        "path": "assets/extrautils/textures/blocks/cobble2.png"
+      },
+      "compressed_cobblestone_7": {
+        "path": "assets/extrautils/textures/blocks/cobble2.png"
+      },
+      "compressed_cobblestone_8": {
+        "path": "assets/extrautils/textures/blocks/cobble2.png"
+      }
+    },
+    "harvestcraft": {
+      "flour": {
+        "path": "assets/harvestcraft/textures/items/flourItem.png"
+      },
+      "dough": {
+        "path": "assets/harvestcraft/textures/items/doughItem.png"
+      },
+      "toast": {
+        "path": "assets/harvestcraft/textures/items/toastItem.png"
+      },
+      "toast_sandwich": {
+        "path": "assets/harvestcraft/textures/items/toastsandwichItem.png"
+      },
+      "cutting_board": {
+        "path": "assets/harvestcraft/textures/items/cuttingboardItem.png"
+      },
+      "apple_juice": {
+        "path": "assets/harvestcraft/textures/items/applejuiceItem.png"
+      },
+      "apple_sauce": {
+        "path": "assets/harvestcraft/textures/items/applesauceItem.png"
+      },
+      "carrot_juice": {
+        "path": "assets/harvestcraft/textures/items/carrotjuiceItem.png"
+      },
+      "baked_beans": {
+        "path": "assets/harvestcraft/textures/items/bakedbeansItem.png"
+      },
+      "apple_pie": {
+        "path": "assets/harvestcraft/textures/items/applepieItem.png"
+      }
+    },
+    "usefulfood": {
+      "bread_slice": {
+        "path": "assets/usefulfood/textures/items/BreadSlice.png"
+      },
+      "chicken_sandwich": {
+        "path": "assets/usefulfood/textures/items/ChickenSandwich.png"
+      },
+      "egg_sandwich": {
+        "path": "assets/usefulfood/textures/items/EggSandwich.png"
+      },
+      "apple_juice": {
+        "path": "assets/usefulfood/textures/items/AppleJuice.png"
+      },
+      "cheese": {
+        "path": "assets/usefulfood/textures/items/Cheese.png"
+      },
+      "cheese_sandwich": {
+        "path": "assets/usefulfood/textures/items/CheeseSandwich.png"
+      },
+      "fish_sandwich": {
+        "path": "assets/usefulfood/textures/items/FishSandwich.png"
+      },
+      "steak_sandwich": {
+        "path": "assets/usefulfood/textures/items/SteakSandwich.png"
+      },
+      "melon_juice": {
+        "path": "assets/usefulfood/textures/items/MelonJuice.png"
+      },
+      "cactus_juice": {
+        "path": "assets/usefulfood/textures/items/CactusJuice.png"
+      },
+      "carrot_juice": {
+        "path": "assets/usefulfood/textures/items/CarrotJuice.png"
+      }
+    },
+    "ironbackpacks": {
+      "basic_backpack": {
+        "path": "assets/ironbackpacks/textures/items/backpack_basic.png"
+      },
+      "iron_backpack": {
+        "path": "assets/ironbackpacks/textures/items/backpack_iron.png"
+      },
+      "gold_backpack": {
+        "path": "assets/ironbackpacks/textures/items/backpack_gold.png"
+      },
+      "diamond_backpack": {
+        "path": "assets/ironbackpacks/textures/items/backpack_diamond.png"
+      }
+    },
+    "ropebridge": {
+      "bridge_builder": {
+        "path": "assets/ropebridge/textures/items/bridge_builder.png"
+      },
+      "bridge_board": {
+        "path": "assets/ropebridge/textures/blocks/bridge_block_side.png",
+        "front": "assets/ropebridge/textures/blocks/bridge_block_front.png",
+        "top": "assets/ropebridge/textures/blocks/bridge_block_top.png",
+        "bottom": "assets/ropebridge/textures/blocks/bridge_block_bot.png",
+        "shape": "board"
+      }
+    },
+    "hopperducts": {
+      "hopper_duct": {
+        "path": "assets/hopperductmod/textures/items/hopperduct.png",
+        "shape": "duct"
+      },
+      "grated_hopper": {
+        "path": "assets/hopperductmod/textures/items/gratedhopper.png",
+        "shape": "duct"
+      }
+    }
+  },
+  "mobs": {
+    "meteors": [
+      {
+        "id": "alien_creeper",
+        "kind": "alien",
+        "name": "Alien Creeper",
+        "width": 0.6,
+        "height": 1.7,
+        "health": 24,
+        "skin": "assets/meteors/textures/entities/meteorcreeper.png"
+      },
+      {
+        "id": "comet_kitty",
+        "kind": "kitten",
+        "name": "Comet Kitty",
+        "width": 0.6,
+        "height": 0.7,
+        "health": 16,
+        "skin": "assets/meteors/textures/entities/cometKitty.png"
+      }
+    ],
+    "natura": [
+      {
+        "id": "imp",
+        "kind": "imp",
+        "name": "Imp",
+        "width": 0.8,
+        "height": 1.2,
+        "health": 40,
+        "skin": "assets/natura/textures/mob/imp.png",
+        "nether": true,
+        "drop": "imp_leather"
+      },
+      {
+        "id": "heatscar_spider",
+        "kind": "spider",
+        "name": "Heatscar Spider",
+        "width": 1.7,
+        "height": 0.95,
+        "health": 50,
+        "damage": 4,
+        "skin": "assets/natura/textures/mob/flamespider.png",
+        "nether": true
+      },
+      {
+        "id": "baby_heatscar_spider",
+        "kind": "spider_baby",
+        "name": "Baby Heatscar Spider",
+        "width": 0.7,
+        "height": 0.5,
+        "health": 8,
+        "damage": 2,
+        "skin": "assets/natura/textures/mob/flamespider.png",
+        "nether": true
+      },
+      {
+        "id": "nitro_creeper",
+        "kind": "nitro",
+        "name": "Nitro Creeper",
+        "width": 0.6,
+        "height": 1.7,
+        "health": 20,
+        "skin": "assets/natura/textures/mob/creeperunstable.png",
+        "nether": true
+      }
+    ],
+    "netherores": [
+      {
+        "id": "hellfish",
+        "kind": "hellfish",
+        "name": "Hellfish",
+        "width": 0.4,
+        "height": 0.3,
+        "health": 12.5,
+        "damage": 2,
+        "skin": "assets/netherores/textures/mob/hellfish.png",
+        "nether": true
+      }
+    ]
+  }
+}
