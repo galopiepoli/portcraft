@@ -2,6 +2,19 @@
 
 PortCraft analiza mods Forge de Minecraft 1.6.4 y 1.7.10 y crea adaptaciones Fabric para Minecraft Java 26.3. Incluye interfaz web local, CLI, runtime Java integrado, perfiles de 20 mods clásicos y scripts de compilación para Windows y macOS Monterey (12) o posterior.
 
+## Documentación y créditos
+
+- [Cómo funciona el sistema](docs/FUNCIONAMIENTO.md): análisis, perfiles, recursos, runtime, CLI, escritorio y límites.
+- [Los 20 mods, uno por uno](docs/MODS.md): edición exacta, autores, funciones implementadas, cambios y pendientes.
+- [Créditos de los creadores originales](CREDITS.md).
+- [Resultados de la nueva ejecución](downloads/RESULTADOS-20-ports.md).
+
+**PortCraft genera adaptaciones parciales.** Por ejemplo, Backpacks! y los cuatro niveles de Iron Backpacks usan el almacenamiento del bundle moderno; no conservan sus cuadrículas, capacidades ni mejoras históricas. Los mobs usan modelos base modernos con sus pieles originales cuando están disponibles.
+
+## Descargas
+
+En [downloads/](downloads/) encontrarás Windows x64, Mac Intel, Mac ARM, código fuente y la [colección de veinte ports regenerados](downloads/PortCraft-20-ports-retest.zip), con informes y logs. Abre cada ZIP y pulsa **Download raw file**. El ZIP de fuentes corresponde a la entrega local 1.0.1; esta documentación se mantiene en la rama principal.
+
 ## Requisitos
 
 - Windows 10/11 x64 o macOS 12 Monterey o posterior (Intel o Apple Silicon).
