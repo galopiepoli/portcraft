@@ -55,3 +55,10 @@ Los ports son adaptaciones parciales, no una conversión universal de bytecode. 
 ## Verificación de la colección
 
 Los 20 ports se cargaron juntos en Minecraft 26.3 y pasaron las 8 pruebas GameTest publicadas con el entorno de integración del proyecto. El manifiesto ofrece hashes SHA-256 de los JAR para verificar la descarga.
+
+
+## Comprobación de recursos visuales
+
+Al convertir con `copy_assets` activado se comprueban las referencias propias de modelos y texturas. El campo `validacion_visual` de `portcraft-report.json` enumera las referencias a texturas de Minecraft y las comprobaciones realizadas. Una referencia de Minecraft puede ser deliberada, por ejemplo una placa basada en obsidiana; el informe permite revisarla. Las texturas originales obligatorias de los perfiles reconocidos producen un error si faltan en el JAR original.
+
+El paquete de la colección distribuible incluye JAR con sustitutos visuales. Para crear los veinte con sus texturas originales, ejecuta `python3 instalar_clasicos.py` o sube los originales en la interfaz. La comprobación no reproduce automáticamente modelos 3D, animaciones o mecánicas arbitrarias.

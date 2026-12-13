@@ -11,6 +11,15 @@ def audit_assets(entries, namespace):
         if not path.startswith(prefix) or not path.endswith('.json'):
             continue
         model = json.loads(data)
+        parent = model.get('parent')
+        if isinstance(parent, str):
+            parent_ns, separator, parent_name = parent.partition(':')
+            if not separator:
+                parent_ns, parent_name = namespace, parent_ns
+            if parent_ns == namespace:
+                expected = f'assets/{namespace}/models/{parent_name}.json'
+                if expected not in entries:
+                    missing.append({'modelo': path, 'capa': 'parent', 'textura': parent, 'archivo': expected})
         textures = model.get('textures', {})
         if not isinstance(textures, dict):
             continue

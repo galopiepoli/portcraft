@@ -23,12 +23,12 @@ function updateButtons() {
 
 function select(file) {
   if (!file) return;
-  if (!/\.(jar|zip)$/i.test(file.name) || file.size > 24 * 1024 * 1024 || file.size === 0) {
+  if (!/\.(jar|zip)$/i.test(file.name) || file.size > 64 * 1024 * 1024 || file.size === 0) {
     activeFile = undefined;
     byId("filename").textContent = "Seleccionar archivo";
     byId("analysis").hidden = true;
     updateButtons();
-    showStatus("Selecciona un JAR o ZIP de entre 1 byte y 24 MiB.", true);
+    showStatus("Selecciona un JAR o ZIP de entre 1 byte y 64 MiB.", true);
     return;
   }
   activeFile = file;
