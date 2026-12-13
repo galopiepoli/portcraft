@@ -25,7 +25,7 @@
       "origen": "1.6.4",
       "pendiente": "Etiquetas, renderizado del contenido, filtros por objeto y muebles restantes.",
       "recetas": 3,
-      "sha256_jar": "89bdb51ffef24fe267cd7b06591442b95297e8aa57fa74709c5bfd33257b190f",
+      "sha256_jar": "c319720f53b40756dc85c25ecdb2e058a0de9d6053942f4dfab6f3e7bb8d6f54",
       "sha256_original": "1357a02ed71fd6787542b1c8880cecfb1f6af0d49a8641204853cc0ac117976b",
       "texturas_originales": 0
     },
@@ -44,9 +44,9 @@
       "mobs": 4,
       "mod": "natura",
       "origen": "1.6.4",
-      "pendiente": "Árboles, cultivos, flechas, animaciones de Imp y reglas exactas de generación originales.",
+      "pendiente": "Árboles, cultivos, flechas,  reglas exactas de generación originales.",
       "recetas": 4,
-      "sha256_jar": "919077f76f27b473d4920c2878816481edc1f51a2850b7630f2b99a8fef11974",
+      "sha256_jar": "701d848b3f2e2604bbe941b33a90d0e236e2192f0ea90a66c3643edbe12256a6",
       "sha256_original": "b4c7f6ce89e36bbef9d0f0505e51204f01ecb9192556bad1ebe9e563524ac922",
       "texturas_originales": 0
     },
@@ -67,7 +67,7 @@
       "origen": "1.6.4",
       "pendiente": "Pendientes, puertas, herramientas originales y revestimientos arbitrarios.",
       "recetas": 1,
-      "sha256_jar": "07dbe84096c3b788bc9c28a68fec6d2ea0413c230275e9b359b942692ef6cab0",
+      "sha256_jar": "6c74594c02a3422b265714b0830fcbc54c38a91e5550e4bb02326f6ec64e92d8",
       "sha256_original": "40b1118719907a241b0661b152d05a5af52ae36ec5b6bebe142db506ad499b78",
       "texturas_originales": 0
     },
@@ -88,7 +88,7 @@
       "origen": "1.6.4",
       "pendiente": "Detectores, teleportación y resto de los colores y utilidades.",
       "recetas": 4,
-      "sha256_jar": "a3520e529de727c1dd15663273f92383165e94e16edb8404e42f78dede532e76",
+      "sha256_jar": "e00fb4e9defa97e5a24f09c7254befdd48bf89fbb2c9e9385494d08a67eb64c9",
       "sha256_original": "cc3b350aed5a41b48da68ebcea27cb156c4eed6347bf060bbdbb00b5109faa49",
       "texturas_originales": 0
     },
@@ -109,7 +109,7 @@
       "origen": "1.6.4",
       "pendiente": "Inventario de bloques, direcciones configurables, cables y otros mecanismos.",
       "recetas": 1,
-      "sha256_jar": "050d251198993c3ee5f358f3fe5ec245dc443114a7a3db9a3687e5ba093c41f2",
+      "sha256_jar": "1c0980947d58deda24a5710bc8be5cb1fd4b015a249932e5d47931140d033d46",
       "sha256_original": "e8e599a8c657f192ff50f579393ce071bfd798f8921cb3cee87ab41391f20013",
       "texturas_originales": 0
     },
@@ -130,7 +130,7 @@
       "origen": "1.6.4",
       "pendiente": "Compatibilidad con árboles de otros mods, búsqueda diagonal y configuración histórica.",
       "recetas": 0,
-      "sha256_jar": "269fb33cae155ec1fdad68f23e6a749fe16ddda6351f08657c4717ef953f44b6",
+      "sha256_jar": "cf9d62108fd48d1725254c2ded4544581c4d88981c22d1e793c0011fdb7de616",
       "sha256_original": "67629c8d401c872267f1b6b2da10719089ffa599412bc104aa7d8cbd531892fb",
       "texturas_originales": 0
     },
@@ -151,7 +151,7 @@
       "origen": "1.6.4",
       "pendiente": "Teclas configurables, listas históricas y perfiles por herramienta.",
       "recetas": 0,
-      "sha256_jar": "72ff55ba297db8e90eeaffdf95f4da1643335b0eeee0ee6ef878de8a8872b823",
+      "sha256_jar": "ec19458e8a7ded10684b6a329b204bebdbbadec2bc148a7cacea1fca79ff9dc1",
       "sha256_original": "a8098f681ae584ad09398d9fc2aff5d7348697ef5fffc039fb02353f6dad37ac",
       "texturas_originales": 0
     },
@@ -165,14 +165,14 @@
       "cobertura": "adaptación parcial",
       "fuente": "https://www.curseforge.com/minecraft/mc-mods/backpacks/files/2217290",
       "fuentes_recuperadas": 0,
-      "función": "Mochila de cuero con inventario portátil persistente mediante el componente bundle.",
+      "función": "Mochila de cuero con inventario portátil persistente de 27 ranuras en cuadrícula.",
       "items": 1,
       "mobs": 0,
       "mod": "backpack",
       "origen": "1.6.4",
-      "pendiente": "Tamaños y pantalla de cuadrícula originales, tintes y mejoras.",
+      "pendiente": "Tamaños configurables y pantalla histórica, tintes y mejoras.",
       "recetas": 1,
-      "sha256_jar": "42b28b5ad1ad55c2549241a6a37990d75811a58d36034556ed84a8f437cd5f2f",
+      "sha256_jar": "a4a85435ef5ecfb675720ac8170286d0aa366de79082b8aa807c0b52cfb13814",
       "sha256_original": "ac9621f4f5beb152e035b37128b08777096b03252cf90992d7cc263b20b845b4",
       "texturas_originales": 0
     },
@@ -193,7 +193,7 @@
       "origen": "1.6.4",
       "pendiente": "Herramientas, armaduras y balance de generación del original.",
       "recetas": 5,
-      "sha256_jar": "71accbd1db7bb145467e8472301a7db57584facb2114d1385567aff74a2721ee",
+      "sha256_jar": "8f3d7fe954fef88262f8371bba4c71cba55867e78a1581ea16b0b6afcf88bbb0",
       "sha256_original": "40d6dec5aaef51427da579d023fcb8c95a2bfc1f361c63cd435fbf45217eaca2",
       "texturas_originales": 0
     },
@@ -214,7 +214,7 @@
       "origen": "1.6.4",
       "pendiente": "Reacción de piglins, explosiones de las menas, compatibilidad con otros mods y resto de minerales históricos.",
       "recetas": 8,
-      "sha256_jar": "2060ef04f8e044ec7766811f4af330da2da008f03a3b4430fbe5653eef483fc5",
+      "sha256_jar": "cc760440161ec57fb1ab1f5ddae7713f4a2b246dc4d0c581b4e3a5814c9417b8",
       "sha256_original": "2b13cb7d82e35d90b21f5103913a1a9ced6e01dcf6c2056126d8ceaf4c01e29f",
       "texturas_originales": 0
     },
@@ -235,7 +235,7 @@
       "origen": "1.7.10",
       "pendiente": "Geometría y animaciones exactas, efectos especiales, interfaces y ajustes históricos.",
       "recetas": 58,
-      "sha256_jar": "764e69003c1825bd9f121fcd3345e78ea77315945ec6033f8a29415d04b3165c",
+      "sha256_jar": "e7eb91cafa38c20f9e21601e3bff86a560bef8f08ad5eb568102e97c29f12346",
       "sha256_original": "0120ad0559722f0090b8a1554a226e20bfffc6801a9c7874052f5d40dd4e5654",
       "texturas_originales": 0
     },
@@ -256,7 +256,7 @@
       "origen": "1.7.10",
       "pendiente": "DirtChest, transparencia del cofre de cristal, animación de tapa y artículos portátiles de actualización.",
       "recetas": 7,
-      "sha256_jar": "0ba96b06e56129ff8a4adaf3dee3b615f748f5b897165fe3ae1beaede7d147c5",
+      "sha256_jar": "fbc18323f5a73d7e27b992b20e34c1c600d9605e9a39491af59e7a5d398d7b4b",
       "sha256_original": "a300fcf2c43ab26eb1eb380a13efdcc6c1c46f0a502da219a4b58337df52ef7b",
       "texturas_originales": 0
     },
@@ -277,7 +277,7 @@
       "origen": "1.7.10",
       "pendiente": "Placas con otros filtros, modo silencioso e inversiones configurables.",
       "recetas": 1,
-      "sha256_jar": "ab62d04c8f4a26540bd4699ea1dc2d6015adbb0eea90195500bb538f87541f8f",
+      "sha256_jar": "3c69e9ce4233d904823722d4149d59bfea55c90d5885300e0a84a44706ffc0e1",
       "sha256_original": "c248122e9af4ec1e5ef30b0dead05288dced3d3d0f9e3d7ae199bd2058f73def",
       "texturas_originales": 0
     },
@@ -298,7 +298,7 @@
       "origen": "1.7.10",
       "pendiente": "Compresión de otros materiales, máquinas, generadores, teletransporte y resto de utilidades.",
       "recetas": 16,
-      "sha256_jar": "0bda7ba1501d16a5fa56f5e21f7b727df48e7f2a82dcadc2fed232d2e5e3d765",
+      "sha256_jar": "c2a6abccb0acd283a5baa332de9a62441719ae7be9d7939c0ef298797c624531",
       "sha256_original": "a1941ee4d4b965c4d2ddc6ec0e0b1eb3f3ff8c8b492a18a25b5fcf27c67ba58b",
       "texturas_originales": 0
     },
@@ -319,7 +319,7 @@
       "origen": "1.7.10",
       "pendiente": "Cultivos, utensilios y catálogo de alimentos completo.",
       "recetas": 8,
-      "sha256_jar": "8ac3365be2fff479a83576c9fe442ebb706639adbc30b6b68439f7fb2f5bdbcd",
+      "sha256_jar": "4e2252b8c3815ae9585344b6d7228036f63c362f7c79ba305e4328f53d068760",
       "sha256_original": "b0dc253702948d19d9c2d5191ae78ae022b65fac73210ca7313d7ef3b1cd7a57",
       "texturas_originales": 0
     },
@@ -340,7 +340,7 @@
       "origen": "1.7.10",
       "pendiente": "Resto del catálogo histórico, pasteles colocables y estados de los recipientes.",
       "recetas": 11,
-      "sha256_jar": "d3dacff3fe7ae41b54e3887a81e75b3bbf1c79067d86db3345e39839dbd70d27",
+      "sha256_jar": "5423ee048b74dd2ec2507e49f05dd9a8405c996d0729b31c6fd48a7d92c1689d",
       "sha256_original": "170130436d9c65149f9b8d5d0d6b45c38b417ae3239db2794f410a5f1f568918",
       "texturas_originales": 0
     },
@@ -359,9 +359,9 @@
       "mobs": 0,
       "mod": "ironbackpacks",
       "origen": "1.7.10",
-      "pendiente": "Pantalla, capacidades históricas por nivel y filtros y mejoras originales.",
+      "pendiente": "Pantalla histórica de 11 columnas, filtros y mejoras originales.",
       "recetas": 4,
-      "sha256_jar": "7cbf8f5a52f3d0acfcb0769d5737978c21fe2cca3b161c16304de58ef8a0d0d8",
+      "sha256_jar": "a0d18e07dbdd777982258e46b9eda21dc31bfa30631b5e2106ad8ced0c5af28f",
       "sha256_original": "26e84f517c7ed856df3aa711d2d749ee8757d60ee6f5da1dc0741456b0b9b457",
       "texturas_originales": 0
     },
@@ -382,7 +382,7 @@
       "origen": "1.7.10",
       "pendiente": "Agrupación de orbes y pilas en suelo por encima del límite estándar.",
       "recetas": 0,
-      "sha256_jar": "5ae8a64b0e91b8b0ea55ab97ba97f44ebe2fd7bf5a1fbb1a9760ab75914d362c",
+      "sha256_jar": "45c0a32a5a3bb4b774dacc1408f786c3fa7b69f0338b367789ca4f2893d49dba",
       "sha256_original": "b4e1792ebfb98d25e16681b68cb9ccfcc7a3c99c6b8eef83b2f97de73a8c4384",
       "texturas_originales": 0
     },
@@ -403,7 +403,7 @@
       "origen": "1.7.10",
       "pendiente": "Gancho animado, diagonales, cuerdas, escaleras y otros tipos de madera.",
       "recetas": 1,
-      "sha256_jar": "49d79a750543783973be0fdffa8a416deda20854c9e00177603d27b66ee6d8c2",
+      "sha256_jar": "2f923edd773423e70fd677296b5a2a550ca87fbafb788f53c97d7427e1d3331c",
       "sha256_original": "740040f00da476478b3b61365d6b3d0bb078cc3ef426fa198e228d6db6bfc98d",
       "texturas_originales": 0
     },
@@ -424,7 +424,7 @@
       "origen": "1.7.10",
       "pendiente": "Orientaciones laterales y ascendentes y filtrado de la rejilla original.",
       "recetas": 2,
-      "sha256_jar": "08633d8c507c7a6a4f6f73d73729d6f37406f61906bf85c007dc5ed72ccd7623",
+      "sha256_jar": "01b845c998646f2dc0c3d8b84da819a193959ad1d15a8ca3747cc522a2e4e7b0",
       "sha256_original": "d4eb6a9ea8a90ea86f2f6c43b8b8dd7542da920792d38ea6f209df26e2e7692f",
       "texturas_originales": 0
     }

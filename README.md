@@ -1,6 +1,10 @@
 # PortCraft
 
-PortCraft analiza mods Forge de Minecraft 1.6.4 y 1.7.10 y crea adaptaciones Fabric para Minecraft Java 26.3. Incluye interfaz web local, CLI, runtime Java integrado, perfiles de 20 mods clásicos y scripts de compilación para Windows y macOS Monterey (12) o posterior.
+[Descargas con runtime 1.4, logo y mochilas en cuadrícula](downloads/runtime-1.4/)
+
+Esta edición incluye el runtime 1.4.0. Abre las mochilas con clic derecho. Iron Backpacks tiene 18, 36, 54 o 77 ranuras según el nivel. Abre la mochila de diamante agachado para acceder a la segunda página. Backpacks! tiene 27 ranuras en esta adaptación. Los filtros y las mejoras configurables siguen pendientes.
+
+El Imp de Natura usa los cubos, UV y marcha de su modelo histórico. El Alien Creeper tiene antena y Comet Kitty lleva casco. Las dos Heatscar Spiders conservan su escala relativa original. Los movimientos del gato y el comportamiento restante se apoyan en entidades modernas. El Nitro Creeper explota al caer más de cinco bloques.
 
 ## Documentación y créditos
 
@@ -9,7 +13,6 @@ PortCraft analiza mods Forge de Minecraft 1.6.4 y 1.7.10 y crea adaptaciones Fab
 - [Créditos de los creadores originales](CREDITS.md).
 - [Resultados de la nueva ejecución](downloads/RESULTADOS-20-ports.md).
 
-**PortCraft genera adaptaciones parciales.** Por ejemplo, Backpacks! y los cuatro niveles de Iron Backpacks usan el almacenamiento del bundle moderno; no conservan sus cuadrículas, capacidades ni mejoras históricas. Los mobs usan modelos base modernos con sus pieles originales cuando están disponibles.
 
 ## Descargas
 

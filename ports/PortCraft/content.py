@@ -4,7 +4,7 @@ import re
 ENTRY_ID = re.compile(r"[a-z0-9_][a-z0-9_.-]{0,79}")
 TEXTURE_ID = re.compile(r"([a-z0-9_.-]+):([a-z0-9_./-]+)")
 RUNTIME_ID = "portcraft_runtime"
-RUNTIME_VERSION = "1.3.0"
+RUNTIME_VERSION = "1.4.0"
 CONTENT_KEY = "portcraft:content_v1"
 SOUNDS = ("stone", "metal", "wood", "sand", "wool")
 TOOLS = ("axe", "hoe", "pickaxe", "shovel")

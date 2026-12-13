@@ -449,6 +449,12 @@ def convert(files, config):
 
     def emit_recipe(recipe, index, lookup):
         recipe_id, value = make_recipe(recipe, lookup, index, mod_id, registered)
+        if classic_options is not None and classic["id"] == "ironbackpacks" and recipe_id in {
+            "iron_backpack", "gold_backpack", "diamond_backpack"
+        } and value.get("type") == "minecraft:crafting_shaped" and set(value["key"]) == {"B", "I"}:
+            # Copy the input backpack's contents and custom name to the upgraded item.
+            value = {"type": "minecraft:crafting_transmute", "input": value["key"]["B"],
+                     "material": value["key"]["I"], "material_count": 8, "result": value["result"]}
         add_json(f"data/{mod_id}/recipe/{recipe_id}.json", value)
         report["recetas"].append(f"{mod_id}:{recipe_id}")
         kind = value["type"].removeprefix("minecraft:")

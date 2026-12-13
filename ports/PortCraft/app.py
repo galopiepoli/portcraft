@@ -18,6 +18,7 @@ EXAMPLES = {
     "/ejemplos/1.6.4.jar": ("ejemplo-164.zip", "ejemplo-164.json"),
 }
 ASSETS = {
+    "/logo.png": ("logo.png", "image/png"),
     "/": ("index.html", "text/html; charset=utf-8"),
     "/style.css": ("style.css", "text/css; charset=utf-8"),
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
@@ -27,6 +28,7 @@ ASSETS = {
 }
 
 PACKAGE_FILES = (
+    "logo.png", "runtime/BackpackItem.java",
     "README.md", "app.py", "portcraft.py", "legacy.py", "content.py", "minecraft-26.3.json",
     "automation.py", "equivalents.py", "decompile.py", "srg-1.7.10.json", "batch.js",
     "meteors.py", "meteors-recipes.json", "classics.py", "classic-catalog.json",
@@ -60,6 +62,16 @@ class Handler(BaseHTTPRequestHandler):
         self.respond(status, dump(data), "application/json; charset=utf-8")
 
     def do_GET(self):
+        download_name = self.path.removeprefix("/descargas/")
+        allowed_downloads = {"PortCraft-Windows-x64.zip", "PortCraft-macOS-intel-Monterey.zip", "PortCraft-macOS-arm-Monterey.zip", "PortCraft-source.zip", "SHA256SUMS.txt"}
+        if self.path in {"/descargas", "/descargas/", "/downloads.css"}:
+            css = self.path == "/downloads.css"
+            self.respond(200, (ROOT / ("downloads.css" if css else "downloads.html")).read_bytes(), "text/css" if css else "text/html; charset=utf-8")
+            return
+        if self.path.startswith("/descargas/") and download_name in allowed_downloads:
+            path = Path("/workspace/work/portcraft-local/release") / download_name
+            self.respond(200, path.read_bytes(), "application/zip" if download_name.endswith(".zip") else "text/plain", download_name)
+            return
         if self.path in {"/clasicos/ports.zip", "/clasicos/investigacion.md", "/clasicos/manifiesto.json"}:
             root = os.environ.get("PORTCRAFT_CLASSICS")
             name = self.path.rsplit("/", 1)[1]

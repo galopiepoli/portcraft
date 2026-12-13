@@ -17,7 +17,7 @@ Diez ediciones de 1.6.4 y diez de 1.7.10. Todos los JAR de salida son para **Min
 - **Edición de prueba:** `Natura_mc1.6.X_2.1.14.jar`. [Descarga/proyecto original](https://www.curseforge.com/minecraft/mc-mods/natura/files/772550).
 - **Créditos:** mDiyo, Slime Knights. Créditos adicionales del original: Samtrion.
 - **Se implementó:** Cuatro nubes y cuatro criaturas del Nether registradas: Imp, Nitro Creeper y Heatscar Spiders adultos y jóvenes.
-- **Se modificó:** Las cuatro criaturas usan tipos propios con IA y modelos base modernos. La adulta Heatscar Spider genera dos crías; las reglas de aparición y el aspecto geométrico no son réplicas exactas.
+- **Se modificó:** El Imp recupera seis piezas con UV y marcha originales. Las Heatscar Spider usan el modelo de araña a escala 2 y 0,85. Nitro explota al caer más de cinco bloques. La adulta Heatscar Spider genera dos crías; las reglas de aparición y el aspecto geométrico no son réplicas exactas.
 - **Pendiente o fuera de alcance:** Árboles, cultivos, flechas, animaciones de Imp y reglas exactas de generación originales.
 - **Por qué se prueba:** JAR multimod, comportamiento de caída y materiales.
 - **SHA-256 del original:** `b4c7f6ce89e36bbef9d0f0505e51204f01ecb9192556bad1ebe9e563524ac922`.
@@ -76,8 +76,8 @@ Diez ediciones de 1.6.4 y diez de 1.7.10. Todos los JAR de salida son para **Min
 
 - **Edición de prueba:** `backpacks 1.6.4 - 3.0.1.jar`. [Descarga/proyecto original](https://www.curseforge.com/minecraft/mc-mods/backpacks/files/2217290).
 - **Créditos:** Brad16840. Créditos adicionales del original: Created by Brad16840.
-- **Se implementó:** Mochila de cuero con inventario portátil persistente mediante el componente bundle.
-- **Se modificó:** La mochila es un BundleItem con BUNDLE_CONTENTS. Se maneja con las interacciones del bundle moderno, no con una ventana de cuadrícula. Capacidad ponderada estándar del bundle: no equivale a una mochila de múltiples stacks. No hay recogida automática, filtros, tintes ni mejoras originales.
+- **Se implementó:** Mochila de cuero con inventario portátil persistente de 27 ranuras.
+- **Se modificó:** Clic derecho abre una cuadrícula persistente de tres filas. No hay recogida automática, filtros, tintes ni mejoras originales.
 - **Pendiente o fuera de alcance:** Tamaños y pantalla de cuadrícula originales, tintes y mejoras.
 - **Por qué se prueba:** Componentes de ítem y guardado de inventario.
 - **SHA-256 del original:** `ac9621f4f5beb152e035b37128b08777096b03252cf90992d7cc263b20b845b4`.
@@ -107,7 +107,7 @@ Diez ediciones de 1.6.4 y diez de 1.7.10. Todos los JAR de salida son para **Min
 - **Edición de prueba:** `meteors-1.7.10-2.14.3.jar`. [Descarga/proyecto original](https://www.curseforge.com/minecraft/mc-mods/falling-meteors-mod/files/2242266).
 - **Créditos:** AlexDGr8r. Créditos adicionales del original: Code/textures: AlexDGr8r. Other Textures: Firecat1311, SLuRsniper24.
 - **Se implementó:** Caídas e impactos, Alien Creeper y Comet Kitty con tipos propios, escudo, congelador y equipo.
-- **Se modificó:** Impactos, invocación, escudo a 24 bloques, detectores, temporizador, congelador y equipo son implementaciones modernas del comportamiento seleccionado. Alien Creeper y Comet Kitty tienen IDs propios pero usan rigs modernos de creeper y gato. Las pantallas, efectos y balance históricos no son idénticos.
+- **Se modificó:** Impactos, invocación, escudo a 24 bloques, detectores, temporizador, congelador y equipo son implementaciones modernas del comportamiento seleccionado. Alien Creeper y Comet Kitty tienen IDs propios con la antena y el casco históricos sobre rigs modernos. Las pantallas, efectos y balance históricos no son idénticos.
 - **Pendiente o fuera de alcance:** Geometría y animaciones exactas, efectos especiales, interfaces y ajustes históricos.
 - **Por qué se prueba:** Subclases, metadatos, recetas, recursos y comportamiento.
 - **SHA-256 del original:** `0120ad0559722f0090b8a1554a226e20bfffc6801a9c7874052f5d40dd4e5654`.
@@ -167,8 +167,8 @@ Diez ediciones de 1.6.4 y diez de 1.7.10. Todos los JAR de salida son para **Min
 - **Edición de prueba:** `IronBackpacks-1.7.10-1.2.20.jar`. [Descarga/proyecto original](https://www.curseforge.com/minecraft/mc-mods/iron-backpacks/files/2339301).
 - **Créditos:** gr8pefish. Créditos adicionales del original: cpw, sapient, #minecraftforge (especially diesieben07), TehNut.
 - **Se implementó:** Cuatro niveles de mochilas con sus iconos e inventarios portátiles persistentes.
-- **Se modificó:** Los cuatro niveles son BundleItem con el mismo almacenamiento ponderado estándar de bundle. Los nombres y recetas de progresión no implican más ranuras o capacidad por nivel. No hay cuadrícula, filtros, automatización ni mejoras del original.
-- **Pendiente o fuera de alcance:** Pantalla, capacidades históricas por nivel y filtros y mejoras originales.
+- **Se modificó:** Clic derecho abre una cuadrícula con 18, 36, 54 o 77 ranuras según el nivel. En diamante, clic derecho agachado abre la segunda página. La receta de mejora consume ocho materiales y conserva los componentes y el inventario.
+- **Pendiente o fuera de alcance:** Pantalla histórica de once columnas, filtros y mejoras configurables.
 - **Por qué se prueba:** Dos variantes de transporte de inventario.
 - **SHA-256 del original:** `26e84f517c7ed856df3aa711d2d749ee8757d60ee6f5da1dc0741456b0b9b457`.
 

@@ -116,6 +116,16 @@ final class PortCraftMobs {
     private static final class NitroCreeper extends Creeper {
         NitroCreeper(EntityType<? extends Creeper> type, Level level) { super(type, level); }
 
+        @Override public boolean causeFallDamage(double distance, float multiplier, net.minecraft.world.damagesource.DamageSource source) {
+            if (distance > 5 && level() instanceof ServerLevel server && isAlive()) {
+                server.explode(this, getX(), getY(), getZ(), isPowered() ? 20F : 3F,
+                    isPowered() ? Level.ExplosionInteraction.MOB : Level.ExplosionInteraction.NONE);
+                discard();
+                return true;
+            }
+            return super.causeFallDamage(distance, multiplier, source);
+        }
+
         @Override public void tick() {
             if (!level().isClientSide() && getTarget() != null && distanceToSqr(getTarget()) < 16 && !isIgnited()) {
                 ignite();
@@ -156,7 +166,7 @@ final class PortCraftMobs {
         Imp(EntityType<? extends Pig> type, Level level) { super(type, level); }
         @Override protected void registerGoals() {
             super.registerGoals();
-            goalSelector.addGoal(3, new AvoidEntityGoal<>(this, Player.class, 7, 1.0, 1.2));
+            goalSelector.addGoal(4, new AvoidEntityGoal<>(this, Player.class, 8, 1.0, 1.2));
         }
         @Override public Pig getBreedOffspring(ServerLevel level, AgeableMob partner) {
             return (Pig) getType().create(level, EntitySpawnReason.BREEDING);

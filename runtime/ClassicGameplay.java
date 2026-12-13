@@ -40,9 +40,9 @@ final class ClassicGameplay {
 
     private ClassicGameplay() {}
 
-    static Item createItem(String namespace, String behavior, Item.Properties props) {
+    static Item createItem(String namespace, String path, String behavior, Item.Properties props) {
         return switch (behavior) {
-            case "backpack" -> new BundleItem(props.component(DataComponents.BUNDLE_CONTENTS, BundleContents.EMPTY));
+            case "backpack" -> new BackpackItem(props, switch(path) { case "basic_backpack" -> 18; case "iron_backpack" -> 36; case "gold_backpack" -> 54; case "diamond_backpack" -> 77; default -> 27; });
             case "rope_bridge" -> new RopeBridge(props, namespace);
             default -> throw new IllegalArgumentException("Comportamiento de objeto desconocido: " + behavior);
         };

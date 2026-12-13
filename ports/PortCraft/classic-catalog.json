@@ -102,7 +102,7 @@
     "sha256": "b4c7f6ce89e36bbef9d0f0505e51204f01ecb9192556bad1ebe9e563524ac922",
     "id": "natura",
     "function": "Cuatro nubes y cuatro criaturas del Nether registradas: Imp, Nitro Creeper y Heatscar Spiders adultos y jóvenes.",
-    "limits": "Árboles, cultivos, flechas, animaciones de Imp y reglas exactas de generación originales.",
+    "limits": "Árboles, cultivos, flechas,  reglas exactas de generación originales.",
     "focus": "JAR multimod, comportamiento de caída y materiales.",
     "items": [
       {
@@ -415,8 +415,8 @@
     "signature": "e09b07ab6b9e00feb9b2b6ce5e87c3d2d7a58b42860dca1a8e1f3f6d8a4c8b60",
     "sha256": "ac9621f4f5beb152e035b37128b08777096b03252cf90992d7cc263b20b845b4",
     "id": "backpack",
-    "function": "Mochila de cuero con inventario portátil persistente mediante el componente bundle.",
-    "limits": "Tamaños y pantalla de cuadrícula originales, tintes y mejoras.",
+    "function": "Mochila de cuero con inventario portátil persistente de 27 ranuras en cuadrícula.",
+    "limits": "Tamaños configurables y pantalla histórica, tintes y mejoras.",
     "focus": "Componentes de ítem y guardado de inventario.",
     "items": [
       {
@@ -1692,7 +1692,7 @@
     "sha256": "26e84f517c7ed856df3aa711d2d749ee8757d60ee6f5da1dc0741456b0b9b457",
     "id": "ironbackpacks",
     "function": "Cuatro niveles de mochilas con sus iconos e inventarios portátiles persistentes.",
-    "limits": "Pantalla, capacidades históricas por nivel y filtros y mejoras originales.",
+    "limits": "Pantalla histórica de 11 columnas, filtros y mejoras originales.",
     "focus": "Dos variantes de transporte de inventario.",
     "items": [
       {

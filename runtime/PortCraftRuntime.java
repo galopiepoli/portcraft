@@ -144,7 +144,7 @@ public final class PortCraftRuntime implements ModInitializer {
         String device = device(definition);
         Item item;
         if (definition.has("classic_behavior")) {
-            item = ClassicGameplay.createItem(namespace, definition.get("classic_behavior").getAsString(), properties);
+            item = ClassicGameplay.createItem(namespace, id.getPath(), definition.get("classic_behavior").getAsString(), properties);
         } else {
             item = device.isEmpty() ? new Item(properties) : new MeteorGameplay.DeviceItem(properties, namespace, device);
         }

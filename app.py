@@ -18,6 +18,7 @@ EXAMPLES = {
     "/ejemplos/1.6.4.jar": ("ejemplo-164.zip", "ejemplo-164.json"),
 }
 ASSETS = {
+    "/logo.png": ("logo.png", "image/png"),
     "/": ("index.html", "text/html; charset=utf-8"),
     "/style.css": ("style.css", "text/css; charset=utf-8"),
     "/app.js": ("app.js", "text/javascript; charset=utf-8"),
@@ -27,6 +28,7 @@ ASSETS = {
 }
 
 PACKAGE_FILES = (
+    "logo.png", "runtime/BackpackItem.java",
     "README.md", "app.py", "portcraft.py", "legacy.py", "content.py", "minecraft-26.3.json",
     "automation.py", "equivalents.py", "decompile.py", "srg-1.7.10.json", "batch.js",
     "meteors.py", "meteors-recipes.json", "classics.py", "classic-catalog.json",
