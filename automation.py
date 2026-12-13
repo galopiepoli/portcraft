@@ -20,10 +20,16 @@ def automatic_plan(files, filename, fallback=None, override=None):
     profile = classics.recognized(files)
     if profile:
         supplied = {"id": profile["id"], "source": profile["version"], "name": profile["title"]} | supplied
-    if len({mod.get("modid") for mod in metadata if mod.get("modid")}) > 1 and "id" not in supplied:
-        raise ValueError("El archivo declara varios mods. Selecciona el ID en portcraft.json o en un plan explícito.")
-
     declared = metadata[0] if metadata else {}
+    if len({mod.get("modid") for mod in metadata if mod.get("modid")}) > 1 and "id" not in supplied:
+        # Forge archives frequently declare compatibility children alongside one main mod.
+        # Never guess when there are multiple independent candidates.
+        main = [mod for mod in metadata if mod.get("modid") and not mod.get("parent")
+                and "|" not in mod["modid"]]
+        if len(main) != 1:
+            raise ValueError("El archivo declara varios mods. Selecciona el ID en portcraft.json o en un plan explícito.")
+        declared = main[0]
+
     declared_version = str(declared.get("mcversion") or "").strip()
     version = supplied.get("source", declared_version or fallback)
     if version not in SOURCE_VERSIONS:

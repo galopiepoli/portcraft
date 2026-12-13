@@ -158,7 +158,15 @@ async function runBatch() {
       const planPath = `planes/${index + 1}.json`;
       const reportPath = `informes/${index + 1}.json`;
       entries.push([`mods/${summary.archivo_jar}`, jar], [planPath, jsonBytes(plan)], [reportPath, jsonBytes(report)]);
-      jarLinks.push(addDownload(new Blob([jar], {type: "application/java-archive"}), summary.archivo_jar));
+      const own = summary.texturas_originales || 0;
+      const vanilla = report.validacion_visual?.referencias_minecraft?.length || 0;
+      const label = `${summary.archivo_jar} · ${own} texturas originales · ${vanilla} referencias a Minecraft · ${summary.avisos} avisos`;
+      jarLinks.push(addDownload(new Blob([jar], {type: "application/java-archive"}), summary.archivo_jar, label));
+      if (vanilla) {
+        const row = document.createElement("li");
+        row.textContent = `${entrada}: algunos modelos usan texturas de Minecraft. Consulta validacion_visual en el informe.`;
+        failures.append(row);
+      }
       return {entrada, ...summary, estado: "convertido", plan: planPath, informe: reportPath};
     });
     entries.push(["informe-lote.json", jsonBytes({destino: "26.3", procesados: files.length, convertidos: ids.size, mods})]);

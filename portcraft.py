@@ -18,6 +18,7 @@ from equivalents import vanilla_alias
 import meteors
 import classics
 import visuals
+from asset_audit import audit_assets
 
 TARGET = "26.3"
 LOADER = "0.20.1"
@@ -36,11 +37,11 @@ RESERVED = {"minecraft", "java", "fabricloader", "fabric", "fabric-api", RUNTIME
 COOK_TIMES = {"smelting": 200, "blasting": 100, "smoking": 100, "campfire_cooking": 600}
 VANILLA_TEXTURES = frozenset(REGISTRY["textures"])
 RUNTIME_JAR = Path(__file__).with_name("runtime") / "portcraft-runtime.jar"
-MAX_ARCHIVE = 24 * 1024 * 1024
-MAX_EXPANDED = 96 * 1024 * 1024
+MAX_ARCHIVE = 64 * 1024 * 1024
+MAX_EXPANDED = 256 * 1024 * 1024
 MOD_ID = re.compile(r"[a-z][a-z0-9_-]{1,63}")
 RESOURCE = re.compile(r"[a-z0-9_.-]+:[a-z0-9_./-]+")
-TEXTURE = re.compile(r"assets/([a-z0-9_.-]+)/textures/(items|blocks|item|block)/([A-Za-z0-9_./-]+\.png)")
+TEXTURE = re.compile(r"assets/([A-Za-z0-9_.-]+)/textures/(items|blocks|item|block)/([A-Za-z0-9_./-]+\.png)")
 LANG = re.compile(r"(?:assets/)?([a-zA-Z0-9_.-]+(?:/[a-zA-Z0-9_.-]+)*)/langs?/([A-Za-z]{2}_[A-Za-z]{2})\.lang")
 LANG_XML = re.compile(r"assets/([a-z0-9_.-]+)/langs?/([A-Za-z]{2}_[A-Za-z]{2})\.xml")
 
@@ -70,7 +71,7 @@ def parse_json(contents, description, *, strict=True):
 
 def unpack(data, *, wrapped=False):
     if len(data) > MAX_ARCHIVE:
-        raise ValueError("El archivo supera el límite de 24 MiB.")
+        raise ValueError("El archivo supera el límite de 64 MiB.")
     try:
         with ZipFile(io.BytesIO(data)) as source:
             members = [member for member in source.infolist() if not member.is_dir()]
@@ -87,6 +88,9 @@ def unpack(data, *, wrapped=False):
             classes = any(path.endswith((".class", ".java")) for path in files)
             if not classes and not wrapped:
                 jars = [path for path in files if path.lower().endswith(".jar")]
+                if len(jars) > 1:
+                    names = ", ".join(jars[:8])
+                    raise ValueError(f"El ZIP contiene varios JAR ({names}). Extrae el mod principal y convierte cada dependencia por separado.")
                 if len(jars) == 1:
                     path = jars[0]
                     internal = unpack(files.pop(path), wrapped=True)
@@ -122,7 +126,7 @@ def analyze(files):
             if isinstance(value, dict):
                 value = value.get("modList", value.get("modlist", [value]))
             if isinstance(value, list):
-                mods = [{key: item[key] for key in ("modid", "name", "version", "mcversion")
+                mods = [{key: item[key] for key in ("modid", "name", "version", "mcversion", "parent")
                          if isinstance(item.get(key), str)} for item in value if isinstance(item, dict)]
         except (ValueError, UnicodeError) as error:
             warnings.append(str(error))
@@ -375,7 +379,7 @@ def convert(files, config):
         if copy_assets and classic_options is None and texture:
             namespace, folder, relative_path = texture.groups()
             if valid_path(relative_path) and value.startswith(b"\x89PNG\r\n\x1a\n"):
-                output = f"assets/{namespace}/textures/{folder.rstrip('s')}/{relative_path.lower()}"
+                output = f"assets/{namespace.lower()}/textures/{folder.rstrip('s')}/{relative_path.lower()}"
                 add(output, value)
                 report["recursos"].append(output)
                 report["texturas_originales"].append({"origen": path, "destino": output, "sha256": sha256(value).hexdigest()})
@@ -403,7 +407,7 @@ def convert(files, config):
         report["omitidos"].append(path)
 
     for path, (namespace, folder, relative), raw in animations:
-        texture = f"assets/{namespace}/textures/{folder.rstrip('s')}/{relative.lower()}"
+        texture = f"assets/{namespace.lower()}/textures/{folder.rstrip('s')}/{relative.lower()}"
         if texture in entries:
             try:
                 animation = require_object(parse_json(raw, path), path)
@@ -420,6 +424,17 @@ def convert(files, config):
         for entry in content[folder + "s"]:
             if entry["id"] not in imported_ids or "texture" not in entry:
                 continue
+            reference = entry["texture"].lower()
+            if ":" not in reference:
+                # Forge treats an unqualified texture name as vanilla. Older mods also
+                # omit their namespace; resolve only when the archive is unambiguous.
+                suffix = f"/textures/{folder}/{reference}.png"
+                candidates = [path for path in entries if path.startswith("assets/") and path.endswith(suffix)]
+                if len(candidates) == 1:
+                    reference = candidates[0].split("/")[1] + ":" + reference
+                else:
+                    reference = "minecraft:" + reference
+            entry["texture"] = reference
             try:
                 select_texture(entry, folder, entries, VANILLA_TEXTURES, report["avisos"])
             except ValueError as error:
@@ -508,6 +523,18 @@ def convert(files, config):
             "rewards": {"recipes": report["recetas"]},
         })
 
+    asset_check = audit_assets(entries, mod_id)
+    report["validacion_visual"] = asset_check
+    if asset_check["faltantes"]:
+        missing = asset_check["faltantes"][0]
+        raise ValueError(f"El modelo {missing['modelo']} referencia la textura ausente {missing['textura']}.")
+    if asset_check["referencias_minecraft"]:
+        report["avisos"].append(
+            f"Hay {len(asset_check['referencias_minecraft'])} referencias a texturas de Minecraft en modelos; "
+            "revisa validacion_visual para distinguir sustituciones y materiales originales vanilla."
+        )
+    if not copy_assets:
+        report["avisos"].append("Se generó sin recursos originales: las texturas y pieles usan sustituciones.")
     add_json("fabric.mod.json", metadata)
     if profile is None and classic_options is None and (report["clases"] or report["fuentes_java"]):
         report["avisos"].append("Solo se trasladan los registros y recetas reconocidos; el resto del código requiere adaptación.")

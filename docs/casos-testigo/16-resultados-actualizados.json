@@ -1,0 +1,1315 @@
+[
+  {
+    "tema": "biomas",
+    "version": "1.6.4",
+    "slug": "natura",
+    "name": "Natura_mc1.6.X_2.1.14.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/natura/files/772550",
+    "download": "https://mediafilez.forgecdn.net/files/772/550/Natura_mc1.6.X_2.1.14.jar",
+    "path": "/workspace/work/witness/inputs/natura-1.6.4.jar",
+    "sha256": "b4c7f6ce89e36bbef9d0f0505e51204f01ecb9192556bad1ebe9e563524ac922",
+    "size": 876579,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "Natura",
+          "name": "Natura",
+          "version": "2.1.14",
+          "mcversion": "1.6.4",
+          "parent": ""
+        },
+        {
+          "modid": "Natura|CompatForgeMultiPart",
+          "name": "Natura Compat: FMP",
+          "version": "91.de8e611",
+          "mcversion": "1.6.4",
+          "parent": "Natura"
+        },
+        {
+          "modid": "Natura|CompatMineFactoryReloaded",
+          "name": "Natura Compat: MFR",
+          "version": "91.de8e611",
+          "mcversion": "1.6.4",
+          "parent": "Natura"
+        },
+        {
+          "modid": "Natura|CompatNotEnoughItems",
+          "name": "Natura Compat: NEI",
+          "version": "91.de8e611",
+          "mcversion": "1.6.4",
+          "parent": "Natura"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "mods/natura/blocks/GrassBlock.class",
+          "mods/natura/blocks/GrassSlab.class",
+          "mods/natura/blocks/trees/NLeaves.class",
+          "mods/natura/blocks/trees/OverworldLeaves.class",
+          "mods/natura/common/NContent.class",
+          "mods/natura/dimension/NetheriteChunkManager.class",
+          "mods/natura/dimension/NetheriteChunkProvider.class",
+          "mods/natura/dimension/NetheriteWorldProvider.class"
+        ],
+        "dimensiones": [
+          "mods/natura/Natura.class",
+          "mods/natura/blocks/tech/RespawnObelisk.class",
+          "mods/natura/dimension/NetheriteChunk.class",
+          "mods/natura/dimension/NetheriteChunkManager.class",
+          "mods/natura/dimension/NetheriteChunkProvider.class",
+          "mods/natura/dimension/NetheriteWorldProvider.class",
+          "mods/natura/entity/ImpEntity.class",
+          "mods/natura/worldgen/BaseCloudWorldgen.class"
+        ],
+        "interfaces y crafteo": [
+          "mods/natura/Natura.class",
+          "mods/natura/common/NContent.class",
+          "mods/natura/gui/FurnaceGui.class",
+          "mods/natura/gui/NGuiHandler.class",
+          "mods/natura/gui/WorkbenchGui.class"
+        ],
+        "interfaz de cliente": [
+          "mods/natura/plugins/nei/NEICompat.class"
+        ]
+      },
+      "clases": 193,
+      "fuentes_java": 0,
+      "texturas": 482,
+      "idiomas": 5,
+      "ejemplos_de_codigo": [
+        "mods/natura/CloudMaterial.class",
+        "mods/natura/Natura.class",
+        "mods/natura/blocks/CloudBlock.class",
+        "mods/natura/blocks/GrassBlock.class",
+        "mods/natura/blocks/GrassSlab.class",
+        "mods/natura/blocks/NBlock.class",
+        "mods/natura/blocks/NButton.class",
+        "mods/natura/blocks/NFenceGate.class",
+        "mods/natura/blocks/NLadder.class",
+        "mods/natura/blocks/NPressurePlate.class",
+        "mods/natura/blocks/NSlabBase.class",
+        "mods/natura/blocks/NStairs.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "conversion": {
+      "mod": "natura",
+      "origen": "1.6.4",
+      "archivo_jar": "natura-26.3.jar",
+      "items": 1,
+      "blocks": 4,
+      "recetas": 4,
+      "mobs": 4,
+      "texturas_originales": 9,
+      "avisos": 7,
+      "fuentes_recuperadas": 0,
+      "adaptador": "Natura",
+      "cobertura": "adaptación parcial"
+    }
+  },
+  {
+    "tema": "biomas",
+    "version": "1.6.4",
+    "slug": "extrabiomesxl",
+    "name": "ExtrabiomesXL-1.6.4-3.15.9.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/extrabiomesxl/files/2273300",
+    "download": "https://mediafilez.forgecdn.net/files/2273/300/ExtrabiomesXL-1.6.4-3.15.9.jar",
+    "path": "/workspace/work/witness/inputs/extrabiomesxl-1.6.4.jar",
+    "sha256": "593463b65f603a138e908c3a9dbfc37296af63f6ce1a01b02c86551f2f878856",
+    "size": 793772,
+    "analisis": {
+      "mods": [],
+      "sistemas_detectados": {
+        "biomas": [
+          "extrabiomes/Extrabiomes.class",
+          "extrabiomes/api/Api.class",
+          "extrabiomes/api/BiomeManager$GenType.class",
+          "extrabiomes/api/BiomeManager.class",
+          "extrabiomes/api/Biomes.class",
+          "extrabiomes/biomes/BiomeManagerImpl$1.class",
+          "extrabiomes/biomes/BiomeManagerImpl$10.class",
+          "extrabiomes/biomes/BiomeManagerImpl$11.class"
+        ],
+        "dimensiones": [
+          "extrabiomes/blocks/BlockMachine.class",
+          "extrabiomes/module/amica/buildcraft/OilGenerator.class"
+        ],
+        "interfaces y crafteo": [
+          "extrabiomes/handlers/RecipeHandler.class",
+          "extrabiomes/module/fabrica/Fabrica.class",
+          "extrabiomes/module/fabrica/recipe/RecipeManager.class",
+          "extrabiomes/proxy/CommonProxy.class"
+        ]
+      },
+      "clases": 324,
+      "fuentes_java": 0,
+      "texturas": 239,
+      "idiomas": 16,
+      "ejemplos_de_codigo": [
+        "extrabiomes/Extrabiomes.class",
+        "extrabiomes/Module$1.class",
+        "extrabiomes/Module.class",
+        "extrabiomes/PluginManager.class",
+        "extrabiomes/api/Api.class",
+        "extrabiomes/api/BiomeManager$GenType.class",
+        "extrabiomes/api/BiomeManager.class",
+        "extrabiomes/api/Biomes.class",
+        "extrabiomes/api/DiscoverWorldTypesEvent.class",
+        "extrabiomes/api/PluginEvent$Init.class",
+        "extrabiomes/api/PluginEvent$Post.class",
+        "extrabiomes/api/PluginEvent$Pre.class"
+      ],
+      "avisos": [
+        "mcmod.info: Clave repetida: url",
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. mcmod.info: Clave repetida: url Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida."
+  },
+  {
+    "tema": "biomas",
+    "version": "1.7.10",
+    "slug": "biomes-o-plenty",
+    "name": "BiomesOPlenty-1.7.10-2.1.0.2308-universal.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty/files/2499612",
+    "download": "https://mediafilez.forgecdn.net/files/2499/612/BiomesOPlenty-1.7.10-2.1.0.2308-universal.jar",
+    "path": "/workspace/work/witness/inputs/biomes-o-plenty-1.7.10.jar",
+    "sha256": "5382d1c156c871c896b6cebd036b80f58ceaff36b09d416b113f32884b7b4a2a",
+    "size": 5755198,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "BiomesOPlenty",
+          "name": "Biomes O' Plenty",
+          "version": "2.1.0",
+          "mcversion": "1.7.10",
+          "parent": ""
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "biomesoplenty/api/content/BOPCBiomes.class",
+          "biomesoplenty/api/biome/BOPBiome.class",
+          "biomesoplenty/api/biome/BOPInheritedBiome.class",
+          "biomesoplenty/api/biome/BOPBiomeDecorator.class",
+          "biomesoplenty/api/utils/BiomeUtils.class",
+          "biomesoplenty/common/items/ItemBOPBiomeEssence.class",
+          "biomesoplenty/common/items/ItemBiomeFinder.class",
+          "biomesoplenty/common/integration/ATGIntegration.class"
+        ],
+        "dimensiones": [
+          "biomesoplenty/common/items/ItemEnderporter.class",
+          "biomesoplenty/common/items/ItemBiomeFinder.class",
+          "biomesoplenty/common/blocks/BlockBOPLilypad.class",
+          "biomesoplenty/common/blocks/BlockBOPGrass.class",
+          "biomesoplenty/common/blocks/BlockBOPFoliage.class",
+          "biomesoplenty/common/world/ChunkProviderBOPHell.class",
+          "biomesoplenty/common/world/WorldProviderSurfaceBOP.class",
+          "biomesoplenty/common/world/WorldChunkManagerBOP.class"
+        ],
+        "interfaces y crafteo": [
+          "biomesoplenty/common/recipes/BiomeEssenceRecipe.class",
+          "biomesoplenty/common/core/BOPCrafting.class"
+        ],
+        "interfaz de cliente": [
+          "biomesoplenty/common/eventhandler/client/gui/WorldTypeMessageEventHandler.class",
+          "biomesoplenty/common/eventhandler/client/gui/MainMenuEventHandler.class",
+          "biomesoplenty/client/gui/WorldTypeMessageGUI.class"
+        ]
+      },
+      "clases": 470,
+      "fuentes_java": 0,
+      "texturas": 531,
+      "idiomas": 13,
+      "ejemplos_de_codigo": [
+        "biomesoplenty/BiomesOPlenty.class",
+        "biomesoplenty/ClientProxy.class",
+        "biomesoplenty/CommonProxy.class",
+        "biomesoplenty/api/BOPBlockHelper.class",
+        "biomesoplenty/api/BOPItemHelper.class",
+        "biomesoplenty/api/BOPObfuscationHelper.class",
+        "biomesoplenty/api/biome/BOPBiome.class",
+        "biomesoplenty/api/biome/BOPBiomeDecorator.class",
+        "biomesoplenty/api/biome/BOPInheritedBiome.class",
+        "biomesoplenty/api/biome/BOPOverriddenBiome.class",
+        "biomesoplenty/api/biome/BiomeFeatures$BiomeFeature.class",
+        "biomesoplenty/api/biome/BiomeFeatures.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. El recuperador está ocupado. Repite este archivo en un lote posterior."
+  },
+  {
+    "tema": "biomas",
+    "version": "1.7.10",
+    "slug": "highlands",
+    "name": "Highlands-1.7.2-v-2.2.3.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/highlands/files/2227924",
+    "download": "https://mediafilez.forgecdn.net/files/2227/924/Highlands-1.7.2-v-2.2.3.jar",
+    "path": "/workspace/work/witness/inputs/highlands-1.7.10.jar",
+    "sha256": "f43d55162770e644609f4054801321ff6b83773963293a8f6e11912e6f05b514",
+    "size": 361884,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "Highlands",
+          "name": "Highlands",
+          "version": "2.2.3",
+          "mcversion": "1.7.2",
+          "parent": ""
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "fabricator77/multiworld/api/IMultiWorld.class",
+          "fabricator77/multiworld/api/biomeregistry/AdvancedBiomeEntry.class",
+          "fabricator77/multiworld/api/biomeregistry/AdvancedBiomeRegistry.class",
+          "fabricator77/multiworld/api/biomeregistry/BoPBiomeSupport.class",
+          "fabricator77/multiworld/api/biomeregistry/DerivedBiomeRegistry.class",
+          "fabricator77/multiworld/api/biomeregistry/DerivedBiomeRegistryConfig.class",
+          "highlands/api/HighlandsBiomes.class",
+          "highlands/biome/BiomeDecoratorHighlands.class"
+        ],
+        "dimensiones": [
+          "highlands/Highlands.class",
+          "highlands/HighlandsEventManager.class",
+          "highlands/overworld/ChunkProviderHLOverworld.class",
+          "highlands/overworld/WorldChunkManagerHL.class",
+          "highlands/WorldTypeHighlands.class"
+        ]
+      },
+      "clases": 128,
+      "fuentes_java": 0,
+      "texturas": 76,
+      "idiomas": 4,
+      "ejemplos_de_codigo": [
+        "fabricator77/multiworld/api/IMWChunkProvider.class",
+        "fabricator77/multiworld/api/IMWWorldType.class",
+        "fabricator77/multiworld/api/IMultiWorld.class",
+        "fabricator77/multiworld/api/biomeregistry/AdvancedBiomeEntry.class",
+        "fabricator77/multiworld/api/biomeregistry/AdvancedBiomeRegistry.class",
+        "fabricator77/multiworld/api/biomeregistry/BoPBiomeSupport.class",
+        "fabricator77/multiworld/api/biomeregistry/DerivedBiomeRegistry.class",
+        "fabricator77/multiworld/api/biomeregistry/DerivedBiomeRegistryConfig.class",
+        "highlands/CommonProxy.class",
+        "highlands/Config.class",
+        "highlands/HighLandsCreativeTab.class",
+        "highlands/Highlands.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida. fuentes_recuperadas/highlands/Initializer.java, registerItem 1: El constructor no es un Item básico. fuentes_recuperadas/highlands/Initializer.java, registerBlock 2: El constructor no es un Block básico."
+  },
+  {
+    "tema": "dimensiones",
+    "version": "1.6.4",
+    "slug": "the-twilight-forest",
+    "name": "twilightforest-1.20.3.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest/files/3499321",
+    "download": "https://mediafilez.forgecdn.net/files/3499/321/twilightforest-1.20.3.jar",
+    "path": "/workspace/work/witness/inputs/the-twilight-forest-1.6.4.jar",
+    "sha256": "8028d03b9de7a3a58c68d2e32995f914370bb706dbd1b337a97e3fb5387e6768",
+    "size": 2967793,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "TwilightForest",
+          "name": "The Twilight Forest",
+          "version": "1.20.3",
+          "mcversion": "1.6.4",
+          "parent": ""
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "twilightforest/biomes/TFBiomeBase.class",
+          "twilightforest/biomes/TFBiomeDecorator.class",
+          "twilightforest/biomes/TFDarkForestBiomeDecorator.class",
+          "twilightforest/block/BlockTFFireJet.class",
+          "twilightforest/block/BlockTFLeaves.class",
+          "twilightforest/block/BlockTFMagicLogSpecial.class",
+          "twilightforest/block/BlockTFPlant.class",
+          "twilightforest/client/renderer/TFMagicMapRenderer.class"
+        ],
+        "dimensiones": [
+          "twilightforest/client/renderer/TFSkyRenderer.class",
+          "twilightforest/client/TFClientTicker.class",
+          "twilightforest/item/ItemTFEmptyMagicMap.class",
+          "twilightforest/item/ItemTFEmptyMazeMap.class",
+          "twilightforest/item/ItemTFMagicMap.class",
+          "twilightforest/item/ItemTFMazeMap.class",
+          "twilightforest/structures/minotaurmaze/ComponentTFMazeEntranceShaft.class",
+          "twilightforest/structures/minotaurmaze/ComponentTFMazeMound.class"
+        ],
+        "interfaces y crafteo": [
+          "twilightforest/client/GuiTFGoblinCrafting.class",
+          "twilightforest/ContainerTFUncrafting.class",
+          "twilightforest/item/TFMapCloningRecipe.class",
+          "twilightforest/item/TFRecipes.class",
+          "twilightforest/TFCommonProxy.class",
+          "twilightforest/TwilightForestMod.class"
+        ],
+        "interfaz de cliente": [
+          "twilightforest/TFEventListener.class"
+        ]
+      },
+      "clases": 520,
+      "fuentes_java": 0,
+      "texturas": 224,
+      "idiomas": 4,
+      "ejemplos_de_codigo": [
+        "twilightforest/CommandTFLocate.class",
+        "twilightforest/ContainerTFUncrafting.class",
+        "twilightforest/EnchantmentTFFireReact.class",
+        "twilightforest/InventoryTFGoblinInput.class",
+        "twilightforest/InventoryTFGoblinUncrafting.class",
+        "twilightforest/SlotTFGoblinAssembly.class",
+        "twilightforest/SlotTFGoblinCraftResult.class",
+        "twilightforest/SlotTFGoblinUncrafting.class",
+        "twilightforest/TFAchievementPage.class",
+        "twilightforest/TFCommonProxy.class",
+        "twilightforest/TFEnchantment.class",
+        "twilightforest/TFEventListener.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. El recuperador está ocupado. Repite este archivo en un lote posterior."
+  },
+  {
+    "tema": "dimensiones",
+    "version": "1.6.4",
+    "slug": "mystcraft",
+    "name": "mystcraft-uni-1.6.4-0.10.13.01.zip",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/mystcraft/files/2216722",
+    "download": "https://mediafilez.forgecdn.net/files/2216/722/mystcraft-uni-1.6.4-0.10.13.01.zip",
+    "path": "/workspace/work/witness/inputs/mystcraft-1.6.4.zip",
+    "sha256": "9cfddb7321fe1e9f80b8a062e163cd3a52af50e28c78e95303469daaea27a69d",
+    "size": 1866432,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "Mystcraft",
+          "name": "Mystcraft",
+          "version": "0.10.13.01",
+          "parent": ""
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "com/xcompwiz/mystcraft/api/symbol/ModifierUtils.class",
+          "com/xcompwiz/mystcraft/api/symbol/logic/IBiomeController.class",
+          "com/xcompwiz/mystcraft/api/symbol/logic/ISkyColorProvider.class",
+          "com/xcompwiz/mystcraft/api/symbol/logic/IStaticColorProvider.class",
+          "com/xcompwiz/mystcraft/client/render/WeatherRendererMyst.class",
+          "com/xcompwiz/mystcraft/data/SymbolData.class",
+          "com/xcompwiz/mystcraft/symbols/ModifierBiome.class",
+          "com/xcompwiz/mystcraft/symbols/SymbolBiomeControllerHuge.class"
+        ],
+        "dimensiones": [
+          "com/xcompwiz/mystcraft/Mystcraft.class",
+          "com/xcompwiz/mystcraft/api/symbol/IAgeController.class",
+          "com/xcompwiz/mystcraft/client/render/CloudRendererMyst.class",
+          "com/xcompwiz/mystcraft/client/render/WeatherRendererMyst.class",
+          "com/xcompwiz/mystcraft/command/CommandMyst.class",
+          "com/xcompwiz/mystcraft/command/CommandRegenerateChunk.class",
+          "com/xcompwiz/mystcraft/command/CommandSpawnMeteor.class",
+          "com/xcompwiz/mystcraft/command/CommandTime.class"
+        ],
+        "interfaces y crafteo": [
+          "com/xcompwiz/mystcraft/client/gui/GuiBook.class",
+          "com/xcompwiz/mystcraft/client/gui/GuiContainerMyst.class",
+          "com/xcompwiz/mystcraft/client/gui/GuiInkMixer.class",
+          "com/xcompwiz/mystcraft/client/gui/GuiInventoryNotebook.class",
+          "com/xcompwiz/mystcraft/client/gui/GuiLinkModifier.class",
+          "com/xcompwiz/mystcraft/client/gui/GuiPageBinder.class",
+          "com/xcompwiz/mystcraft/client/gui/GuiWritingDesk.class",
+          "com/xcompwiz/mystcraft/data/LoaderRecipes.class"
+        ],
+        "interfaz de cliente": [
+          "com/xcompwiz/mystcraft/block/BlockBookBinder$GUIHandlerBinder.class",
+          "com/xcompwiz/mystcraft/block/BlockBookstand$GUIHandlerStand.class",
+          "com/xcompwiz/mystcraft/block/BlockInkMixer$GUIHandlerMixer.class",
+          "com/xcompwiz/mystcraft/block/BlockLinkModifier$GUIHandlerModifier.class",
+          "com/xcompwiz/mystcraft/block/BlockWritingDesk$GUIHandlerDesk.class",
+          "com/xcompwiz/mystcraft/client/gui/GUIHelper$GUIHandler.class",
+          "com/xcompwiz/mystcraft/client/gui/GUIHelper.class",
+          "com/xcompwiz/mystcraft/client/gui/GuiContainerMyst.class"
+        ]
+      },
+      "clases": 570,
+      "fuentes_java": 0,
+      "texturas": 30,
+      "idiomas": 4,
+      "ejemplos_de_codigo": [
+        "com/xcompwiz/mystcraft/Mystcraft.class",
+        "com/xcompwiz/mystcraft/api/MystAPI.class",
+        "com/xcompwiz/mystcraft/api/MystObjects.class",
+        "com/xcompwiz/mystcraft/api/event/DenseOresEvent.class",
+        "com/xcompwiz/mystcraft/api/event/MeteorEvent$1.class",
+        "com/xcompwiz/mystcraft/api/event/MeteorEvent$MetorExplosion.class",
+        "com/xcompwiz/mystcraft/api/event/MeteorEvent$MetorImpact.class",
+        "com/xcompwiz/mystcraft/api/event/MeteorEvent$MetorSpawn.class",
+        "com/xcompwiz/mystcraft/api/event/MeteorEvent.class",
+        "com/xcompwiz/mystcraft/api/event/PortalLinkEvent.class",
+        "com/xcompwiz/mystcraft/api/event/StarFissureLinkEvent.class",
+        "com/xcompwiz/mystcraft/api/instability/IInstabilityAPI.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. Vineflower no pudo recuperar el código del JAR dentro de los límites."
+  },
+  {
+    "tema": "dimensiones",
+    "version": "1.7.10",
+    "slug": "the-aether",
+    "name": "aether-1.7.10-v1.1.2.5.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/aether/files/5875775",
+    "download": "https://mediafilez.forgecdn.net/files/5875/775/aether-1.7.10-v1.1.2.5.jar",
+    "path": "/workspace/work/witness/inputs/the-aether-1.7.10.jar",
+    "sha256": "a5a1036ef9f163509cdd17b1e1ccb5c47f5822be514b356aaa0b580e7fb5566e",
+    "size": 14335798,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "aether_legacy",
+          "name": "The Aether",
+          "version": "v1.1.2.5",
+          "mcversion": "1.7.10"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "com/gildedgames/the_aether/blocks/natural/BlockAetherGrass.class",
+          "com/gildedgames/the_aether/world/AetherWorld.class",
+          "com/gildedgames/the_aether/world/biome/AetherBiome.class",
+          "com/gildedgames/the_aether/world/biome/AetherBiomeDecorator.class",
+          "com/gildedgames/the_aether/world/ChunkProviderAether.class",
+          "com/gildedgames/the_aether/world/WorldChunkManagerAether.class"
+        ],
+        "dimensiones": [
+          "com/gildedgames/the_aether/AetherEventHandler.class",
+          "com/gildedgames/the_aether/blocks/container/BlockSunAltar.class",
+          "com/gildedgames/the_aether/entities/util/EntityHook.class",
+          "com/gildedgames/the_aether/events/AetherEntityEvents.class",
+          "com/gildedgames/the_aether/items/tools/ItemSkyrootBucket.class",
+          "com/gildedgames/the_aether/network/packets/PacketSendEternalDay.class",
+          "com/gildedgames/the_aether/network/packets/PacketSendShouldCycle.class",
+          "com/gildedgames/the_aether/network/packets/PacketSendTime.class"
+        ],
+        "interfaces y crafteo": [
+          "com/gildedgames/the_aether/client/AetherClientEvents.class",
+          "com/gildedgames/the_aether/client/gui/GuiEnchanter.class",
+          "com/gildedgames/the_aether/client/gui/GuiFreezer.class",
+          "com/gildedgames/the_aether/client/gui/GuiIncubator.class",
+          "com/gildedgames/the_aether/client/gui/GuiLore.class",
+          "com/gildedgames/the_aether/client/gui/GuiTreasureChest.class",
+          "com/gildedgames/the_aether/client/gui/inventory/GuiAccessories.class",
+          "com/gildedgames/the_aether/network/AetherGuiHandler.class"
+        ],
+        "interfaz de cliente": [
+          "com/gildedgames/the_aether/client/AetherClientEvents.class",
+          "com/gildedgames/the_aether/client/AetherKeybinds.class",
+          "com/gildedgames/the_aether/client/AetherMovementInput.class",
+          "com/gildedgames/the_aether/client/audio/AetherMusicHandler.class",
+          "com/gildedgames/the_aether/client/ClientProxy.class",
+          "com/gildedgames/the_aether/client/gui/dialogue/GuiDialogue.class",
+          "com/gildedgames/the_aether/client/gui/GuiAetherInGame.class",
+          "com/gildedgames/the_aether/client/gui/GuiCustomizationScreen.class"
+        ]
+      },
+      "clases": 417,
+      "fuentes_java": 0,
+      "texturas": 200,
+      "idiomas": 16,
+      "ejemplos_de_codigo": [
+        "com/gildedgames/the_aether/Aether.class",
+        "com/gildedgames/the_aether/AetherConfig.class",
+        "com/gildedgames/the_aether/AetherEventHandler.class",
+        "com/gildedgames/the_aether/CommonProxy.class",
+        "com/gildedgames/the_aether/api/AetherAPI.class",
+        "com/gildedgames/the_aether/api/RegistryEntry.class",
+        "com/gildedgames/the_aether/api/accessories/AccessoryType.class",
+        "com/gildedgames/the_aether/api/accessories/AetherAccessory.class",
+        "com/gildedgames/the_aether/api/enchantments/AetherEnchantment.class",
+        "com/gildedgames/the_aether/api/enchantments/AetherEnchantmentFuel.class",
+        "com/gildedgames/the_aether/api/events/AetherHooks.class",
+        "com/gildedgames/the_aether/api/events/accessories/AetherAccessoryEvent.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida."
+  },
+  {
+    "tema": "dimensiones",
+    "version": "1.7.10",
+    "slug": "tropicraft",
+    "name": "tropicraftv6_0_5 for MC v1_7_10.zip",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tropicraft/files/2353906",
+    "download": "https://mediafilez.forgecdn.net/files/2353/906/tropicraftv6_0_5%20for%20MC%20v1_7_10.zip",
+    "path": "/workspace/work/witness/inputs/tropicraft-1.7.10.zip",
+    "sha256": "0d8bcf62147ac248fdde53c5feb975b031813375c98e752933c6ef584af77886",
+    "size": 42327180,
+    "jar_interior": "mods/tropicraft-6.0.5.jar",
+    "sha256_jar_interior": "7aacec8efdc3b35c8cd9df53904f98fe6c8a640f6c4cae2a18225400f1862e92",
+    "analisis": {
+      "mods": [
+        {
+          "modid": "tropicraft",
+          "name": "Tropicraft",
+          "version": "6.0.5",
+          "mcversion": "1.7.10"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "net/tropicraft/client/renderer/item/ItemDiveComputerRenderer.class",
+          "net/tropicraft/world/TCWorldGenerator.class",
+          "net/tropicraft/world/biomes/BiomeGenTropicraft.class",
+          "net/tropicraft/world/biomes/WorldChunkManagerTropicraft.class",
+          "net/tropicraft/world/chunk/ChunkProviderTropicraft.class",
+          "net/tropicraft/world/genlayer/GenLayerTropicraft.class",
+          "net/tropicraft/world/genlayer/GenLayerTropicraftAddIsland.class",
+          "net/tropicraft/world/genlayer/GenLayerTropicraftBeach.class"
+        ],
+        "dimensiones": [
+          "net/tropicraft/command/CommandTropicraft.class",
+          "net/tropicraft/event/TCMiscEvents.class",
+          "net/tropicraft/util/TropicraftWorldUtils.class",
+          "net/tropicraft/world/TCWorldGenerator.class",
+          "net/tropicraft/world/TeleporterTropics.class",
+          "net/tropicraft/world/WorldProviderTropicraft.class",
+          "net/tropicraft/world/biomes/WorldChunkManagerTropicraft.class",
+          "net/tropicraft/world/chunk/ChunkProviderTropicraft.class"
+        ],
+        "interfaz de cliente": [
+          "net/tropicraft/client/gui/GuiTropicalBook.class",
+          "net/tropicraft/event/TCMiscEvents.class",
+          "net/tropicraft/item/ItemTropBook.class"
+        ]
+      },
+      "clases": 398,
+      "fuentes_java": 0,
+      "texturas": 238,
+      "idiomas": 1,
+      "ejemplos_de_codigo": [
+        "SoundGen.class",
+        "net/tropicraft/Tropicraft.class",
+        "net/tropicraft/block/BlockBambooChest.class",
+        "net/tropicraft/block/BlockBambooChute$1.class",
+        "net/tropicraft/block/BlockBambooChute.class",
+        "net/tropicraft/block/BlockBambooDoor.class",
+        "net/tropicraft/block/BlockBambooMug.class",
+        "net/tropicraft/block/BlockBongoDrum.class",
+        "net/tropicraft/block/BlockBundle.class",
+        "net/tropicraft/block/BlockChunkOHead.class",
+        "net/tropicraft/block/BlockCoconut.class",
+        "net/tropicraft/block/BlockCoffeePlant.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. El recuperador está ocupado. Repite este archivo en un lote posterior. assets/tropicraft/lang/en_US.lang: clave repetida item.tropicraft:tropiFrame.name; se conserva la última traducción."
+  },
+  {
+    "tema": "crafteo",
+    "version": "1.6.4",
+    "slug": "tinkers-construct",
+    "name": "TConstruct_mc1.6.4_EX.24.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/tinkers-construct/files/2203630",
+    "download": "https://mediafilez.forgecdn.net/files/2203/630/TConstruct_mc1.6.4_EX.24.jar",
+    "path": "/workspace/work/witness/inputs/tinkers-construct-1.6.4.jar",
+    "sha256": "ca15e055ab68ef0310264dbc0b3ae6332bb7c1c55c7362fc2a83ed4ab8af3131",
+    "size": 4311774,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "TConstruct",
+          "name": "Tinkers' Construct",
+          "version": "@VERSION@",
+          "mcversion": "@MCVERSION@",
+          "parent": ""
+        },
+        {
+          "modid": "TConstruct-Preloader",
+          "name": "Tinkers Corestruct",
+          "version": "0.0.1",
+          "mcversion": "@MCVERSION@",
+          "parent": ""
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "tconstruct/blocks/SoilSlab.class",
+          "tconstruct/common/TContent.class",
+          "tconstruct/worldgen/TerrainGenEventHandler.class",
+          "tconstruct/worldgen/TBaseWorldGenerator.class"
+        ],
+        "dimensiones": [
+          "tconstruct/util/EnderWarpCoords.class",
+          "tconstruct/util/network/TPacketHandler.class",
+          "tconstruct/blocks/logic/SmelteryLogic.class",
+          "tconstruct/client/gui/ToolStationGui.class",
+          "tconstruct/client/gui/SmelteryGui.class",
+          "tconstruct/client/gui/StencilTableGui.class",
+          "tconstruct/worldgen/TerrainGenEventHandler.class",
+          "tconstruct/worldgen/PlantGen.class"
+        ],
+        "interfaces y crafteo": [
+          "tconstruct/TConstruct.class",
+          "tconstruct/util/RecipeRemover.class",
+          "tconstruct/blocks/logic/CastingTableLogic.class",
+          "tconstruct/blocks/logic/PatternChestLogic.class",
+          "tconstruct/blocks/logic/GolemCoreLogic.class",
+          "tconstruct/blocks/logic/AdaptiveSmelteryLogic.class",
+          "tconstruct/blocks/logic/CastingBasinLogic.class",
+          "tconstruct/blocks/logic/FurnaceLogic.class"
+        ],
+        "interfaz de cliente": [
+          "tconstruct/items/accessory/TravelBelt.class",
+          "tconstruct/plugins/nei/NEICompat.class",
+          "tconstruct/client/TControls.class",
+          "tconstruct/client/TClientEvents.class",
+          "tconstruct/client/TKeyHandler.class",
+          "tconstruct/client/TProxyClient.class",
+          "tconstruct/client/tabs/TabRegistry.class",
+          "tconstruct/client/gui/NewContainerGui.class"
+        ]
+      },
+      "clases": 547,
+      "fuentes_java": 0,
+      "texturas": 3490,
+      "idiomas": 6,
+      "ejemplos_de_codigo": [
+        "tconstruct/TConstruct.class",
+        "tconstruct/achievements/TAchievements.class",
+        "tconstruct/blocks/BlockLandmine$1.class",
+        "tconstruct/blocks/BlockLandmine.class",
+        "tconstruct/blocks/BloodBlock.class",
+        "tconstruct/blocks/CastingChannelBlock.class",
+        "tconstruct/blocks/ConveyorBase.class",
+        "tconstruct/blocks/CraftingSlab.class",
+        "tconstruct/blocks/CraftingStationBlock.class",
+        "tconstruct/blocks/DryingRack.class",
+        "tconstruct/blocks/EnderFluidBlock.class",
+        "tconstruct/blocks/EnderWarp.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "El archivo declara varios mods. Selecciona el ID en portcraft.json o en un plan explícito."
+  },
+  {
+    "tema": "crafteo",
+    "version": "1.6.4",
+    "slug": "buildcraft",
+    "name": "buildcraft-A-1.6.4-4.2.2.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/buildcraft/files/764912",
+    "download": "https://mediafilez.forgecdn.net/files/764/912/buildcraft-A-1.6.4-4.2.2.jar",
+    "path": "/workspace/work/witness/inputs/buildcraft-1.6.4.jar",
+    "sha256": "f38995580db06b60b2bd9770ad92805bf5a0a48a8b1bf92a79cbb70a3b2f1005",
+    "size": 1401177,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "BuildCraft|Core",
+          "name": "BuildCraft",
+          "version": "4.2.2",
+          "mcversion": "1.6.4",
+          "parent": ""
+        },
+        {
+          "modid": "BuildCraft|Builders",
+          "name": "BC Builders",
+          "version": "4.2.2",
+          "mcversion": "1.6.4",
+          "parent": "BuildCraft|Core"
+        },
+        {
+          "modid": "BuildCraft|Energy",
+          "name": "BC Energy",
+          "version": "4.2.2",
+          "mcversion": "1.6.4",
+          "parent": "BuildCraft|Core"
+        },
+        {
+          "modid": "BuildCraft|Factory",
+          "name": "BC Factory",
+          "version": "4.2.2",
+          "mcversion": "1.6.4",
+          "parent": "BuildCraft|Core"
+        },
+        {
+          "modid": "BuildCraft|Silicon",
+          "name": "BC Silicon",
+          "version": "4.2.2",
+          "mcversion": "1.6.4",
+          "parent": "BuildCraft|Core"
+        },
+        {
+          "modid": "BuildCraft|Transport",
+          "name": "BC Transport",
+          "version": "4.2.2",
+          "mcversion": "1.6.4",
+          "parent": "BuildCraft|Core"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "buildcraft/BuildCraftEnergy.class",
+          "buildcraft/core/InterModComms.class",
+          "buildcraft/core/SpringPopulate.class",
+          "buildcraft/energy/TileEngineIron.class",
+          "buildcraft/energy/worldgen/BiomeGenOilDesert.class",
+          "buildcraft/energy/worldgen/BiomeGenOilOcean.class",
+          "buildcraft/energy/worldgen/GenLayerAddOilDesert.class",
+          "buildcraft/energy/worldgen/GenLayerAddOilOcean.class"
+        ],
+        "dimensiones": [
+          "buildcraft/builders/TilePathMarker.class",
+          "buildcraft/core/SpringPopulate.class",
+          "buildcraft/core/network/PacketGuiReturn.class",
+          "buildcraft/energy/BlockBuildcraftFluid.class",
+          "buildcraft/factory/TileFloodGate.class",
+          "buildcraft/factory/TilePump.class",
+          "buildcraft/factory/TileQuarry.class",
+          "buildcraft/transport/PipeTransportItems.class"
+        ],
+        "interfaces y crafteo": [
+          "buildcraft/BuildCraftBuilders.class",
+          "buildcraft/BuildCraftEnergy.class",
+          "buildcraft/BuildCraftFactory.class",
+          "buildcraft/BuildCraftSilicon.class",
+          "buildcraft/BuildCraftTransport.class",
+          "buildcraft/builders/GuiHandler.class",
+          "buildcraft/core/gui/GuiBuildCraft.class",
+          "buildcraft/core/utils/CraftingHelper.class"
+        ]
+      },
+      "clases": 661,
+      "fuentes_java": 0,
+      "texturas": 365,
+      "idiomas": 0,
+      "ejemplos_de_codigo": [
+        "buildcraft/BuildCraftBuilders.class",
+        "buildcraft/BuildCraftCore$RenderMode.class",
+        "buildcraft/BuildCraftCore.class",
+        "buildcraft/BuildCraftEnergy$1BiomeIdException.class",
+        "buildcraft/BuildCraftEnergy.class",
+        "buildcraft/BuildCraftFactory$QuarryChunkloadCallback.class",
+        "buildcraft/BuildCraftFactory.class",
+        "buildcraft/BuildCraftSilicon.class",
+        "buildcraft/BuildCraftTransport$1.class",
+        "buildcraft/BuildCraftTransport$ExtractionHandler.class",
+        "buildcraft/BuildCraftTransport$PipeRecipe.class",
+        "buildcraft/BuildCraftTransport.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "El archivo declara varios mods. Selecciona el ID en portcraft.json o en un plan explícito."
+  },
+  {
+    "tema": "crafteo",
+    "version": "1.7.10",
+    "slug": "applied-energistics-2",
+    "name": "appliedenergistics2-rv3-beta-6.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/applied-energistics-2/files/2296430",
+    "download": "https://mediafilez.forgecdn.net/files/2296/430/appliedenergistics2-rv3-beta-6.jar",
+    "path": "/workspace/work/witness/inputs/applied-energistics-2-1.7.10.jar",
+    "sha256": "0ec8cd1ede7f7bbbf73030eba8b06ebcc0583045ff4cc9aec080b1736581da71",
+    "size": 2924325,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "appliedenergistics2",
+          "name": "Applied Energistics 2",
+          "version": "rv3-beta-6",
+          "mcversion": "1.7.10"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "appeng/core/Registration.class",
+          "appeng/spatial/BiomeGenStorage.class",
+          "appeng/spatial/StorageWorldProvider.class"
+        ],
+        "dimensiones": [
+          "appeng/debug/ToolReplicatorCard.class",
+          "appeng/core/Registration.class",
+          "appeng/core/sync/packets/PacketNewStorageDimension.class",
+          "appeng/core/worlddata/DimensionData.class",
+          "appeng/core/worlddata/WorldData.class",
+          "appeng/core/features/registries/WorldGenRegistry.class",
+          "appeng/core/features/registries/WorldGenRegistry$TypeSet.class",
+          "appeng/api/util/DimensionalCoord.class"
+        ],
+        "interfaces y crafteo": [
+          "appeng/helpers/PatternHelper.class",
+          "appeng/core/RecipeLoader.class",
+          "appeng/core/Registration.class",
+          "appeng/core/AppEng.class",
+          "appeng/core/sync/AppEngPacketHandlerBase$PacketTypes.class",
+          "appeng/core/sync/GuiBridge.class",
+          "appeng/core/sync/packets/PacketNEIRecipe.class",
+          "appeng/core/features/registries/RegistryContainer.class"
+        ],
+        "interfaz de cliente": [
+          "appeng/core/sync/packets/PacketCompressedNBT.class",
+          "appeng/core/sync/packets/PacketMEInventoryUpdate.class",
+          "appeng/core/sync/packets/PacketValueConfig.class",
+          "appeng/client/gui/AEBaseGui.class",
+          "appeng/client/gui/config/AEConfigGui.class",
+          "appeng/client/gui/config/AEConfigGuiFactory.class",
+          "appeng/integration/modules/NEI.class",
+          "appeng/integration/modules/NEIHelpers/NEIWorldCraftingHandler.class"
+        ]
+      },
+      "clases": 1331,
+      "fuentes_java": 0,
+      "texturas": 396,
+      "idiomas": 15,
+      "ejemplos_de_codigo": [
+        "appeng/api/AEApi.class",
+        "appeng/api/IAppEngApi.class",
+        "appeng/api/config/AccessRestriction.class",
+        "appeng/api/config/ActionItems.class",
+        "appeng/api/config/Actionable.class",
+        "appeng/api/config/CondenserOutput.class",
+        "appeng/api/config/CopyMode.class",
+        "appeng/api/config/FullnessMode.class",
+        "appeng/api/config/FuzzyMode.class",
+        "appeng/api/config/IncludeExclude.class",
+        "appeng/api/config/ItemSubstitution.class",
+        "appeng/api/config/LevelEmitterMode.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. La recuperación automática admite hasta 1.200 clases o 16 MiB de bytecode por mod."
+  },
+  {
+    "tema": "crafteo",
+    "version": "1.7.10",
+    "slug": "railcraft",
+    "name": "Railcraft_1.7.10-9.12.2.1.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/railcraft/files/2458987",
+    "download": "https://mediafilez.forgecdn.net/files/2458/987/Railcraft_1.7.10-9.12.2.1.jar",
+    "path": "/workspace/work/witness/inputs/railcraft-1.7.10.jar",
+    "sha256": "6482009038d0a6143fcba2c9e53da9a223321a373a8e8502e7438dab7a7297e3",
+    "size": 3742396,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "Railcraft",
+          "name": "Railcraft",
+          "version": "9.12.2.1",
+          "mcversion": "1.7.10",
+          "parent": ""
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "mods/railcraft/common/blocks/machine/alpha/TileTankWater.class",
+          "mods/railcraft/common/worldgen/FirestoneGenerator.class",
+          "mods/railcraft/common/worldgen/GeodePopulator.class",
+          "mods/railcraft/common/worldgen/QuarryPopulator.class",
+          "mods/railcraft/common/worldgen/SaltpeterGenerator.class",
+          "mods/railcraft/common/worldgen/SulfurGenerator.class"
+        ],
+        "dimensiones": [
+          "mods/railcraft/common/blocks/RailcraftTileEntity.class",
+          "mods/railcraft/common/blocks/hidden/TrailTicker.class",
+          "mods/railcraft/common/blocks/machine/alpha/TileAnchorWorld.class",
+          "mods/railcraft/common/blocks/machine/alpha/TileFeedStation.class",
+          "mods/railcraft/common/blocks/machine/alpha/TileTankWater.class",
+          "mods/railcraft/common/blocks/machine/beta/TileSentinel.class",
+          "mods/railcraft/common/blocks/signals/ItemSignalBlockSurveyor.class",
+          "mods/railcraft/common/blocks/signals/ItemSignalTuner.class"
+        ],
+        "interfaces y crafteo": [
+          "mods/railcraft/client/gui/EntityGui.class",
+          "mods/railcraft/client/gui/GuiAnvil.class",
+          "mods/railcraft/client/gui/GuiAspectAction.class",
+          "mods/railcraft/client/gui/GuiContainerRailcraft.class",
+          "mods/railcraft/client/gui/TileGui.class",
+          "mods/railcraft/common/carts/LocomotivePaintingRecipe.class",
+          "mods/railcraft/common/emblems/EmblemPostColorRecipe.class",
+          "mods/railcraft/common/emblems/EmblemPostEmblemRecipe.class"
+        ],
+        "interfaz de cliente": [
+          "mods/railcraft/client/core/AuraKeyHandler.class",
+          "mods/railcraft/client/core/LocomotiveKeyHandler.class",
+          "mods/railcraft/client/gui/FactoryGui.class",
+          "mods/railcraft/client/gui/GuiBasic.class",
+          "mods/railcraft/client/gui/GuiRoutingTable.class",
+          "mods/railcraft/client/gui/GuiTicket.class",
+          "mods/railcraft/common/gui/GuiHandler.class",
+          "mods/railcraft/common/items/ItemRoutingTable.class"
+        ]
+      },
+      "clases": 1606,
+      "fuentes_java": 69,
+      "texturas": 325,
+      "idiomas": 24,
+      "ejemplos_de_codigo": [
+        "buildcraft/api/blocks/IColorRemovable.class",
+        "buildcraft/api/blocks/package-info.class",
+        "buildcraft/api/core/BCLog.class",
+        "buildcraft/api/core/BlockIndex.class",
+        "buildcraft/api/core/BuildCraftAPI.class",
+        "buildcraft/api/core/EnumColor.class",
+        "buildcraft/api/core/IAreaProvider.class",
+        "buildcraft/api/core/IBox.class",
+        "buildcraft/api/core/ICoreProxy.class",
+        "buildcraft/api/core/IIconProvider.class",
+        "buildcraft/api/core/IInvSlot.class",
+        "buildcraft/api/core/INBTStoreable.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+  },
+  {
+    "tema": "interfaces",
+    "version": "1.6.4",
+    "slug": "notenoughitems",
+    "name": "NotEnoughItems-1.6.4-1.6.1.9-universal.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/notenoughitems/files/2207574",
+    "download": "https://mediafilez.forgecdn.net/files/2207/574/NotEnoughItems-1.6.4-1.6.1.9-universal.jar",
+    "path": "/workspace/work/witness/inputs/notenoughitems-1.6.4.jar",
+    "sha256": "0b93216b7c94f7e797875ed3382f59123e275403d8bc828d5a889090ab9920bb",
+    "size": 436148,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "NotEnoughItems",
+          "name": "NotEnoughItems",
+          "version": "1.6.1.9",
+          "mcversion": "1.6.2"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "codechicken/nei/api/ItemInfo$4.class"
+        ],
+        "dimensiones": [
+          "codechicken/nei/NEIServerConfig.class"
+        ],
+        "interfaces y crafteo": [
+          "awy.class",
+          "codechicken/nei/DefaultHighlightHandler.class",
+          "codechicken/nei/DropDownFile.class",
+          "codechicken/nei/GuiExtendedCreativeInv.class",
+          "codechicken/nei/GuiPotionCreator.class",
+          "codechicken/nei/HUDRenderer.class",
+          "codechicken/nei/ItemList$PatternItemMatcher.class",
+          "codechicken/nei/ItemList$ThreadLoadItems.class"
+        ],
+        "interfaz de cliente": [
+          "codechicken/nei/ItemPanel.class",
+          "codechicken/nei/KeyManager.class",
+          "codechicken/nei/LayoutManager.class",
+          "codechicken/nei/NEIClientConfig.class",
+          "codechicken/nei/PopupInputHandler.class",
+          "codechicken/nei/SearchField.class",
+          "codechicken/nei/api/API.class",
+          "codechicken/nei/api/GuiInfo.class"
+        ]
+      },
+      "clases": 215,
+      "fuentes_java": 0,
+      "texturas": 0,
+      "idiomas": 6,
+      "ejemplos_de_codigo": [
+        "awy.class",
+        "codechicken/nei/Button.class",
+        "codechicken/nei/ButtonCycled.class",
+        "codechicken/nei/ClientHandler$1.class",
+        "codechicken/nei/ClientHandler$2.class",
+        "codechicken/nei/ClientHandler.class",
+        "codechicken/nei/ContainerCreativeInv.class",
+        "codechicken/nei/ContainerEnchantmentModifier$EnchantmentHash.class",
+        "codechicken/nei/ContainerEnchantmentModifier.class",
+        "codechicken/nei/ContainerPotionCreator$InventoryPotionStore.class",
+        "codechicken/nei/ContainerPotionCreator$SlotPotion.class",
+        "codechicken/nei/ContainerPotionCreator$SlotPotionStore.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. El recuperador está ocupado. Repite este archivo en un lote posterior."
+  },
+  {
+    "tema": "interfaces",
+    "version": "1.6.4",
+    "slug": "journeymap",
+    "name": "JourneyMap4.0.3_Unlimited_MC1.6.4.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/journeymap/files/2209902",
+    "download": "https://mediafilez.forgecdn.net/files/2209/902/JourneyMap4.0.3_Unlimited_MC1.6.4.jar",
+    "path": "/workspace/work/witness/inputs/journeymap-1.6.4.jar",
+    "sha256": "fe09adf5b15d5ca19c2e7bb5686aa4631436e6129bf36faf061b7771cb2ab710",
+    "size": 1052187,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "journeymap",
+          "name": "JourneyMap",
+          "version": "4.0.3",
+          "mcversion": "1.6.4"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "net/techbrew/journeymap/cartography/ColorCache.class",
+          "net/techbrew/journeymap/data/PlayerData.class",
+          "net/techbrew/journeymap/ui/map/layer/BlockInfoLayer.class"
+        ],
+        "dimensiones": [
+          "net/techbrew/journeymap/JourneyMap.class",
+          "net/techbrew/journeymap/cartography/ChunkRenderController.class",
+          "net/techbrew/journeymap/cartography/ColorCache.class",
+          "net/techbrew/journeymap/data/PlayerData.class",
+          "net/techbrew/journeymap/data/WorldData$1.class",
+          "net/techbrew/journeymap/data/WorldData$FakeDimensionProvider.class",
+          "net/techbrew/journeymap/data/WorldData.class",
+          "net/techbrew/journeymap/io/MapSaver.class"
+        ],
+        "interfaz de cliente": [
+          "net/techbrew/journeymap/Constants.class",
+          "net/techbrew/journeymap/JourneyMap.class",
+          "net/techbrew/journeymap/forgehandler/EventHandlerManager.class",
+          "net/techbrew/journeymap/forgehandler/KeyEventHandler.class",
+          "net/techbrew/journeymap/forgehandler/MiniMapOverlayHandler.class",
+          "net/techbrew/journeymap/log/ChatLog.class",
+          "net/techbrew/journeymap/render/entity/RenderWaypointBeacon.class",
+          "net/techbrew/journeymap/ui/JmUI.class"
+        ]
+      },
+      "clases": 376,
+      "fuentes_java": 0,
+      "texturas": 0,
+      "idiomas": 12,
+      "ejemplos_de_codigo": [
+        "ar/com/hjg/pngj/FileHelper.class",
+        "ar/com/hjg/pngj/FilterType.class",
+        "ar/com/hjg/pngj/FilterWriteStrategy.class",
+        "ar/com/hjg/pngj/ImageInfo.class",
+        "ar/com/hjg/pngj/ImageLine$SampleType.class",
+        "ar/com/hjg/pngj/ImageLine.class",
+        "ar/com/hjg/pngj/ImageLineHelper$ImageLineStats.class",
+        "ar/com/hjg/pngj/ImageLineHelper.class",
+        "ar/com/hjg/pngj/ImageLines.class",
+        "ar/com/hjg/pngj/PngDeinterlacer.class",
+        "ar/com/hjg/pngj/PngHelperInternal$1.class",
+        "ar/com/hjg/pngj/PngHelperInternal.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. El recuperador está ocupado. Repite este archivo en un lote posterior."
+  },
+  {
+    "tema": "interfaces",
+    "version": "1.7.10",
+    "slug": "xaeros-minimap",
+    "name": "Xaeros_Minimap_21.10.44_Forge_1.7.10.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap/files/6012805",
+    "download": "https://mediafilez.forgecdn.net/files/6012/805/Xaeros_Minimap_21.10.44_Forge_1.7.10.jar",
+    "path": "/workspace/work/witness/inputs/xaeros-minimap-1.7.10.jar",
+    "sha256": "c62e38b956d2b8aec0ccf1e8a7cbeb867520bfcb3eb1d5d427dd4571dce0d769",
+    "size": 755729,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "XaeroMinimap",
+          "name": "Xaero's Minimap",
+          "version": "21.10.44",
+          "parent": ""
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "xaero/common/minimap/render/MinimapRenderer.class"
+        ],
+        "dimensiones": [
+          "xaero/common/minimap/mcworld/MinimapClientWorldData.class",
+          "xaero/common/minimap/render/MinimapRenderer.class",
+          "xaero/common/minimap/waypoints/WaypointSharingHandler.class",
+          "xaero/common/minimap/waypoints/WaypointsManager.class",
+          "xaero/common/minimap/waypoints/WaypointWorldContainer.class",
+          "xaero/common/minimap/write/MinimapWriter.class",
+          "xaero/common/server/events/ServerEvents.class",
+          "xaero/common/settings/ModSettings.class"
+        ],
+        "interfaz de cliente": [
+          "xaero/common/controls/ControlsHandler.class",
+          "xaero/common/controls/ControlsRegister.class",
+          "xaero/common/controls/event/KeyEvent.class",
+          "xaero/common/controls/event/KeyEventHandler.class",
+          "xaero/common/events/FMLEventHandler.class",
+          "xaero/common/events/ForgeEventHandler.class",
+          "xaero/common/gui/GuiAddWaypoint$10.class",
+          "xaero/common/gui/GuiAddWaypoint.class"
+        ]
+      },
+      "clases": 231,
+      "fuentes_java": 0,
+      "texturas": 0,
+      "idiomas": 52,
+      "ejemplos_de_codigo": [
+        "xaero/common/IXaeroMinimap.class",
+        "xaero/common/XaeroMinimapClientBase.class",
+        "xaero/common/XaeroMinimapCommonBase.class",
+        "xaero/common/XaeroMinimapSession.class",
+        "xaero/common/anim/OldAnimation.class",
+        "xaero/common/command/CommandXaero.class",
+        "xaero/common/controls/ControlsHandler.class",
+        "xaero/common/controls/ControlsRegister.class",
+        "xaero/common/controls/event/KeyEvent.class",
+        "xaero/common/controls/event/KeyEventHandler.class",
+        "xaero/common/core/CoreModContainer.class",
+        "xaero/common/core/IXaeroMinimapClientPlayNetHandler.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. El recuperador está ocupado. Repite este archivo en un lote posterior. assets/xaerominimap/lang/en_US.lang: clave repetida gui.xaero_enlarged_minimap_a_toggle; se conserva la última traducción."
+  },
+  {
+    "tema": "interfaces",
+    "version": "1.7.10",
+    "slug": "craftguide",
+    "name": "CraftGuide-1.7.1.0-forge.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/craftguide/files/2459319",
+    "download": "https://mediafilez.forgecdn.net/files/2459/319/CraftGuide-1.7.1.0-forge.jar",
+    "path": "/workspace/work/witness/inputs/craftguide-1.7.10.jar",
+    "sha256": "fe9ccac3b35e9337279afe7e007afee7b2cf6d8c91b5b4c9dffa18a93fd7ef56",
+    "size": 448596,
+    "analisis": {
+      "mods": [
+        {
+          "modid": "craftguide",
+          "name": "CraftGuide",
+          "version": "1.7.1.0",
+          "mcversion": "1.7.10",
+          "parent": ""
+        }
+      ],
+      "sistemas_detectados": {
+        "interfaces y crafteo": [
+          "uristqwerty/CraftGuide/ForgeExtensions$ForgeExtensionsNullImpl.class",
+          "uristqwerty/CraftGuide/ForgeExtensions.class",
+          "uristqwerty/CraftGuide/ForgeExtensionsImplementation.class",
+          "uristqwerty/CraftGuide/ForgeStuff.class",
+          "uristqwerty/CraftGuide/RecipeCache$2.class",
+          "uristqwerty/CraftGuide/RecipeCache.class",
+          "uristqwerty/CraftGuide/RecipeGeneratorImplementation$RecipeGeneratorForgeExtension.class",
+          "uristqwerty/CraftGuide/RecipeGeneratorImplementation.class"
+        ],
+        "interfaz de cliente": [
+          "uristqwerty/CraftGuide/client/fml/CraftGuideClient_FML.class",
+          "uristqwerty/CraftGuide/client/liteLoader/CraftGuideClient_LiteLoader.class",
+          "uristqwerty/gui_craftguide/minecraft/Gui.class"
+        ]
+      },
+      "clases": 254,
+      "fuentes_java": 0,
+      "texturas": 2,
+      "idiomas": 7,
+      "ejemplos_de_codigo": [
+        "uristqwerty/CraftGuide/CommonUtilities.class",
+        "uristqwerty/CraftGuide/CraftGuide.class",
+        "uristqwerty/CraftGuide/CraftGuideLoaderSide.class",
+        "uristqwerty/CraftGuide/CraftGuideLog.class",
+        "uristqwerty/CraftGuide/CraftGuideSide.class",
+        "uristqwerty/CraftGuide/CraftGuide_FML$KeyCheckTick.class",
+        "uristqwerty/CraftGuide/CraftGuide_FML.class",
+        "uristqwerty/CraftGuide/CraftType.class",
+        "uristqwerty/CraftGuide/DefaultRecipeTemplate.class",
+        "uristqwerty/CraftGuide/ForgeExtensions$1.class",
+        "uristqwerty/CraftGuide/ForgeExtensions$ForgeExtensionsNullImpl.class",
+        "uristqwerty/CraftGuide/ForgeExtensions.class"
+      ],
+      "avisos": [
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida. fuentes_recuperadas/uristqwerty/CraftGuide/CraftGuide_FML.java, receta 1: El resultado debe ser un ItemStack literal."
+  }
+]

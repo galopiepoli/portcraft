@@ -16,8 +16,7 @@ SIDES = ("north", "south", "east", "west", "up", "down")
 def import_png(files, entries, namespace, kind, ident, path, report, read_json):
     data = files.get(path)
     if not data or not data.startswith(PNG):
-        report["avisos"].append(f"Textura original no disponible: {path}.")
-        return None
+        raise ValueError(f"Textura original ausente o dañada: {path}. Usa el archivo original completo de la edición reconocida.")
     relative = f"{kind}/legacy/{ident}"
     target = f"assets/{namespace}/textures/{relative}.png"
     entries[target] = data
