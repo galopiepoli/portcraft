@@ -1,0 +1,264 @@
+[
+  {
+    "mod": "craftguide",
+    "version": "1.6.4",
+    "file": "CraftGuide-1.6.7.5.zip",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/craftguide/files/777072",
+    "download": "https://mediafilez.forgecdn.net/files/777/072/CraftGuide-1.6.7.5.zip",
+    "error_descarga": "HTTP Error 403: Forbidden"
+  },
+  {
+    "mod": "craftguide",
+    "version": "1.7.10",
+    "file": "CraftGuide-1.7.1.0-forge.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/craftguide/files/2459319",
+    "download": "https://mediafilez.forgecdn.net/files/2459/319/CraftGuide-1.7.1.0-forge.jar",
+    "sha256": "fe9ccac3b35e9337279afe7e007afee7b2cf6d8c91b5b4c9dffa18a93fd7ef56",
+    "analisis": {
+      "mods": [
+        {
+          "modid": "craftguide",
+          "name": "CraftGuide",
+          "version": "1.7.1.0",
+          "mcversion": "1.7.10"
+        }
+      ],
+      "sistemas_detectados": {
+        "interfaces y crafteo": [
+          "uristqwerty/CraftGuide/ForgeExtensions$ForgeExtensionsNullImpl.class",
+          "uristqwerty/CraftGuide/ForgeExtensions.class",
+          "uristqwerty/CraftGuide/ForgeExtensionsImplementation.class",
+          "uristqwerty/CraftGuide/ForgeStuff.class",
+          "uristqwerty/CraftGuide/RecipeCache$2.class",
+          "uristqwerty/CraftGuide/RecipeCache.class",
+          "uristqwerty/CraftGuide/RecipeGeneratorImplementation$RecipeGeneratorForgeExtension.class",
+          "uristqwerty/CraftGuide/RecipeGeneratorImplementation.class"
+        ],
+        "interfaz de cliente": [
+          "uristqwerty/CraftGuide/client/fml/CraftGuideClient_FML.class",
+          "uristqwerty/CraftGuide/client/liteLoader/CraftGuideClient_LiteLoader.class",
+          "uristqwerty/gui_craftguide/minecraft/Gui.class"
+        ]
+      },
+      "clases": 254,
+      "fuentes_java": 0,
+      "texturas": 2,
+      "idiomas": 7,
+      "ejemplos_de_codigo": [
+        "uristqwerty/CraftGuide/CommonUtilities.class",
+        "uristqwerty/CraftGuide/CraftGuide.class",
+        "uristqwerty/CraftGuide/CraftGuideLoaderSide.class",
+        "uristqwerty/CraftGuide/CraftGuideLog.class",
+        "uristqwerty/CraftGuide/CraftGuideSide.class",
+        "uristqwerty/CraftGuide/CraftGuide_FML$KeyCheckTick.class",
+        "uristqwerty/CraftGuide/CraftGuide_FML.class",
+        "uristqwerty/CraftGuide/CraftType.class",
+        "uristqwerty/CraftGuide/DefaultRecipeTemplate.class",
+        "uristqwerty/CraftGuide/ForgeExtensions$1.class",
+        "uristqwerty/CraftGuide/ForgeExtensions$ForgeExtensionsNullImpl.class",
+        "uristqwerty/CraftGuide/ForgeExtensions.class"
+      ],
+      "avisos": [
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida. fuentes_recuperadas/uristqwerty/CraftGuide/CraftGuide_FML.java, receta 1: El resultado debe ser un ItemStack literal."
+  },
+  {
+    "mod": "notenoughitems",
+    "version": "1.6.4",
+    "file": "NotEnoughItems-1.6.4-1.6.1.9-universal.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/notenoughitems/files/2207574",
+    "download": "https://mediafilez.forgecdn.net/files/2207/574/NotEnoughItems-1.6.4-1.6.1.9-universal.jar",
+    "sha256": "0b93216b7c94f7e797875ed3382f59123e275403d8bc828d5a889090ab9920bb",
+    "analisis": {
+      "mods": [
+        {
+          "modid": "NotEnoughItems",
+          "name": "NotEnoughItems",
+          "version": "1.6.1.9",
+          "mcversion": "1.6.2"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "codechicken/nei/api/ItemInfo$4.class"
+        ],
+        "dimensiones": [
+          "codechicken/nei/NEIServerConfig.class"
+        ],
+        "interfaces y crafteo": [
+          "awy.class",
+          "codechicken/nei/DefaultHighlightHandler.class",
+          "codechicken/nei/DropDownFile.class",
+          "codechicken/nei/GuiExtendedCreativeInv.class",
+          "codechicken/nei/GuiPotionCreator.class",
+          "codechicken/nei/HUDRenderer.class",
+          "codechicken/nei/ItemList$PatternItemMatcher.class",
+          "codechicken/nei/ItemList$ThreadLoadItems.class"
+        ],
+        "interfaz de cliente": [
+          "codechicken/nei/ItemPanel.class",
+          "codechicken/nei/KeyManager.class",
+          "codechicken/nei/LayoutManager.class",
+          "codechicken/nei/NEIClientConfig.class",
+          "codechicken/nei/PopupInputHandler.class",
+          "codechicken/nei/SearchField.class",
+          "codechicken/nei/api/API.class",
+          "codechicken/nei/api/GuiInfo.class"
+        ]
+      },
+      "clases": 215,
+      "fuentes_java": 0,
+      "texturas": 0,
+      "idiomas": 6,
+      "ejemplos_de_codigo": [
+        "awy.class",
+        "codechicken/nei/Button.class",
+        "codechicken/nei/ButtonCycled.class",
+        "codechicken/nei/ClientHandler$1.class",
+        "codechicken/nei/ClientHandler$2.class",
+        "codechicken/nei/ClientHandler.class",
+        "codechicken/nei/ContainerCreativeInv.class",
+        "codechicken/nei/ContainerEnchantmentModifier$EnchantmentHash.class",
+        "codechicken/nei/ContainerEnchantmentModifier.class",
+        "codechicken/nei/ContainerPotionCreator$InventoryPotionStore.class",
+        "codechicken/nei/ContainerPotionCreator$SlotPotion.class",
+        "codechicken/nei/ContainerPotionCreator$SlotPotionStore.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Versión de origen sin resolver (1.6.2). Indica 1.6.4 o 1.7.10 en el plan."
+  },
+  {
+    "mod": "notenoughitems",
+    "version": "1.7.10",
+    "file": "NotEnoughItems-1.7.10-1.0.5.120-universal.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/notenoughitems/files/2302312",
+    "download": "https://mediafilez.forgecdn.net/files/2302/312/NotEnoughItems-1.7.10-1.0.5.120-universal.jar",
+    "sha256": "3ebbc2f82b61812aa158375005a47da4d450bec870860fcbf015a64de74cde1c",
+    "analisis": {
+      "mods": [],
+      "sistemas_detectados": {
+        "biomas": [
+          "codechicken/nei/WorldOverlayRenderer.class",
+          "codechicken/nei/api/ItemInfo$7.class"
+        ],
+        "dimensiones": [
+          "codechicken/nei/NEIServerConfig.class",
+          "codechicken/nei/NEIServerUtils.class"
+        ],
+        "interfaces y crafteo": [
+          "codechicken/nei/LayoutStyleDefault.class",
+          "codechicken/nei/GuiPotionCreator.class",
+          "codechicken/nei/GuiExtendedCreativeInv.class",
+          "codechicken/nei/NEIDummySlotHandler.class",
+          "codechicken/nei/ItemPanel.class",
+          "codechicken/nei/GuiEnchantmentModifier.class",
+          "codechicken/nei/PopupInputHandler.class",
+          "codechicken/nei/LayoutManager$1.class"
+        ],
+        "interfaz de cliente": [
+          "codechicken/nei/ClientHandler.class",
+          "codechicken/nei/ClientHandler$2.class",
+          "codechicken/nei/ItemPanel.class",
+          "codechicken/nei/PopupInputHandler.class",
+          "codechicken/nei/LayoutManager$1.class",
+          "codechicken/nei/NEIController.class",
+          "codechicken/nei/KeyManager.class",
+          "codechicken/nei/HUDRenderer.class"
+        ]
+      },
+      "clases": 240,
+      "fuentes_java": 0,
+      "texturas": 0,
+      "idiomas": 14,
+      "ejemplos_de_codigo": [
+        "codechicken/nei/Button.class",
+        "codechicken/nei/ButtonCycled.class",
+        "codechicken/nei/ClientHandler$1.class",
+        "codechicken/nei/ClientHandler$2.class",
+        "codechicken/nei/ClientHandler.class",
+        "codechicken/nei/ContainerCreativeInv$SlotArmor.class",
+        "codechicken/nei/ContainerCreativeInv$SlotBlockArmor.class",
+        "codechicken/nei/ContainerCreativeInv.class",
+        "codechicken/nei/ContainerEnchantmentModifier$EnchantmentHash.class",
+        "codechicken/nei/ContainerEnchantmentModifier.class",
+        "codechicken/nei/ContainerPotionCreator$InventoryPotionStore.class",
+        "codechicken/nei/ContainerPotionCreator$SlotPotion.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida."
+  },
+  {
+    "mod": "mapwriter",
+    "version": "1.6.4",
+    "file": "mapwriter-1.6.4-2.0.17.zip",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/mapwriter/files/776600",
+    "download": "https://mediafilez.forgecdn.net/files/776/600/mapwriter-1.6.4-2.0.17.zip",
+    "sha256": "d85c12acb81cfaf22f35d6e63cd7d2e7defee5734cf2c0eb892c7cd637011f15",
+    "analisis": {
+      "mods": [],
+      "sistemas_detectados": {
+        "interfaz de cliente": [
+          "mapwriter/forge/ClientProxy.class",
+          "mapwriter/forge/MwKeyHandler.class"
+        ]
+      },
+      "clases": 75,
+      "fuentes_java": 0,
+      "texturas": 0,
+      "idiomas": 0,
+      "ejemplos_de_codigo": [
+        "mapwriter/BackgroundExecutor.class",
+        "mapwriter/BlockColourGen$1.class",
+        "mapwriter/BlockColourGen.class",
+        "mapwriter/ChunkManager.class",
+        "mapwriter/CircularHashMap$Node.class",
+        "mapwriter/CircularHashMap.class",
+        "mapwriter/Mw.class",
+        "mapwriter/MwUtil.class",
+        "mapwriter/Render.class",
+        "mapwriter/Texture.class",
+        "mapwriter/api/IMwChunkOverlay.class",
+        "mapwriter/api/IMwDataProvider.class"
+      ],
+      "avisos": [
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error_conversion": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida."
+  },
+  {
+    "mod": "tinkers-construct",
+    "version": "1.6.4",
+    "file": "TConstruct_mc1.6.4_EX.30.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/tinkers-construct/files/2205024",
+    "download": "https://mediafilez.forgecdn.net/files/2205/024/TConstruct_mc1.6.4_EX.30.jar",
+    "error_descarga": "HTTP Error 403: Forbidden"
+  },
+  {
+    "mod": "tinkers-construct",
+    "version": "1.7.10",
+    "file": "TConstruct-1.7.10-1.8.8.build991.jar",
+    "source": "https://www.curseforge.com/minecraft/mc-mods/tinkers-construct/files/2277012",
+    "download": "https://mediafilez.forgecdn.net/files/2277/012/TConstruct-1.7.10-1.8.8.build991.jar",
+    "error_descarga": "HTTP Error 403: Forbidden"
+  }
+]

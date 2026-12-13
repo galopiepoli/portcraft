@@ -120,16 +120,33 @@ def analyze(files):
         try:
             value = parse_json(metadata.decode("utf-8-sig"), "mcmod.info", strict=False)
             if isinstance(value, dict):
-                value = value.get("modList", [value])
+                value = value.get("modList", value.get("modlist", [value]))
             if isinstance(value, list):
                 mods = [{key: item[key] for key in ("modid", "name", "version", "mcversion")
                          if isinstance(item.get(key), str)} for item in value if isinstance(item, dict)]
         except (ValueError, UnicodeError) as error:
             warnings.append(str(error))
+    # JVM constant pools and Java sources expose useful API names without executing the mod.
+    signals = {
+        "biomas": (b"BiomeGenBase", b"BiomeDictionary", b"BiomeManager"),
+        "dimensiones": (b"DimensionManager", b"WorldProvider", b"WorldChunkManager"),
+        "interfaces y crafteo": (b"GuiContainer", b"ContainerWorkbench", b"IGuiHandler", b"IRecipe"),
+        "interfaz de cliente": (b"GuiScreen", b"RenderGameOverlayEvent", b"KeyBinding", b"IOverlayHandler"),
+    }
+    evidence = {name: [] for name in signals}
+    for path, data in files.items():
+        if not path.endswith((".class", ".java")):
+            continue
+        for category, patterns in signals.items():
+            if any(token in data for token in patterns) and len(evidence[category]) < 8:
+                evidence[category].append(path)
+    evidence = {category: paths for category, paths in evidence.items() if paths}
+    for category in evidence:
+        warnings.append(f"Posible uso de {category}: requiere revisión y adaptación; no se convierte automáticamente.")
     classes = sorted(name for name in files if name.endswith(".class"))
     java = sorted(name for name in files if name.endswith(".java"))
     return {
-        "mods": mods, "clases": len(classes), "fuentes_java": len(java),
+        "mods": mods, "sistemas_detectados": evidence, "clases": len(classes), "fuentes_java": len(java),
         "texturas": sum(bool(TEXTURE.fullmatch(name)) for name in files),
         "idiomas": sum(bool(LANG.fullmatch(name) or LANG_XML.fullmatch(name)) for name in files),
         "ejemplos_de_codigo": (classes + java)[:12], "avisos": warnings,

@@ -24,6 +24,10 @@ function updateButtons() {
 function select(file) {
   if (!file) return;
   if (!/\.(jar|zip)$/i.test(file.name) || file.size > 24 * 1024 * 1024 || file.size === 0) {
+    activeFile = undefined;
+    byId("filename").textContent = "Seleccionar archivo";
+    byId("analysis").hidden = true;
+    updateButtons();
     showStatus("Selecciona un JAR o ZIP de entre 1 byte y 24 MiB.", true);
     return;
   }
@@ -76,6 +80,7 @@ async function scan() {
   const findings = byId("findings");
   findings.textContent = [
     ...data.mods.map((mod) => [mod.name || mod.modid, mod.version, mod.mcversion].filter(Boolean).join(" · ")),
+    ...Object.entries(data.sistemas_detectados || {}).map(([name, paths]) => `${name}: ${paths.join(", ")}`),
     ...(data.adaptador ? [`Adaptador detectado: ${data.adaptador}`] : []),
     ...data.avisos, ...data.ejemplos_de_codigo,
   ].join("\n");

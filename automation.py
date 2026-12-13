@@ -24,7 +24,7 @@ def automatic_plan(files, filename, fallback=None, override=None):
         raise ValueError("El archivo declara varios mods. Selecciona el ID en portcraft.json o en un plan explícito.")
 
     declared = metadata[0] if metadata else {}
-    declared_version = declared.get("mcversion", "").strip()
+    declared_version = str(declared.get("mcversion") or "").strip()
     version = supplied.get("source", declared_version or fallback)
     if version not in SOURCE_VERSIONS:
         raise ValueError(f"Versión de origen sin resolver ({version or 'ausente'}). Indica 1.6.4 o 1.7.10 en el plan.")

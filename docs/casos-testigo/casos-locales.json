@@ -1,0 +1,779 @@
+[
+  {
+    "version": "1.6.4",
+    "mod": "natura",
+    "sha256": "b4c7f6ce89e36bbef9d0f0505e51204f01ecb9192556bad1ebe9e563524ac922",
+    "analysis": {
+      "mods": [
+        {
+          "modid": "Natura",
+          "name": "Natura",
+          "version": "2.1.14",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "Natura|CompatForgeMultiPart",
+          "name": "Natura Compat: FMP",
+          "version": "91.de8e611",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "Natura|CompatMineFactoryReloaded",
+          "name": "Natura Compat: MFR",
+          "version": "91.de8e611",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "Natura|CompatNotEnoughItems",
+          "name": "Natura Compat: NEI",
+          "version": "91.de8e611",
+          "mcversion": "1.6.4"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "mods/natura/blocks/GrassBlock.class",
+          "mods/natura/blocks/GrassSlab.class",
+          "mods/natura/blocks/trees/NLeaves.class",
+          "mods/natura/blocks/trees/OverworldLeaves.class",
+          "mods/natura/common/NContent.class",
+          "mods/natura/dimension/NetheriteChunkManager.class",
+          "mods/natura/dimension/NetheriteChunkProvider.class",
+          "mods/natura/dimension/NetheriteWorldProvider.class"
+        ],
+        "dimensiones": [
+          "mods/natura/Natura.class",
+          "mods/natura/blocks/tech/RespawnObelisk.class",
+          "mods/natura/dimension/NetheriteChunk.class",
+          "mods/natura/dimension/NetheriteChunkManager.class",
+          "mods/natura/dimension/NetheriteChunkProvider.class",
+          "mods/natura/dimension/NetheriteWorldProvider.class",
+          "mods/natura/entity/ImpEntity.class",
+          "mods/natura/worldgen/BaseCloudWorldgen.class"
+        ],
+        "interfaces y crafteo": [
+          "mods/natura/Natura.class",
+          "mods/natura/common/NContent.class",
+          "mods/natura/gui/FurnaceGui.class",
+          "mods/natura/gui/NGuiHandler.class",
+          "mods/natura/gui/WorkbenchGui.class"
+        ],
+        "interfaz de cliente": [
+          "mods/natura/plugins/nei/NEICompat.class"
+        ]
+      },
+      "clases": 193,
+      "fuentes_java": 0,
+      "texturas": 482,
+      "idiomas": 5,
+      "ejemplos_de_codigo": [
+        "mods/natura/CloudMaterial.class",
+        "mods/natura/Natura.class",
+        "mods/natura/blocks/CloudBlock.class",
+        "mods/natura/blocks/GrassBlock.class",
+        "mods/natura/blocks/GrassSlab.class",
+        "mods/natura/blocks/NBlock.class",
+        "mods/natura/blocks/NButton.class",
+        "mods/natura/blocks/NFenceGate.class",
+        "mods/natura/blocks/NLadder.class",
+        "mods/natura/blocks/NPressurePlate.class",
+        "mods/natura/blocks/NSlabBase.class",
+        "mods/natura/blocks/NStairs.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "summary": {
+      "mod": "natura",
+      "origen": "1.6.4",
+      "archivo_jar": "natura-26.3.jar",
+      "items": 1,
+      "blocks": 4,
+      "recetas": 4,
+      "mobs": 4,
+      "texturas_originales": 9,
+      "avisos": 7,
+      "fuentes_recuperadas": 0,
+      "adaptador": "Natura",
+      "cobertura": "adaptación parcial"
+    }
+  },
+  {
+    "version": "1.7.10",
+    "mod": "natura",
+    "sha256": "89fb51cf176e5460f8fdd5076655ee620f76b17da1f7f3a15d12e4bd9778817e",
+    "analysis": {
+      "mods": [
+        {
+          "modid": "Natura",
+          "name": "Natura",
+          "version": "1.7.10-100.04f2bb2",
+          "mcversion": "1.7.10"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "mods/natura/common/NContent.class",
+          "mods/natura/blocks/GrassSlab.class",
+          "mods/natura/blocks/GrassBlock.class",
+          "mods/natura/blocks/trees/NLeaves.class",
+          "mods/natura/blocks/trees/OverworldLeaves.class",
+          "mods/natura/dimension/NetheriteChunkManager.class",
+          "mods/natura/dimension/NetheriteWorldProvider.class",
+          "mods/natura/dimension/NetheriteChunkProvider.class"
+        ],
+        "dimensiones": [
+          "mods/natura/Natura.class",
+          "mods/natura/blocks/tech/RespawnObelisk.class",
+          "mods/natura/dimension/NetheriteChunk.class",
+          "mods/natura/dimension/NetheriteChunkManager.class",
+          "mods/natura/dimension/NetheriteWorldProvider.class",
+          "mods/natura/dimension/NetheriteChunkProvider.class",
+          "mods/natura/entity/ImpEntity.class",
+          "mods/natura/worldgen/BaseCloudWorldgen.class"
+        ],
+        "interfaces y crafteo": [
+          "mods/natura/Natura.class",
+          "mods/natura/common/NContent.class",
+          "mods/natura/gui/NGuiHandler.class",
+          "mods/natura/gui/WorkbenchGui.class",
+          "mods/natura/gui/FurnaceGui.class"
+        ],
+        "interfaz de cliente": [
+          "mods/natura/plugins/nei/NotEnoughItems.class"
+        ]
+      },
+      "clases": 194,
+      "fuentes_java": 0,
+      "texturas": 482,
+      "idiomas": 6,
+      "ejemplos_de_codigo": [
+        "mods/natura/CloudMaterial.class",
+        "mods/natura/Natura.class",
+        "mods/natura/blocks/CloudBlock.class",
+        "mods/natura/blocks/GrassBlock.class",
+        "mods/natura/blocks/GrassSlab.class",
+        "mods/natura/blocks/NBlock.class",
+        "mods/natura/blocks/NButton.class",
+        "mods/natura/blocks/NFenceGate.class",
+        "mods/natura/blocks/NLadder.class",
+        "mods/natura/blocks/NPressurePlate.class",
+        "mods/natura/blocks/NSlabBase.class",
+        "mods/natura/blocks/NStairs.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida."
+  },
+  {
+    "version": "1.6.4",
+    "mod": "minefactory-reloaded",
+    "sha256": "4802060cecf4354c11b8b459502bbb61230f82c99fa6265503b3c177d67fae93",
+    "analysis": {
+      "mods": [
+        {
+          "modid": "MineFactoryReloaded",
+          "name": "MineFactory Reloaded",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatAppliedEnergistics",
+          "name": "MFR Compat: Applied Energistics",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatAtum",
+          "name": "MFR Compat: Atum",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatBackTools",
+          "name": "MFR Compat: BackTools",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatBuildCraft",
+          "name": "MFR Compat: BuildCraft",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatChococraft",
+          "name": "MFR Compat: Chococraft",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatExtraBiomes",
+          "name": "MFR Compat: ExtraBiomes",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatForestry",
+          "name": "MFR Compat: Forestry",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatForestryPre",
+          "name": "MFR Compat: Forestry (part 2)",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatForgeMicroblock",
+          "name": "MFR Compat: ForgeMicroblock",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatIC2",
+          "name": "MFR Compat: IC2",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatMagicalCrops",
+          "name": "MFR Compat: Magical Crops",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatMystcraft",
+          "name": "MFR Compat: Mystcraft",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatPams",
+          "name": "MFR Compat: Pam's Mods",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatRailcraft",
+          "name": "MFR Compat: Railcraft",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatRP2",
+          "name": "MFR Compat: RP2",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatSufficientBiomes",
+          "name": "MFR Compat: Sufficient Biomes",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatThaumcraft",
+          "name": "MFR Compat: Thaumcraft",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatThermalExpansion",
+          "name": "MFR Compat: Thermal Expansion",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatTwilightForest",
+          "name": "MFR Compat: TwilightForest",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatVanilla",
+          "name": "MFR Compat: Vanilla",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatXyCraft",
+          "name": "MFR Compat: XyCraft",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MFR Compat Extra Trees",
+          "name": "MFR Compat Extra Trees",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MineFactoryReloaded|CompatProjRed",
+          "name": "MFR Compat ProjectRed",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        },
+        {
+          "modid": "MFR Compat Forestry Trees",
+          "name": "MFR Compat Forestry Trees",
+          "version": "2.7.9",
+          "mcversion": "1.6.4"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "ic2/api/crops/Crops.class",
+          "powercrystals/minefactoryreloaded/block/BlockRubberLeaves.class",
+          "powercrystals/minefactoryreloaded/block/BlockVineScaffold.class",
+          "powercrystals/minefactoryreloaded/modhelpers/thaumcraft/Thaumcraft$1.class",
+          "powercrystals/minefactoryreloaded/tile/machine/TileEntityWeather.class",
+          "powercrystals/minefactoryreloaded/world/MineFactoryReloadedWorldGen.class",
+          "powercrystals/minefactoryreloaded/world/WorldGenLakesMeta.class",
+          "skyboy/core/world/WorldProxy.class"
+        ],
+        "dimensiones": [
+          "powercrystals/minefactoryreloaded/block/BlockFactoryFluid.class",
+          "powercrystals/minefactoryreloaded/block/BlockFactoryRoad.class",
+          "powercrystals/minefactoryreloaded/block/BlockVanillaIce.class",
+          "powercrystals/minefactoryreloaded/item/ItemPortaSpawner.class",
+          "powercrystals/minefactoryreloaded/tile/base/TileEntityFactory.class",
+          "powercrystals/minefactoryreloaded/tile/conveyor/TileEntityConveyor.class",
+          "powercrystals/minefactoryreloaded/tile/machine/TileEntityAutoJukebox.class",
+          "powercrystals/minefactoryreloaded/tile/rednet/TileEntityRedNetHistorian.class"
+        ],
+        "interfaces y crafteo": [
+          "ic2/api/recipe/ICannerBottleRecipeManager$Input.class",
+          "ic2/api/recipe/ICannerBottleRecipeManager.class",
+          "ic2/api/recipe/ICannerEnrichRecipeManager$Input.class",
+          "ic2/api/recipe/ICannerEnrichRecipeManager.class",
+          "ic2/api/recipe/IMachineRecipeManager.class",
+          "ic2/api/recipe/IRecipeInput.class",
+          "powercrystals/minefactoryreloaded/MineFactoryReloadedCore.class",
+          "powercrystals/minefactoryreloaded/gui/MFRGUIHandler.class"
+        ],
+        "interfaz de cliente": [
+          "powercrystals/minefactoryreloaded/gui/client/GuiRedNetLogic.class",
+          "powercrystals/minefactoryreloaded/render/RenderTickHandler.class"
+        ]
+      },
+      "clases": 649,
+      "fuentes_java": 0,
+      "texturas": 728,
+      "idiomas": 12,
+      "ejemplos_de_codigo": [
+        "buildcraft/api/core/SafeTimeTracker.class",
+        "buildcraft/api/fuels/IronEngineFuel$1.class",
+        "buildcraft/api/fuels/IronEngineFuel$Fuel.class",
+        "buildcraft/api/fuels/IronEngineFuel.class",
+        "buildcraft/api/gates/ActionManager.class",
+        "buildcraft/api/gates/IAction.class",
+        "buildcraft/api/gates/IActionProvider.class",
+        "buildcraft/api/gates/IActionReceptor.class",
+        "buildcraft/api/gates/ITrigger.class",
+        "buildcraft/api/gates/ITriggerParameter.class",
+        "buildcraft/api/gates/ITriggerProvider.class",
+        "buildcraft/api/power/IPowerEmitter.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error": "El archivo declara varios mods. Selecciona el ID en portcraft.json o en un plan explícito."
+  },
+  {
+    "version": "1.7.10",
+    "mod": "extra-utilities",
+    "sha256": "a1941ee4d4b965c4d2ddc6ec0e0b1eb3f3ff8c8b492a18a25b5fcf27c67ba58b",
+    "analysis": {
+      "mods": [
+        {
+          "modid": "ExtraUtilities",
+          "name": "Extra Utilities",
+          "version": "1.2.12",
+          "mcversion": "1.7.10"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "com/rwtema/extrautils/EventHandlerSiege.class",
+          "com/rwtema/extrautils/block/BlockCursedEarth.class",
+          "com/rwtema/extrautils/block/BlockPeacefulTable.class",
+          "com/rwtema/extrautils/fakeplayer/FakeWorldWrapper.class",
+          "com/rwtema/extrautils/item/ItemWateringCan.class",
+          "com/rwtema/extrautils/tileentity/enderquarry/TileEntityEnderQuarry.class",
+          "com/rwtema/extrautils/worldgen/endoftime/ChunkProviderEndOfTime.class",
+          "com/rwtema/extrautils/worldgen/Underdark/ChunkProviderUnderdark.class"
+        ],
+        "dimensiones": [
+          "com/rwtema/extrautils/EventHandlerClient.class",
+          "com/rwtema/extrautils/EventHandlerServer.class",
+          "com/rwtema/extrautils/EventHandlerSiege.class",
+          "com/rwtema/extrautils/ExtraUtils.class",
+          "com/rwtema/extrautils/crafting/LawSwordCraftHandler.class",
+          "com/rwtema/extrautils/crafting/RecipeUnstableCrafting.class",
+          "com/rwtema/extrautils/fakeplayer/FakeWorld$FakeSave.class",
+          "com/rwtema/extrautils/fakeplayer/FakeWorld$FakeWorldProvider.class"
+        ],
+        "interfaces y crafteo": [
+          "com/rwtema/extrautils/ExtraUtils.class",
+          "com/rwtema/extrautils/crafting/RecipeBagDye.class",
+          "com/rwtema/extrautils/crafting/RecipeEnchantCrafting.class",
+          "com/rwtema/extrautils/crafting/RecipeEnchantedItems.class",
+          "com/rwtema/extrautils/crafting/RecipeFilterInvert.class",
+          "com/rwtema/extrautils/crafting/RecipeFourByFourShapeless.class",
+          "com/rwtema/extrautils/crafting/RecipeGBEnchanting.class",
+          "com/rwtema/extrautils/crafting/RecipeHorseTransmutation.class"
+        ],
+        "interfaz de cliente": [
+          "com/rwtema/extrautils/ExtraUtilsClient.class",
+          "com/rwtema/extrautils/KeyHandler.class",
+          "com/rwtema/extrautils/gui/GuiTradingPost.class",
+          "com/rwtema/extrautils/nei/FMPMicroBlocksHandler.class",
+          "com/rwtema/extrautils/nei/FMPMicroBlocksOverlayHandler.class",
+          "com/rwtema/extrautils/nei/InfoHandler.class",
+          "com/rwtema/extrautils/nei/NEIHelper.class",
+          "com/rwtema/extrautils/nei/NEIInfoHandlerConfig.class"
+        ]
+      },
+      "clases": 651,
+      "fuentes_java": 0,
+      "texturas": 380,
+      "idiomas": 16,
+      "ejemplos_de_codigo": [
+        "baubles/api/BaubleType.class",
+        "baubles/api/BaublesApi.class",
+        "baubles/api/IBauble.class",
+        "buildcraft/api/package-info.class",
+        "buildcraft/api/tools/IToolWrench.class",
+        "buildcraft/api/tools/package-info.class",
+        "cofh/api/CoFHAPIProps.class",
+        "cofh/api/block/IBlockAppearance.class",
+        "cofh/api/block/IBlockConfigGui.class",
+        "cofh/api/block/IBlockDebug.class",
+        "cofh/api/block/IBlockInfo.class",
+        "cofh/api/block/IDismantleable.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "summary": {
+      "mod": "extrautils",
+      "origen": "1.7.10",
+      "archivo_jar": "extrautils-26.3.jar",
+      "items": 0,
+      "blocks": 8,
+      "recetas": 16,
+      "mobs": 0,
+      "texturas_originales": 8,
+      "avisos": 7,
+      "fuentes_recuperadas": 0,
+      "adaptador": "Extra Utilities",
+      "cobertura": "adaptación parcial"
+    }
+  },
+  {
+    "version": "1.6.4",
+    "mod": "ender-io",
+    "sha256": "9342d2a22f73a12453d8410312073010e5042a5c58d28fa6a1f70c0f06621a9c",
+    "analysis": {
+      "mods": [
+        {
+          "modid": "EnderIO",
+          "name": "Ender IO",
+          "version": "1.0.6",
+          "mcversion": "1.6.4"
+        }
+      ],
+      "sistemas_detectados": {
+        "dimensiones": [
+          "appeng/api/DimentionalCoord.class",
+          "crazypants/enderio/conduit/liquid/LiquidConduit.class",
+          "crazypants/enderio/enderface/ItemEnderface.class",
+          "crazypants/enderio/machine/hypercube/HyperCubeRegister.class",
+          "crazypants/util/DebugGuiTPS.class"
+        ],
+        "interfaces y crafteo": [
+          "appeng/api/me/util/ICraftingPatternMAC.class",
+          "appeng/api/me/util/IMEInventoryUtil.class",
+          "crazypants/enderio/EnderIO.class",
+          "crazypants/enderio/GuiHandler.class",
+          "crazypants/enderio/conduit/BlockConduitBundle.class",
+          "crazypants/enderio/conduit/ConduitRecipes.class",
+          "crazypants/enderio/conduit/gui/GuiExternalConnection.class",
+          "crazypants/enderio/crafting/IEnderIoRecipe.class"
+        ],
+        "interfaz de cliente": [
+          "crazypants/enderio/conduit/GuiExternalConnectionSelector.class",
+          "crazypants/enderio/conduit/gui/BaseSettingsPanel.class",
+          "crazypants/enderio/conduit/gui/ItemSettings.class",
+          "crazypants/enderio/conduit/gui/LiquidSettings.class",
+          "crazypants/enderio/conduit/gui/PowerSettings.class",
+          "crazypants/enderio/conduit/gui/RedstoneSettings.class",
+          "crazypants/enderio/enderface/GuiEnderface.class",
+          "crazypants/enderio/gui/CheckBoxEIO.class"
+        ]
+      },
+      "clases": 899,
+      "fuentes_java": 0,
+      "texturas": 170,
+      "idiomas": 7,
+      "ejemplos_de_codigo": [
+        "appeng/api/Blocks.class",
+        "appeng/api/DimentionalCoord.class",
+        "appeng/api/IAEItemStack.class",
+        "appeng/api/IAETagCompound.class",
+        "appeng/api/IAppEngApi.class",
+        "appeng/api/IAppEngGrinderRecipe.class",
+        "appeng/api/ICellHandler.class",
+        "appeng/api/ICellRegistry.class",
+        "appeng/api/IExternalStorageHandler.class",
+        "appeng/api/IExternalStorageRegistry.class",
+        "appeng/api/IGridCacheRegistry.class",
+        "appeng/api/IGrinderRecipeManager.class"
+      ],
+      "avisos": [
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida. fuentes_recuperadas/crazypants/enderio/conduit/AbstractItemConduit.java, registerItem 1: Se esperaba una cadena literal."
+  },
+  {
+    "version": "1.7.10",
+    "mod": "ender-io",
+    "sha256": "9f154816c9e8ca7ac1dfc0650b602dafff54d03f42e733944188cae7ff89bc9e",
+    "analysis": {
+      "mods": [
+        {
+          "modid": "EnderIO",
+          "name": "Ender IO",
+          "version": "1.7.10-2.3.0.430_beta",
+          "mcversion": "1.7.10"
+        }
+      ],
+      "sistemas_detectados": {
+        "dimensiones": [
+          "cofh/api/transport/RegistryEnderAttuned$EnderDestination.class",
+          "crazypants/enderio/conduit/liquid/LiquidConduit.class",
+          "crazypants/enderio/item/darksteel/PacketUpgradeState.class",
+          "crazypants/enderio/machine/FakePlayerEIO.class",
+          "crazypants/enderio/machine/farm/TileFarmStation.class",
+          "crazypants/enderio/machine/hypercube/HyperCubeRegister.class",
+          "crazypants/enderio/machine/invpanel/TileInventoryPanel.class",
+          "crazypants/enderio/machine/obelisk/aversion/AversionObeliskController.class"
+        ],
+        "interfaces y crafteo": [
+          "crazypants/enderio/block/BlockDarkSteelAnvil$1.class",
+          "crazypants/enderio/block/BlockDarkSteelAnvil.class",
+          "crazypants/enderio/conduit/BlockConduitBundle.class",
+          "crazypants/enderio/conduit/ConduitRecipes.class",
+          "crazypants/enderio/conduit/gui/GuiExternalConnection.class",
+          "crazypants/enderio/conduit/gui/item/BasicItemFilterGui.class",
+          "crazypants/enderio/conduit/item/filter/ClearFilterRecipe.class",
+          "crazypants/enderio/conduit/item/filter/CopyFilterRecipe.class"
+        ],
+        "interfaz de cliente": [
+          "crazypants/enderio/conduit/gui/BaseSettingsPanel.class",
+          "crazypants/enderio/conduit/gui/GasSettings.class",
+          "crazypants/enderio/conduit/gui/GuiExternalConnectionSelector.class",
+          "crazypants/enderio/conduit/gui/item/BasicItemFilterGui.class",
+          "crazypants/enderio/conduit/gui/item/ExistingItemFilterGui$SnapshotOverlay.class",
+          "crazypants/enderio/conduit/gui/item/ExistingItemFilterGui.class",
+          "crazypants/enderio/conduit/gui/item/ItemSettings.class",
+          "crazypants/enderio/conduit/gui/item/ModItemFilterGui.class"
+        ]
+      },
+      "clases": 1481,
+      "fuentes_java": 0,
+      "texturas": 566,
+      "idiomas": 16,
+      "ejemplos_de_codigo": [
+        "cofh/api/CoFHAPIProps.class",
+        "cofh/api/block/IBlockAppearance.class",
+        "cofh/api/block/IBlockConfigGui.class",
+        "cofh/api/block/IBlockDebug.class",
+        "cofh/api/block/IBlockInfo.class",
+        "cofh/api/block/IDismantleable.class",
+        "cofh/api/block/package-info.class",
+        "cofh/api/energy/EnergyStorage.class",
+        "cofh/api/energy/IEnergyConnection.class",
+        "cofh/api/energy/IEnergyContainerItem.class",
+        "cofh/api/energy/IEnergyHandler.class",
+        "cofh/api/energy/IEnergyProvider.class"
+      ],
+      "avisos": [
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. La recuperación automática admite hasta 1.200 clases o 16 MiB de bytecode por mod. assets/enderio/lang/cs_CZ.lang: clave repetida tile.blockEnchanter.tooltip.detailed.line2; se conserva la última traducción."
+  },
+  {
+    "version": "1.6.4",
+    "mod": "thermal-expansion",
+    "sha256": "b549205dad80a65e1ac60a7f034ac1817f4658def8d0a51514929f312f37e2b2",
+    "analysis": {
+      "mods": [
+        {
+          "modid": "ThermalExpansion",
+          "name": "Thermal Expansion",
+          "version": "3.0.0.7",
+          "mcversion": "1.6.4"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "thermalexpansion/block/machine/TileWaterGen.class",
+          "thermalexpansion/entity/monster/EntityBlizz.class",
+          "thermalexpansion/entity/projectile/EntityFlorb.class"
+        ],
+        "interfaces y crafteo": [
+          "thermalexpansion/block/device/BlockDevice.class",
+          "thermalexpansion/block/dynamo/BlockDynamo.class",
+          "thermalexpansion/block/ender/BlockTesseract.class",
+          "thermalexpansion/block/energycell/BlockEnergyCell.class",
+          "thermalexpansion/block/lamp/BlockLamp.class",
+          "thermalexpansion/block/machine/BlockMachine.class",
+          "thermalexpansion/block/simple/BlockStorage.class",
+          "thermalexpansion/block/strongbox/BlockStrongbox.class"
+        ],
+        "interfaz de cliente": [
+          "thermalexpansion/core/ProxyClient.class",
+          "thermalexpansion/gui/client/conduit/GuiItemFilter.class",
+          "thermalexpansion/gui/client/GuiEnergyCell.class",
+          "thermalexpansion/gui/element/TabConfigEnergyCell.class",
+          "thermalexpansion/plugins/nei/handlers/RecipeHandlerBase.class",
+          "thermalexpansion/plugins/nei/NEIRecipeOverlayHandler.class",
+          "thermalexpansion/plugins/nei/NEIThermalExpansionConfig.class",
+          "thermalexpansion/util/TickHandlerClientConfig.class"
+        ]
+      },
+      "clases": 373,
+      "fuentes_java": 0,
+      "texturas": 294,
+      "idiomas": 4,
+      "ejemplos_de_codigo": [
+        "buildcraft/api/power/IPowerEmitter.class",
+        "buildcraft/api/power/IPowerReceptor.class",
+        "buildcraft/api/power/PowerHandler$1.class",
+        "buildcraft/api/power/PowerHandler$PerditionCalculator.class",
+        "buildcraft/api/power/PowerHandler$PowerReceiver.class",
+        "buildcraft/api/power/PowerHandler$Type.class",
+        "buildcraft/api/power/PowerHandler.class",
+        "buildcraft/api/tools/IToolPipette.class",
+        "buildcraft/api/tools/IToolWrench.class",
+        "buildcraft/api/transport/FacadeManager.class",
+        "buildcraft/api/transport/IExtractionHandler.class",
+        "buildcraft/api/transport/IPipe$1.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida. fuentes_recuperadas/thermalexpansion/block/TEBlocks.java, registerBlock 1: El constructor no es un Block básico."
+  },
+  {
+    "version": "1.7.10",
+    "mod": "openblocks",
+    "sha256": "a75ea97c1977e11942df8189d184caf96afe464fefe4b28337a7fb7f00e74300",
+    "analysis": {
+      "mods": [
+        {
+          "modid": "OpenBlocks",
+          "name": "OpenBlocks",
+          "version": "1.6",
+          "mcversion": "1.7.10"
+        }
+      ],
+      "sistemas_detectados": {
+        "biomas": [
+          "openblocks/common/entity/EntityHangGlider.class"
+        ],
+        "dimensiones": [
+          "openblocks/trophy/SquidBehavior.class",
+          "openblocks/integration/MagnetControlAdapter.class",
+          "openblocks/common/ElevatorActionHandler.class",
+          "openblocks/common/entity/EntityHangGlider.class",
+          "openblocks/common/entity/EntityCartographer.class",
+          "openblocks/common/MapDataBuilder.class",
+          "openblocks/common/item/ItemCursor.class",
+          "openblocks/common/item/ItemSleepingBag.class"
+        ],
+        "interfaces y crafteo": [
+          "openblocks/OpenBlocksGuiHandler.class",
+          "openblocks/OpenBlocks.class",
+          "openblocks/client/gui/GuiItemDropper.class",
+          "openblocks/client/gui/GuiPaintMixer.class",
+          "openblocks/client/gui/GuiDrawingTable.class",
+          "openblocks/client/gui/GuiLuggage.class",
+          "openblocks/client/gui/GuiBigButton.class",
+          "openblocks/client/gui/GuiSprinkler.class"
+        ],
+        "interfaz de cliente": [
+          "openblocks/client/ModGuiFactory.class",
+          "openblocks/client/bindings/KeyInputHandler.class",
+          "openblocks/client/ModGuiFactory$ConfigScreen.class",
+          "openblocks/client/gui/GuiDonationStation$1.class",
+          "openblocks/client/gui/GuiDonationStation.class",
+          "openblocks/common/item/ItemInfoBook.class",
+          "openblocks/enchantments/ExplosiveEnchantmentsHandler.class"
+        ]
+      },
+      "clases": 672,
+      "fuentes_java": 0,
+      "texturas": 204,
+      "idiomas": 16,
+      "ejemplos_de_codigo": [
+        "openblocks/ApiSetup$ApiProviderAdapter.class",
+        "openblocks/ApiSetup.class",
+        "openblocks/Config$1.class",
+        "openblocks/Config.class",
+        "openblocks/Hooks.class",
+        "openblocks/IOpenBlocksProxy.class",
+        "openblocks/NEIOpenBlocksConfig.class",
+        "openblocks/OpenBlocks$1.class",
+        "openblocks/OpenBlocks$2$1.class",
+        "openblocks/OpenBlocks$2$2.class",
+        "openblocks/OpenBlocks$2$3.class",
+        "openblocks/OpenBlocks$2.class"
+      ],
+      "avisos": [
+        "Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente.",
+        "Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente."
+      ],
+      "adaptador": null
+    },
+    "error": "Se necesita al menos una receta, un objeto o un bloque convertible. Posible uso de biomas: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de dimensiones: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaces y crafteo: requiere revisión y adaptación; no se convierte automáticamente. Posible uso de interfaz de cliente: requiere revisión y adaptación; no se convierte automáticamente. Se recuperaron fuentes del bytecode. Revisa las equivalencias y la lógica omitida."
+  }
+]

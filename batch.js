@@ -80,6 +80,7 @@ async function convertFile(file, fallback) {
       throw new Error(failure.error || `Error HTTP ${response.status}.`);
     }
     const bytes = await response.arrayBuffer();
+    if (bytes.byteLength < 4) throw new Error("La respuesta del conversor está incompleta.");
     const end = 4 + new DataView(bytes).getUint32(0);
     if (end >= bytes.byteLength) throw new Error("La respuesta del conversor está incompleta.");
     const data = JSON.parse(decoder.decode(new Uint8Array(bytes, 4, end - 4)));
@@ -111,6 +112,7 @@ function addDownload(data, filename, label = filename) {
 async function runBatch() {
   const files = [...sourcePicker.files];
   const size = files.reduce((sum, file) => sum + file.size, 0);
+  if (!files.length) { batchStatus.textContent = "Selecciona al menos un archivo."; return; }
   if (files.length > 64 || size > 128 * 1024 * 1024) {
     batchStatus.textContent = "Selecciona hasta 64 archivos y 128 MiB por lote.";
     return;
