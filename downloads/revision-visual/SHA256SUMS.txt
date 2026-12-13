@@ -1,0 +1,4 @@
+7f5f8a4d9cd09ddbe247263056e04e7cc52e655c290ed0962edbd7edb8c5f681  PortCraft-Windows-x64.zip
+fa19f286bae7aabe7559f22f0b21301e49a3587d1000e02e4a6d256be9b2435c  PortCraft-macOS-arm-Monterey.zip
+da259a06e7a66683b1ba7a6eb4e7c82e82415b39ec522ba5443c15c001777541  PortCraft-macOS-intel-Monterey.zip
+3b1fc19a06237f9f05ea47b9c87dcb6ed5a86dd38eacbeee411593025fef2e00  PortCraft-source.zip
